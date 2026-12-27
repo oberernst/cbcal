@@ -1,0 +1,90 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/site/brooklyncb12/index.page": {
+   "source": "page",
+   "read": "2026-12-26",
+   "seen": [
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/brooklyncb12/index.page",
+     "body": "zoning",
+     "month": "2026-12",
+     "date": "2026-12-21",
+     "start": "19:00",
+     "note": "Posted as “Zoning \u0026 Variance Committee Meeting \u0026 Public Hearing”",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/brooklyncb12/index.page",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-22",
+     "start": "19:00",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "brooklyn-12-zoning-2026-12-1",
+   "body": "zoning",
+   "title": "Zoning \u0026 Variance Committee",
+   "date": "2026-12-21",
+   "start": "19:00",
+   "note": "Posted as “Zoning \u0026 Variance Committee Meeting \u0026 Public Hearing”",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb12/index.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:43:11Z"
+  },
+  {
+   "id": "brooklyn-12-board-2026-12-1",
+   "body": "board",
+   "title": "Board Meeting \u0026 Public Hearing",
+   "date": "2026-12-22",
+   "start": "19:00",
+   "location": "Amico Senior Center",
+   "address": "5901 13th Avenue, Brooklyn, NY 11219",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a place, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb12/index.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:43:11Z"
+  },
+  {
+   "id": "brooklyn-12-board-2027-01-1",
+   "body": "board",
+   "title": "Board Meeting \u0026 Public Hearing",
+   "date": "2027-01-26",
+   "start": "19:00",
+   "location": "Amico Senior Center",
+   "address": "5901 13th Avenue, Brooklyn, NY 11219",
+   "status": "tentative",
+   "projected": true,
+   "sequence": 0,
+   "updated": "2026-12-27T04:43:11Z"
+  },
+  {
+   "id": "brooklyn-12-board-2027-02-1",
+   "body": "board",
+   "title": "Board Meeting \u0026 Public Hearing",
+   "date": "2027-02-23",
+   "start": "19:00",
+   "location": "Amico Senior Center",
+   "address": "5901 13th Avenue, Brooklyn, NY 11219",
+   "status": "tentative",
+   "projected": true,
+   "sequence": 0,
+   "updated": "2026-12-27T04:43:11Z"
+  }
+ ]
+}
