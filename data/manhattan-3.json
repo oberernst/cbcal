@@ -1,0 +1,142 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page": {
+   "source": "page",
+   "read": "2026-12-26",
+   "seen": [
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+     "body": "health",
+     "month": "2027-01",
+     "date": "2027-01-07",
+     "start": "18:30",
+     "location": "Manhattan CB3 Office",
+     "address": "59 East 4th Street, New York, NY 10003",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+     "body": "sla",
+     "month": "2027-01",
+     "date": "2027-01-11",
+     "start": "18:30",
+     "location": "Manhattan CB3 Office",
+     "address": "59 East 4th Street, New York, NY 10003",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+     "body": "other",
+     "month": "2027-01",
+     "date": "2027-01-14",
+     "start": "18:30",
+     "title": "Parks, Recreation, Waterfront, \u0026 Resiliency Committee",
+     "location": "BRC Senior Services Center, 30 Delancey Street",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+     "body": "executive",
+     "month": "2027-01",
+     "date": "2027-01-21",
+     "start": "18:30",
+     "location": "Manhattan CB3 Office",
+     "address": "59 East 4th Street, New York, NY 10003",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-26",
+     "start": "18:30",
+     "location": "PS 20",
+     "address": "166 Essex Street, New York, NY 10002",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "manhattan-3-health-2027-01-1",
+   "body": "health",
+   "title": "Health, Seniors \u0026 Human Services / Youth, Education \u0026 Human Rights Committee",
+   "date": "2027-01-07",
+   "start": "18:30",
+   "location": "Manhattan CB3 Office",
+   "address": "59 East 4th Street, New York, NY 10003",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "manhattan-3-sla-2027-01-1",
+   "body": "sla",
+   "title": "SLA Licensing \u0026 Outdoor Dining Committee",
+   "date": "2027-01-11",
+   "start": "18:30",
+   "location": "Manhattan CB3 Office",
+   "address": "59 East 4th Street, New York, NY 10003",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "manhattan-3-other-2027-01-1",
+   "body": "other",
+   "title": "Parks, Recreation, Waterfront, \u0026 Resiliency Committee",
+   "date": "2027-01-14",
+   "start": "18:30",
+   "location": "BRC Senior Services Center, 30 Delancey Street",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "manhattan-3-executive-2027-01-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2027-01-21",
+   "start": "18:30",
+   "location": "Manhattan CB3 Office",
+   "address": "59 East 4th Street, New York, NY 10003",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "manhattan-3-board-2027-01-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-01-26",
+   "start": "18:30",
+   "location": "PS 20",
+   "address": "166 Essex Street, New York, NY 10002",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  }
+ ]
+}

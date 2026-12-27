@@ -1,0 +1,65 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/site/brooklyncb13/index.page": {
+   "source": "page",
+   "read": "2026-12-26",
+   "seen": [
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/brooklyncb13/index.page",
+     "body": "board",
+     "month": "2026-11",
+     "date": "2026-11-18",
+     "start": "19:00",
+     "location": "South Brooklyn Hospital, 2nd Floor Auditorium",
+     "address": "2601 Ocean Parkway, Brooklyn, NY 11235",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/brooklyncb13/index.page",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-16",
+     "start": "19:00",
+     "location": "South Brooklyn Hospital, 2nd Floor Auditorium",
+     "address": "2601 Ocean Parkway, Brooklyn, NY 11235",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "brooklyn-13-board-2026-11-1",
+   "body": "board",
+   "title": "General Board Meeting",
+   "date": "2026-11-18",
+   "start": "19:00",
+   "location": "South Brooklyn Hospital, 2nd Floor Auditorium",
+   "address": "2601 Ocean Parkway, Brooklyn, NY 11235",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb13/index.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "brooklyn-13-board-2026-12-1",
+   "body": "board",
+   "title": "General Board Meeting",
+   "date": "2026-12-16",
+   "start": "19:00",
+   "location": "South Brooklyn Hospital, 2nd Floor Auditorium",
+   "address": "2601 Ocean Parkway, Brooklyn, NY 11235",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb13/index.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  }
+ ]
+}

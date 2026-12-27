@@ -1,0 +1,801 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/site/queenscb1/calendar/calendar.page": {
+   "source": "page",
+   "read": "2026-12-26",
+   "seen": [
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "board",
+     "month": "2026-11",
+     "date": "2026-11-17",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-15",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-19",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-02",
+     "date": "2027-02-16",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-03",
+     "date": "2027-03-16",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-04",
+     "date": "2027-04-20",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-05",
+     "date": "2027-05-18",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-06",
+     "date": "2027-06-15",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "business",
+     "month": "2026-11",
+     "date": "2026-11-24",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "consumer",
+     "month": "2026-11",
+     "date": "2026-11-12",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "consumer",
+     "month": "2026-12",
+     "date": "2026-12-10",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "consumer",
+     "month": "2027-01",
+     "date": "2027-01-14",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "consumer",
+     "month": "2027-02",
+     "date": "2027-02-11",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "consumer",
+     "month": "2027-03",
+     "date": "2027-03-11",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "consumer",
+     "month": "2027-04",
+     "date": "2027-04-08",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "consumer",
+     "month": "2027-05",
+     "date": "2027-05-13",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "consumer",
+     "month": "2027-06",
+     "date": "2027-06-10",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "education",
+     "month": "2026-11",
+     "date": "2026-11-05",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "environment",
+     "month": "2026-12",
+     "date": "2026-12-08",
+     "start": "18:30",
+     "status": "cancelled"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "environment",
+     "month": "2027-02",
+     "date": "2027-02-09",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "environment",
+     "month": "2027-04",
+     "date": "2027-04-13",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "environment",
+     "month": "2027-06",
+     "date": "2027-06-08",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "housing",
+     "month": "2026-11",
+     "date": "2026-11-09",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "housing",
+     "month": "2027-01",
+     "date": "2027-01-11",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "housing",
+     "month": "2027-03",
+     "date": "2027-03-08",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "housing",
+     "month": "2027-05",
+     "date": "2027-05-10",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "land",
+     "month": "2026-11",
+     "date": "2026-11-04",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "land",
+     "month": "2026-12",
+     "date": "2026-12-02",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "land",
+     "month": "2027-01",
+     "date": "2027-01-06",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "land",
+     "month": "2027-02",
+     "date": "2027-02-03",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "land",
+     "month": "2027-03",
+     "date": "2027-03-03",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "land",
+     "month": "2027-04",
+     "date": "2027-04-07",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "land",
+     "month": "2027-05",
+     "date": "2027-05-05",
+     "start": "18:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+     "body": "land",
+     "month": "2027-06",
+     "date": "2027-06-02",
+     "start": "18:30",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "queens-1-land-2026-11-1",
+   "body": "land",
+   "title": "Land Use \u0026 Zoning Committee",
+   "date": "2026-11-04",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-education-2026-11-1",
+   "body": "education",
+   "title": "Education, Libraries \u0026 Youth Services Committee",
+   "date": "2026-11-05",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-housing-2026-11-1",
+   "body": "housing",
+   "title": "Housing Committee",
+   "date": "2026-11-09",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-consumer-2026-11-1",
+   "body": "consumer",
+   "title": "Consumer Affairs Committee",
+   "date": "2026-11-12",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-board-2026-11-1",
+   "body": "board",
+   "title": "Full Board Meeting \u0026 Public Hearing",
+   "date": "2026-11-17",
+   "start": "18:30",
+   "location": "The Marquee at Astoria",
+   "address": "25-22 Astoria Boulevard, Astoria, NY 11102",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a place, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-business-2026-11-1",
+   "body": "business",
+   "title": "Business \u0026 Economic Development Committee",
+   "date": "2026-11-24",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-land-2026-12-1",
+   "body": "land",
+   "title": "Land Use \u0026 Zoning Committee",
+   "date": "2026-12-02",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-environment-2026-12-1",
+   "body": "environment",
+   "title": "Environmental \u0026 Sanitation Committee",
+   "date": "2026-12-08",
+   "start": "18:30",
+   "status": "cancelled",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-consumer-2026-12-1",
+   "body": "consumer",
+   "title": "Consumer Affairs Committee",
+   "date": "2026-12-10",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-board-2026-12-1",
+   "body": "board",
+   "title": "Full Board Meeting \u0026 Public Hearing",
+   "date": "2026-12-15",
+   "start": "18:30",
+   "location": "The Marquee at Astoria",
+   "address": "25-22 Astoria Boulevard, Astoria, NY 11102",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a place, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-land-2027-01-1",
+   "body": "land",
+   "title": "Land Use \u0026 Zoning Committee",
+   "date": "2027-01-06",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-housing-2027-01-1",
+   "body": "housing",
+   "title": "Housing Committee",
+   "date": "2027-01-11",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-consumer-2027-01-1",
+   "body": "consumer",
+   "title": "Consumer Affairs Committee",
+   "date": "2027-01-14",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-board-2027-01-1",
+   "body": "board",
+   "title": "Full Board Meeting \u0026 Public Hearing",
+   "date": "2027-01-19",
+   "start": "18:30",
+   "location": "The Marquee at Astoria",
+   "address": "25-22 Astoria Boulevard, Astoria, NY 11102",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a place, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-land-2027-02-1",
+   "body": "land",
+   "title": "Land Use \u0026 Zoning Committee",
+   "date": "2027-02-03",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-environment-2027-02-1",
+   "body": "environment",
+   "title": "Environmental \u0026 Sanitation Committee",
+   "date": "2027-02-09",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-consumer-2027-02-1",
+   "body": "consumer",
+   "title": "Consumer Affairs Committee",
+   "date": "2027-02-11",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-board-2027-02-1",
+   "body": "board",
+   "title": "Full Board Meeting \u0026 Public Hearing",
+   "date": "2027-02-16",
+   "start": "18:30",
+   "location": "The Marquee at Astoria",
+   "address": "25-22 Astoria Boulevard, Astoria, NY 11102",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a place, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-land-2027-03-1",
+   "body": "land",
+   "title": "Land Use \u0026 Zoning Committee",
+   "date": "2027-03-03",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-housing-2027-03-1",
+   "body": "housing",
+   "title": "Housing Committee",
+   "date": "2027-03-08",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-consumer-2027-03-1",
+   "body": "consumer",
+   "title": "Consumer Affairs Committee",
+   "date": "2027-03-11",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-board-2027-03-1",
+   "body": "board",
+   "title": "Full Board Meeting \u0026 Public Hearing",
+   "date": "2027-03-16",
+   "start": "18:30",
+   "location": "The Marquee at Astoria",
+   "address": "25-22 Astoria Boulevard, Astoria, NY 11102",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a place, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-land-2027-04-1",
+   "body": "land",
+   "title": "Land Use \u0026 Zoning Committee",
+   "date": "2027-04-07",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-consumer-2027-04-1",
+   "body": "consumer",
+   "title": "Consumer Affairs Committee",
+   "date": "2027-04-08",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-environment-2027-04-1",
+   "body": "environment",
+   "title": "Environmental \u0026 Sanitation Committee",
+   "date": "2027-04-13",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-board-2027-04-1",
+   "body": "board",
+   "title": "Full Board Meeting \u0026 Public Hearing",
+   "date": "2027-04-20",
+   "start": "18:30",
+   "location": "The Marquee at Astoria",
+   "address": "25-22 Astoria Boulevard, Astoria, NY 11102",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a place, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-land-2027-05-1",
+   "body": "land",
+   "title": "Land Use \u0026 Zoning Committee",
+   "date": "2027-05-05",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-housing-2027-05-1",
+   "body": "housing",
+   "title": "Housing Committee",
+   "date": "2027-05-10",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-consumer-2027-05-1",
+   "body": "consumer",
+   "title": "Consumer Affairs Committee",
+   "date": "2027-05-13",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-board-2027-05-1",
+   "body": "board",
+   "title": "Full Board Meeting \u0026 Public Hearing",
+   "date": "2027-05-18",
+   "start": "18:30",
+   "location": "The Marquee at Astoria",
+   "address": "25-22 Astoria Boulevard, Astoria, NY 11102",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a place, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-land-2027-06-1",
+   "body": "land",
+   "title": "Land Use \u0026 Zoning Committee",
+   "date": "2027-06-02",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-environment-2027-06-1",
+   "body": "environment",
+   "title": "Environmental \u0026 Sanitation Committee",
+   "date": "2027-06-08",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-consumer-2027-06-1",
+   "body": "consumer",
+   "title": "Consumer Affairs Committee",
+   "date": "2027-06-10",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-1-board-2027-06-1",
+   "body": "board",
+   "title": "Full Board Meeting \u0026 Public Hearing",
+   "date": "2027-06-15",
+   "start": "18:30",
+   "location": "The Marquee at Astoria",
+   "address": "25-22 Astoria Boulevard, Astoria, NY 11102",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a place, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  }
+ ]
+}

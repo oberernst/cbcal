@@ -1,0 +1,39 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/site/queenscb7/meetings/meetings.page": {
+   "source": "page",
+   "read": "2026-12-26",
+   "seen": [
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb7/meetings/meetings.page",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-25",
+     "start": "19:00",
+     "location": "St. Luke–Msgr. Tosi Pastoral Center",
+     "address": "16-34 Clintonville Street, Whitestone, NY 11357",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "queens-7-board-2027-01-1",
+   "body": "board",
+   "title": "Board Meeting \u0026 Public Hearing",
+   "date": "2027-01-25",
+   "start": "19:00",
+   "location": "St. Luke–Msgr. Tosi Pastoral Center",
+   "address": "16-34 Clintonville Street, Whitestone, NY 11357",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb7/meetings/meetings.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  }
+ ]
+}

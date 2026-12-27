@@ -1,0 +1,65 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/site/brooklyncb15/calendar/calendar.page": {
+   "source": "page",
+   "read": "2026-12-26",
+   "seen": [
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/brooklyncb15/calendar/calendar.page",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-15",
+     "start": "19:00",
+     "location": "Kingsborough Community College, Room U112, Faculty Dining Room",
+     "address": "2001 Oriental Boulevard, Brooklyn, NY 11235",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/brooklyncb15/calendar/calendar.page",
+     "body": "board",
+     "month": "2026-11",
+     "date": "2026-11-17",
+     "start": "19:00",
+     "location": "Kingsborough Community College, Room U112, Faculty Dining Room",
+     "address": "2001 Oriental Boulevard, Brooklyn, NY 11235",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "brooklyn-15-board-2026-11-1",
+   "body": "board",
+   "title": "General Board Meeting",
+   "date": "2026-11-17",
+   "start": "19:00",
+   "location": "Kingsborough Community College, Room U112, Faculty Dining Room",
+   "address": "2001 Oriental Boulevard, Brooklyn, NY 11235",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb15/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "brooklyn-15-board-2026-12-1",
+   "body": "board",
+   "title": "General Board Meeting",
+   "date": "2026-12-15",
+   "start": "19:00",
+   "location": "Kingsborough Community College, Room U112, Faculty Dining Room",
+   "address": "2001 Oriental Boulevard, Brooklyn, NY 11235",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb15/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  }
+ ]
+}

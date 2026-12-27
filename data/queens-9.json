@@ -1,0 +1,65 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/site/queenscb9/calendar/calendar.page": {
+   "source": "page",
+   "read": "2026-12-26",
+   "seen": [
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb9/calendar/calendar.page",
+     "body": "board",
+     "month": "2026-11",
+     "date": "2026-11-10",
+     "start": "19:15",
+     "location": "Queens Borough Hall, Room 200",
+     "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb9/calendar/calendar.page",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-08",
+     "start": "19:15",
+     "location": "Queens Borough Hall, Room 200",
+     "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "queens-9-board-2026-11-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2026-11-10",
+   "start": "19:15",
+   "location": "Queens Borough Hall, Room 200",
+   "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb9/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-9-board-2026-12-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2026-12-08",
+   "start": "19:15",
+   "location": "Queens Borough Hall, Room 200",
+   "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb9/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  }
+ ]
+}

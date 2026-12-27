@@ -1,0 +1,149 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/site/queenscb11/meetings/meetings.page": {
+   "source": "page",
+   "read": "2026-12-26",
+   "seen": [
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb11/meetings/meetings.page",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-04",
+     "start": "19:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb11/meetings/meetings.page",
+     "body": "board",
+     "month": "2027-02",
+     "date": "2027-02-01",
+     "start": "19:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb11/meetings/meetings.page",
+     "body": "board",
+     "month": "2027-03",
+     "date": "2027-03-01",
+     "start": "19:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb11/meetings/meetings.page",
+     "body": "board",
+     "month": "2027-04",
+     "date": "2027-04-03",
+     "start": "19:30",
+     "status": "confirmed",
+     "problem": "The board lists April 3, a Saturday"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb11/meetings/meetings.page",
+     "body": "board",
+     "month": "2027-05",
+     "date": "2027-05-03",
+     "start": "19:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb11/meetings/meetings.page",
+     "body": "board",
+     "month": "2027-06",
+     "date": "2027-06-07",
+     "start": "19:30",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "queens-11-board-2027-01-1",
+   "body": "board",
+   "title": "Community Board Meeting",
+   "date": "2027-01-04",
+   "start": "19:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb11/meetings/meetings.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-11-board-2027-02-1",
+   "body": "board",
+   "title": "Community Board Meeting",
+   "date": "2027-02-01",
+   "start": "19:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb11/meetings/meetings.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-11-board-2027-03-1",
+   "body": "board",
+   "title": "Community Board Meeting",
+   "date": "2027-03-01",
+   "start": "19:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb11/meetings/meetings.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-11-board-2027-04-1",
+   "body": "board",
+   "title": "Community Board Meeting",
+   "date": "2027-04-03",
+   "start": "19:30",
+   "status": "confirmed",
+   "problems": [
+    "The board lists April 3, a Saturday"
+   ],
+   "sources": [
+    "https://www.nyc.gov/site/queenscb11/meetings/meetings.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-11-board-2027-05-1",
+   "body": "board",
+   "title": "Community Board Meeting",
+   "date": "2027-05-03",
+   "start": "19:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb11/meetings/meetings.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-11-board-2027-06-1",
+   "body": "board",
+   "title": "Community Board Meeting",
+   "date": "2027-06-07",
+   "start": "19:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb11/meetings/meetings.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:59:04Z"
+  }
+ ]
+}
