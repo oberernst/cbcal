@@ -1,0 +1,27 @@
+{
+  "id": "brooklyn-5",
+  "name": "Brooklyn Community Board 5",
+  "url": "https://www.nyc.gov/site/brooklyncb5/index.page",
+  "phone": "718-819-5487",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Brooklyn CB5 Office", "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207", "at": [-73.896116, 40.674683], "match": ["127 pennsylvania"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "General Board Meeting", "match": ["general board"]},
+    {"id": "cannabis", "name": "Cannabis Committee", "match": ["cannabis"]},
+    {"id": "parks", "name": "Parks, Sanitation & Environment Committee", "match": ["parks"]},
+    {"id": "education", "name": "Education & Youth Services Committee", "match": ["education"]},
+    {"id": "safety", "name": "Public Safety & Quality of Life Committee", "match": ["public safety"]},
+    {"id": "health", "name": "Aging, Health & Social Services Committee", "match": ["health"]},
+    {"id": "economic", "name": "Economic Development, IBZ & BIDs Committee", "match": ["economic development"]},
+    {"id": "transportation", "name": "Transportation & TLC Committee", "match": ["transportation"]},
+    {"id": "land", "name": "Land Use & Housing Committee", "match": ["land use"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee"]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "calendar", "url": "https://www.googleapis.com/calendar/v3/calendars/bkcb5cc%40gmail.com/events", "page": "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page", "parser": "google-calendar"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

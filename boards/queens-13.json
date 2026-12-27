@@ -1,0 +1,27 @@
+{
+  "id": "queens-13",
+  "name": "Queens Community Board 13",
+  "url": "https://www.nyc.gov/site/queenscb13/index.page",
+  "phone": "718-464-9700",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "next", "name": "Next City Church", "address": "240-15 Hillside Avenue, Bellerose, NY 11426", "at": [-73.725858, 40.733868], "match": ["240-15 hillside"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "General Board Meeting", "match": ["general board"]},
+    {"id": "safety", "name": "Public Safety Committee", "match": ["public safety"]},
+    {"id": "land", "name": "Land Use Committee", "match": ["land use"]},
+    {"id": "youth", "name": "Youth, Education, Libraries & Special Needs Committee", "match": ["youth"]},
+    {"id": "transportation", "name": "Transportation Committee", "match": ["transportation"]},
+    {"id": "seniors", "name": "Seniors Committee", "match": ["seniors"]},
+    {"id": "parks", "name": "Parks & Environment Committee", "match": ["parks"]},
+    {"id": "economic", "name": "Economic Development Committee", "match": ["economic development"]},
+    {"id": "health", "name": "Health & Hospitals Committee", "match": ["health"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee"]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "calendar", "url": "https://www.googleapis.com/calendar/v3/calendars/seeqcb13%40gmail.com/events", "page": "https://www.nyc.gov/site/queenscb13/calendar/calendar.page", "parser": "google-calendar"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

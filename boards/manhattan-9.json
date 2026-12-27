@@ -1,0 +1,32 @@
+{
+  "id": "manhattan-9",
+  "name": "Manhattan Community Board 9",
+  "url": "https://www.cb9m.org/",
+  "phone": "212-864-6200",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Manhattan CB9 Office", "address": "3295 Broadway, New York, NY 10027", "at": [-73.956406, 40.818835], "match": ["3295 broadway"]},
+    {"id": "forum", "name": "The Forum at Columbia University", "address": "601 West 125th Street, New York, NY 10027", "at": [-73.95849, 40.81634], "match": ["601 w 125", "601 west 125", "forum at columbia"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "General Board Meeting", "match": ["general board"]},
+    {"id": "executive", "name": "Executive Committee", "match": ["executive"]},
+    {"id": "health", "name": "Health & Environment Committee", "match": ["health"]},
+    {"id": "arts", "name": "Arts & Culture Committee", "match": ["arts"]},
+    {"id": "landmarks", "name": "Landmarks Preservation & Parks Committee", "match": ["landmarks"]},
+    {"id": "economic", "name": "Economic Development & Harlem Piers Committee", "match": ["economic development"]},
+    {"id": "transportation", "name": "Uniformed Services & Transportation Committee", "match": ["uniformed services"]},
+    {"id": "seniors", "name": "Senior Actions Committee", "match": ["senior"]},
+    {"id": "youth", "name": "Youth, Education & Libraries Committee", "match": ["youth"]},
+    {"id": "housing", "name": "Housing, Land Use & Zoning Committee", "match": ["housing"]},
+    {"id": "strategic", "name": "Strategic Planning Committee", "match": ["strategic"]},
+    {"id": "cannabis", "name": "Cannabis Task Force", "match": ["cannabis"]},
+    {"id": "lgbtq", "name": "SGL/LGBTQ+ Task Force", "match": ["lgbtq"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee"]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "calendar", "url": "https://www.googleapis.com/calendar/v3/calendars/g4b54u7hbpp1b6p63gp0n97448%40group.calendar.google.com/events", "page": "https://www.cb9m.org/cal_events", "parser": "google-calendar"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

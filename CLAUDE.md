@@ -18,6 +18,9 @@ cd tool && gofmt -w .
   posted month lacks, so a month read in part would put real meetings in doubt.
 - State must come out byte for byte the same when nothing changed: anything
   volatile in it, such as an error's text, makes every run commit and deploy.
+- Google Calendars are read with `GOOGLE_API_KEY`, a repository secret, so only a
+  run on GitHub can read them. An event that repeats may never end, so nothing
+  past `meeting.MonthsAhead` is read.
 - Google deletes an event whose status is `cancelled`. The title carries it.
 - A meeting's ID is what subscribers' calendars know it by. Changing how IDs
   are made gives every subscriber every meeting twice.

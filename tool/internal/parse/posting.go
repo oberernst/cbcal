@@ -31,7 +31,7 @@ var (
 	off       = regexp.MustCompile(`(?i)\b(cancell?ed|postponed)\b`)
 	offFirst  = regexp.MustCompile(`(?i)^\W*(?:this meeting (?:is|has been) )?(cancell?ed|postponed)\b`)
 	standing  = regexp.MustCompile(`(?i)^\W*(?:meeting )?(?:cancell?ed|postponed)\W*|\W+(?:cancell?ed|postponed)\W*$`)
-	telling   = regexp.MustCompile(`(?i)\b(amended|hearings?|joint|only|rescheduled|session|tbd)\b`)
+	telling   = regexp.MustCompile(`(?i)\b(amended|hearings?|joint|new date|only|rescheduled|session|tbd)\b`)
 	undecided = regexp.MustCompile(`(?i)\b(tba|tbd|to be (?:announced|determined))\b`)
 	remote    = regexp.MustCompile(`(?i)\bvirtual(ly)? only\b|\bvirtual meeting only\b|\bzoom only\b|\bno in[- ]person\b|\b(completely|entirely|fully) (remote|virtual)\b`)
 	present   = regexp.MustCompile(`(?i)\bin[- ]person\b`)
@@ -68,7 +68,7 @@ func (p posting) observe(board meeting.Board) (o meeting.Observation, ok bool) {
 		}
 	}
 	var notes []string
-	if o.Location == "" && !present.MatchString(about) && joining.MatchString(p.about) {
+	if o.Location == "" && !present.MatchString(about) && !undecided.MatchString(about) && joining.MatchString(p.about) {
 		o.Location = online
 		notes = append(notes, "The board posted a link to join and no room")
 	}

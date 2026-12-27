@@ -1,0 +1,31 @@
+{
+  "id": "brooklyn-2",
+  "name": "Brooklyn Community Board 2",
+  "url": "https://cbbrooklyn.cityofnewyork.us/cb2/",
+  "email": "bk02@cb.nyc.gov",
+  "phone": "718-596-5410",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Brooklyn CB2 Office", "address": "350 Jay Street, 8th Floor, Brooklyn, NY 11201", "at": [-73.98799, 40.693852], "match": ["350 jay"]},
+    {"id": "francis", "name": "St. Francis College", "address": "179 Livingston Street, Brooklyn, NY 11201", "at": [-73.98606, 40.690357], "match": ["179 livingston"]},
+    {"id": "portland", "name": "150 South Portland Avenue", "address": "150 South Portland Avenue, Brooklyn, NY 11217", "at": [-73.97446, 40.6849], "match": ["150 s portland", "150 south portland"]},
+    {"id": "greene", "name": "Fort Greene Park Conservancy", "address": "80 Hanson Place, Suite 305, Brooklyn, NY 11217", "at": [-73.97443, 40.68526], "match": ["80 hanson"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Full Board Meeting", "match": ["full board"]},
+    {"id": "executive", "name": "Executive Committee", "match": ["executive"]},
+    {"id": "land", "name": "Land Use Committee", "match": ["land use"]},
+    {"id": "health", "name": "Health, Environment & Social Services Committee", "match": ["health"]},
+    {"id": "transportation", "name": "Transportation & Public Safety Committee", "match": ["transportation"]},
+    {"id": "parks", "name": "Parks & Recreation Committee", "match": ["parks"]},
+    {"id": "economic", "name": "Economic Development & Employment Committee", "match": ["economic development"]},
+    {"id": "youth", "name": "Youth, Education & Cultural Affairs Committee", "match": ["youth"]},
+    {"id": "finance", "name": "Finance & Personnel Committee", "match": ["finance"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee", "elurp", "ulurp"]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "calendar", "url": "https://www.googleapis.com/calendar/v3/calendars/bk02public%40gmail.com/events", "page": "https://cbbrooklyn.cityofnewyork.us/cb2/calendar/", "parser": "google-calendar"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

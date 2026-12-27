@@ -24,7 +24,7 @@ const (
 )
 
 // remotely matches a place that is only a way to join.
-var remotely = regexp.MustCompile(`(?i)^\W*(?:held )?(?:via |on )?(?:online|virtual|webinar|zoom|webex|(?:microsoft )?teams)\b[^,]*$`)
+var remotely = regexp.MustCompile(`(?i)^\W*(?:held )?(?:via |on )?(?:online|remote|virtual|webinar|zoom|webex|(?:microsoft )?teams)\b[^,]*$`)
 
 // clicking matches the words of a link, which lead nowhere once copied.
 var clicking = regexp.MustCompile(`(?i)\s*\(click here\)|^\W*click here\W*$`)

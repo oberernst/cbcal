@@ -118,7 +118,17 @@ too. Either is used ahead of the subscription.
 The model is Claude Opus 5.6, which keeps requests for 30 days. Through the
 API, a request it declines is retried on another model.
 
-### Google Calendar
+### A Google API key, to read Google Calendars
+
+Nine boards keep theirs on Google Calendar, which answers programs only through
+its API. In a Google Cloud project, enable the Google Calendar API, make an API
+key restricted to it, and store the key:
+
+```sh
+gh secret set GOOGLE_API_KEY
+```
+
+### Google Calendar, to publish to it
 
 ```sh
 gcloud services enable calendar-json.googleapis.com iamcredentials.googleapis.com sts.googleapis.com
@@ -159,6 +169,10 @@ it, such as `queens-7` or `staten-island-2`.
 
 For a board on The Events Calendar, copy `boards/manhattan-4.json` instead, and
 for an nyc.gov calendar drawn from a script, `boards/bronx-2.json`.
+For a Google Calendar, copy `boards/brooklyn-2.json`: the calendar's ID is the
+`src` of the calendar on the board's page, in base64 if it has no `@`, and goes
+in the address with its `@` written `%40`. One calendar for each committee, as
+in `boards/queens-2.json`, is a source each.
 For a page of text, copy `boards/queens-1.json` where a heading stands over the
 days (`html-headings`), `boards/brooklyn-16.json` where each day stands over its
 meeting (`html-entries`), and `boards/queens-11.json` where the page lists the
@@ -183,7 +197,6 @@ the address for each.
 
 | Boards | They post | What it takes |
 |---|---|---|
-| Brooklyn 2, 3, 5 and 8, Manhattan 7 and 9, Queens 2, 6 and 13 | a Google Calendar | a new parser and a Google API key |
 | Manhattan 11 | an Airtable, whose `robots.txt` bars programs from shared tables | asking the board for a feed |
 | Bronx 12 | no dates | asking the board |
 | Brooklyn 12 | its next meetings, on its home page only | a parser for that page |

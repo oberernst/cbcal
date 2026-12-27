@@ -57,14 +57,17 @@ func run(ctx context.Context, boards, data, site string) error {
 	if len(paths) == 0 {
 		return fmt.Errorf("no board files in %s", boards)
 	}
+	web := fetch.New()
+	web.GoogleKey = os.Getenv("GOOGLE_API_KEY")
 	engine := sync.Engine{
-		Web: fetch.New(),
+		Web: web,
 		Parsers: map[string]parse.Func{
 			"html-datelist":     parse.DateList,
 			"ics":               parse.ICS,
 			"tribe":             parse.Tribe,
 			"nyc-calevents":     parse.CalEvents,
 			"nyc-csv":           parse.CSV,
+			"google-calendar":   parse.GoogleCalendar,
 			"cb8m":              parse.CB8M,
 			"cb6m":              parse.CB6M,
 			"links":             parse.LinksOnly,

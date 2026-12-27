@@ -8,6 +8,7 @@ import (
 	"io"
 	"net/http"
 	"net/url"
+	"strings"
 	"sync"
 	"time"
 )
@@ -21,7 +22,16 @@ const (
 
 const largest = 32 << 20
 
+// calendars is where Google answers for its public calendars.
+const calendars = "https://www.googleapis.com/calendar/v3/calendars/"
+
 type Client struct {
+	// GoogleKey lets the program read public Google Calendars.
+	GoogleKey string
+
+	calendars string
+	now       func() time.Time
+
 	http  *http.Client
 	wait  time.Duration
 	mu    sync.Mutex
@@ -39,7 +49,7 @@ type host struct {
 }
 
 func New() *Client {
-	return &Client{http: &http.Client{Timeout: 25 * time.Second}, wait: 500 * time.Millisecond, hosts: map[string]*host{}}
+	return &Client{calendars: calendars, now: time.Now, http: &http.Client{Timeout: 25 * time.Second}, wait: 500 * time.Millisecond, hosts: map[string]*host{}}
 }
 
 // Get reads an address its site lets programs read, trying once more if the
@@ -49,12 +59,19 @@ func (c *Client) Get(ctx context.Context, address string) ([]byte, error) {
 	if err != nil {
 		return nil, err
 	}
+	calendar := strings.HasPrefix(address, c.calendars)
+	if calendar && c.GoogleKey == "" {
+		return nil, errors.New("GOOGLE_API_KEY is not set, and Google Calendar answers nobody without one")
+	}
 	h := c.host(ctx, u)
 	if h.err != nil {
 		return nil, h.err
 	}
 	if !h.rules.allows(u.RequestURI()) {
 		return nil, fmt.Errorf("robots.txt keeps programs out of %s", address)
+	}
+	if calendar {
+		return c.events(ctx, address, h.turn)
 	}
 	if err := h.turn(ctx); err != nil {
 		return nil, err
@@ -133,6 +150,9 @@ func (c *Client) once(ctx context.Context, address string) (body []byte, again b
 		return nil, false, err
 	}
 	req.Header.Set("User-Agent", agent)
+	if strings.HasPrefix(address, c.calendars) {
+		req.Header.Set("X-Goog-Api-Key", c.GoogleKey)
+	}
 	resp, err := c.http.Do(req)
 	if err != nil {
 		return nil, true, err

@@ -1,0 +1,23 @@
+{
+  "id": "queens-6",
+  "name": "Queens Community Board 6",
+  "url": "https://www.nyc.gov/site/queenscb6/index.page",
+  "email": "qn06@cb.nyc.gov",
+  "phone": "718-263-9250",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "marshall", "name": "Helen Marshall Cultural Center", "address": "120-55 Queens Boulevard, Kew Gardens, NY 11415", "at": [-73.828104, 40.713783], "match": ["120-55 queens"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Community Board Meeting", "match": ["community board 6 meeting"]},
+    {"id": "health", "name": "Aging, Health & Recovery Services Committee", "match": ["health"]},
+    {"id": "transportation", "name": "Transportation, Public Transit & Street Safety Committee", "match": ["transportation"]},
+    {"id": "housing", "name": "Housing Stability & Social Service Committee", "match": ["housing"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee", "briefing"]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "calendar", "url": "https://www.googleapis.com/calendar/v3/calendars/queenscb6secretary%40gmail.com/events", "page": "https://www.nyc.gov/site/queenscb6/calendar/calendar.page", "parser": "google-calendar"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

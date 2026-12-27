@@ -1,0 +1,32 @@
+{
+  "id": "brooklyn-3",
+  "name": "Brooklyn Community Board 3",
+  "url": "https://www.nyc.gov/site/brooklyncb3/index.page",
+  "email": "bk03@cb.nyc.gov",
+  "phone": "718-622-6601",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Brooklyn CB3 Office", "address": "1360 Fulton Street, Brooklyn, NY 11216", "at": [-73.94633, 40.67981], "match": ["1360 fulton"]},
+    {"id": "restoration", "name": "Restoration Plaza", "address": "1368 Fulton Street, Brooklyn, NY 11216", "at": [-73.945615, 40.679927], "match": ["1368 fulton"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Regular Monthly Meeting & Public Hearing", "match": ["regular monthly"]},
+    {"id": "executive", "name": "Executive Committee", "match": ["executive"]},
+    {"id": "housing", "name": "Housing & Land Use Committee", "match": ["housing"]},
+    {"id": "health", "name": "Health & Social Services Committee", "match": ["health"]},
+    {"id": "safety", "name": "Civic & Public Safety Committee", "match": ["public safety"]},
+    {"id": "parks", "name": "Parks, Arts & Culture Committee", "match": ["parks"]},
+    {"id": "economic", "name": "Economic Development Committee", "match": ["economic development"]},
+    {"id": "landmarks", "name": "Landmarks & Preservation Committee", "match": ["landmarks"]},
+    {"id": "transportation", "name": "Transportation, Sanitation & Environment Committee", "match": ["transportation"]},
+    {"id": "education", "name": "Education & Youth Services Committee", "match": ["education"]},
+    {"id": "seniors", "name": "Senior Services Committee", "match": ["senior"]},
+    {"id": "veterans", "name": "Veterans Services Committee", "match": ["veterans services"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee"]}
+  ],
+  "ignore": ["closed", "community meeting"],
+  "sources": [
+    {"id": "calendar", "url": "https://www.googleapis.com/calendar/v3/calendars/bk03%40cb.nyc.gov/events", "page": "https://www.nyc.gov/site/brooklyncb3/calendar/calendar.page", "parser": "google-calendar"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

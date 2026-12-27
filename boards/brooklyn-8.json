@@ -1,0 +1,40 @@
+{
+  "id": "brooklyn-8",
+  "name": "Brooklyn Community Board 8",
+  "url": "https://www.brooklyncb8.org/",
+  "email": "brooklyncb8@gmail.com",
+  "phone": "718-467-5574",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Brooklyn CB8 Office", "address": "1291 St. Marks Avenue, Brooklyn, NY 11213", "at": [-73.926074, 40.674076], "match": ["1291 st"]},
+    {"id": "stuypark", "name": "Stuypark House", "address": "77 New York Avenue, Brooklyn, NY 11216", "at": [-73.946765, 40.677149], "match": ["77 new york"]},
+    {"id": "brower", "name": "Brower Park Library, Brooklyn Children’s Museum", "address": "155 Brooklyn Avenue, Brooklyn, NY 11213", "at": [-73.943896, 40.674511], "match": ["155 brooklyn", "brower park"]},
+    {"id": "museum", "name": "Brooklyn Children’s Museum", "address": "145 Brooklyn Avenue, Brooklyn, NY 11213", "at": [-73.943896, 40.674511], "match": ["145 brooklyn"]},
+    {"id": "crown", "name": "Crown Heights Apartments", "address": "1055 St. Johns Place, Brooklyn, NY 11213", "at": [-73.942988, 40.671484], "match": ["1055 st"]},
+    {"id": "precinct", "name": "77th Precinct", "address": "127 Utica Avenue, Brooklyn, NY 11213", "at": [-73.930253, 40.674731], "match": ["127 utica"]},
+    {"id": "concern", "name": "Concern for Independent Living", "address": "151 Rochester Avenue, Brooklyn, NY 11213", "at": [-73.927489, 40.67359], "match": ["151 rochester"]},
+    {"id": "chelsea", "name": "Chelsea Piers Field House", "address": "601 Dean Street, Brooklyn, NY 11238", "at": [-73.96946, 40.68086], "match": ["601 dean"]},
+    {"id": "calvary", "name": "Calvary Community Church", "address": "1575 St. Johns Place, Brooklyn, NY 11233", "at": [-73.925044, 40.670492], "match": ["1575 st"]},
+    {"id": "cathedral", "name": "Co-Cathedral of St. Joseph", "address": "856 Pacific Street, Brooklyn, NY 11238", "at": [-73.966135, 40.680414], "match": ["856 pacific"]},
+    {"id": "weeksville", "name": "Weeksville Heritage Center", "address": "158 Buffalo Avenue, Brooklyn, NY 11213", "at": [-73.925595, 40.674092], "match": ["158 buffalo", "weeksville"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "General Meeting", "match": ["community board 8 general"]},
+    {"id": "sla", "name": "SLA & Sidewalk Cafe Review Committee", "match": ["sla and"]},
+    {"id": "parks", "name": "Parks, Youth & Education Committee", "match": ["parks"]},
+    {"id": "economic", "name": "Economic Development Committee", "match": ["economic development"]},
+    {"id": "seniors", "name": "Seniors Committee", "match": ["seniors"]},
+    {"id": "veterans", "name": "Veterans Committee", "match": ["veterans committee"]},
+    {"id": "health", "name": "Health/Human Services Committee", "match": ["health"]},
+    {"id": "safety", "name": "Public Safety Committee", "match": ["public safety"]},
+    {"id": "environment", "name": "Environment, Sanitation & Transportation Committee", "match": ["environment"]},
+    {"id": "land", "name": "Housing & Land Use Committee", "match": ["land use"]},
+    {"id": "cannabis", "name": "Cannabis Committee", "match": ["cannabis"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee"]}
+  ],
+  "ignore": ["closed", "precinct", "crown heights north association"],
+  "sources": [
+    {"id": "calendar", "url": "https://www.googleapis.com/calendar/v3/calendars/u0jm9q72uejq6doel8n061pngs%40group.calendar.google.com/events", "page": "https://www.brooklyncb8.org/meetings/", "parser": "google-calendar"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

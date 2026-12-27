@@ -1,0 +1,33 @@
+{
+  "id": "manhattan-7",
+  "name": "Manhattan Community Board 7",
+  "url": "https://www.mcb7.org/",
+  "email": "mn07@cb.nyc.gov",
+  "phone": "212-362-4008",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Manhattan CB7 Office", "address": "250 West 87th Street, New York, NY 10024", "at": [-73.976684, 40.78887], "match": ["250 w 87", "250 west 87"]},
+    {"id": "ethical", "name": "New York Society for Ethical Culture", "address": "2 West 64th Street, New York, NY 10023", "at": [-73.980187, 40.770842], "match": ["ethical culture"]},
+    {"id": "hostel", "name": "HI New York City Hostel", "address": "891 Amsterdam Avenue, New York, NY 10025", "at": [-73.966532, 40.79884], "match": ["891 amsterdam"]},
+    {"id": "paul", "name": "Church of St. Paul & St. Andrew", "address": "263 West 86th Street, New York, NY 10024", "at": [-73.977292, 40.788946], "match": ["263 w 86", "263 west 86"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Full Board Meeting", "match": ["full board"]},
+    {"id": "safety", "name": "Public Safety Task Force", "match": ["public safety"]},
+    {"id": "transportation", "name": "Transportation Committee", "match": ["transportation"]},
+    {"id": "health", "name": "Health & Human Services Committee", "match": ["health"]},
+    {"id": "business", "name": "Business & Consumer Issues Committee", "match": ["business"]},
+    {"id": "seniors", "name": "Senior Task Force", "match": ["senior"]},
+    {"id": "preservation", "name": "Preservation Committee", "match": ["preservation"]},
+    {"id": "steering", "name": "Steering Committee", "match": ["steering"]},
+    {"id": "youth", "name": "Youth, Education & Libraries Committee", "match": ["youth"]},
+    {"id": "housing", "name": "Housing & Land Use Committee", "match": ["housing"]},
+    {"id": "parks", "name": "Parks & Environment Committee", "match": ["park"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee"]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "calendar", "url": "https://www.googleapis.com/calendar/v3/calendars/2423cfeea1b6a6edeb8dcb3c1b25e7563b8371b026f0707ff433621c1765198e%40group.calendar.google.com/events", "page": "https://www.mcb7.org/", "parser": "google-calendar"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

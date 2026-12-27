@@ -5,6 +5,10 @@ import (
 	"time"
 )
 
+// MonthsAhead is how far past the current month a calendar that never ends is
+// read.
+const MonthsAhead = 6
+
 type Status string
 
 const (
