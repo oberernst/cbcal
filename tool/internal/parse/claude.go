@@ -26,6 +26,9 @@ const (
 // remotely matches a place that is only a way to join.
 var remotely = regexp.MustCompile(`(?i)^\W*(?:held )?(?:via |on )?(?:online|virtual|webinar|zoom|webex|(?:microsoft )?teams)\b[^,]*$`)
 
+// clicking matches the words of a link, which lead nowhere once copied.
+var clicking = regexp.MustCompile(`(?i)\s*\(click here\)|^\W*click here\W*$`)
+
 // sort matches a note that only says what sort of meeting it is.
 var sort = regexp.MustCompile(`(?i)^\W*(?:board|committee|public) meeting\W*$`)
 
@@ -134,6 +137,7 @@ func check(board meeting.Board, d Document, entries []entry) ([]meeting.Observat
 			URL: d.URL, Body: body.ID, Date: meeting.Date(e.Date), Month: meeting.Date(e.Date).Month(),
 			Start: clock(e.Start), End: clock(e.End), Location: e.Location, Note: e.Note, Status: meeting.Confirmed,
 		}
+		o.Note = strings.TrimSpace(clicking.ReplaceAllString(o.Note, ""))
 		if sort.MatchString(o.Note) {
 			o.Note = ""
 		}

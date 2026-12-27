@@ -9,7 +9,7 @@
   ],
   "bodies": [
     {"id": "board", "name": "Full Board Meeting & Public Hearing", "match": ["full board"]},
-    {"id": "leadership", "name": "Leadership Committee", "match": ["leadership"]},
+    {"id": "leadership", "name": "Leadership Committee", "match": ["eadership"]},
     {"id": "bylaws", "name": "Bylaws & Ethics Committee", "match": ["bylaws"]},
     {"id": "budget", "name": "Community Development & Budget Priorities Committee", "match": ["budget priorities"]},
     {"id": "economic", "name": "Economic Development & Public Safety Committee", "match": ["economic development"]},
