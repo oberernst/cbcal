@@ -1,0 +1,137 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/assets/bronxcb3/pdf/calendar/2026/2026-September-Calendar.pdf": {
+   "source": "pdf",
+   "read": "2026-12-26",
+   "hash": "d3d68653ab239bd96ce7804c8dc59fe5",
+   "seen": [
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb3/pdf/calendar/2026/2026-September-Calendar.pdf",
+     "body": "board",
+     "month": "2026-09",
+     "date": "2026-09-08",
+     "start": "18:00",
+     "location": "Children’s Circle Day Care Center, 1332 Fulton Ave",
+     "address": "1332 Fulton Avenue, Bronx, NY 10456",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb3/pdf/calendar/2026/2026-September-Calendar.pdf",
+     "body": "parks",
+     "month": "2026-09",
+     "date": "2026-09-16",
+     "start": "18:00",
+     "location": "Cary Leeds Center",
+     "address": "1720 Crotona Avenue, Bronx, NY 10457",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb3/pdf/calendar/2026/2026-September-Calendar.pdf",
+     "body": "health",
+     "month": "2026-09",
+     "date": "2026-09-17",
+     "start": "11:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb3/pdf/calendar/2026/2026-September-Calendar.pdf",
+     "body": "housing",
+     "month": "2026-09",
+     "date": "2026-09-21",
+     "start": "18:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb3/pdf/calendar/2026/2026-September-Calendar.pdf",
+     "body": "executive",
+     "month": "2026-09",
+     "date": "2026-09-22",
+     "start": "18:00",
+     "status": "confirmed"
+    }
+   ]
+  },
+  "https://www.nyc.gov/site/bronxcb3/calendar/calendar.page": {
+   "source": "page",
+   "read": "2026-12-26",
+   "seen": null
+  }
+ },
+ "meetings": [
+  {
+   "id": "bronx-3-board-2026-09-1",
+   "body": "board",
+   "title": "General Board Meeting",
+   "date": "2026-09-08",
+   "start": "18:00",
+   "location": "Children’s Circle Day Care Center, 1332 Fulton Ave",
+   "address": "1332 Fulton Avenue, Bronx, NY 10456",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb3/pdf/calendar/2026/2026-September-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-3-parks-2026-09-1",
+   "body": "parks",
+   "title": "Parks \u0026 Recreation, Youth Services \u0026 Historical Outreach Committee",
+   "date": "2026-09-16",
+   "start": "18:00",
+   "location": "Cary Leeds Center",
+   "address": "1720 Crotona Avenue, Bronx, NY 10457",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb3/pdf/calendar/2026/2026-September-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-3-health-2026-09-1",
+   "body": "health",
+   "title": "Health \u0026 Human Services Committee",
+   "date": "2026-09-17",
+   "start": "11:00",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb3/pdf/calendar/2026/2026-September-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-3-housing-2026-09-1",
+   "body": "housing",
+   "title": "Housing, Land Use \u0026 Economic Development Committee",
+   "date": "2026-09-21",
+   "start": "18:00",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb3/pdf/calendar/2026/2026-September-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-3-executive-2026-09-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2026-09-22",
+   "start": "18:00",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb3/pdf/calendar/2026/2026-September-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  }
+ ]
+}

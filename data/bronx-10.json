@@ -1,0 +1,414 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/January_2027.pdf": {
+   "source": "pdf",
+   "read": "2026-12-26",
+   "hash": "44a57fb25f3671d5dda9e3b0d49d098a",
+   "seen": [
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/January_2027.pdf",
+     "body": "economic",
+     "month": "2027-01",
+     "date": "2027-01-05",
+     "start": "19:00",
+     "location": "Bronx CB10 Office",
+     "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/January_2027.pdf",
+     "body": "health",
+     "month": "2027-01",
+     "date": "2027-01-06",
+     "start": "19:00",
+     "location": "Bronx CB10 Office",
+     "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/January_2027.pdf",
+     "body": "housing",
+     "month": "2027-01",
+     "date": "2027-01-12",
+     "start": "19:00",
+     "location": "Bronx CB10 Office",
+     "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/January_2027.pdf",
+     "body": "municipal",
+     "month": "2027-01",
+     "date": "2027-01-13",
+     "start": "19:00",
+     "location": "Bronx CB10 Office",
+     "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/January_2027.pdf",
+     "body": "parks",
+     "month": "2027-01",
+     "date": "2027-01-14",
+     "start": "19:00",
+     "location": "Grace Episcopal Church, 116 City Island Ave",
+     "address": "116 City Island Avenue, Bronx, NY 10464",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/January_2027.pdf",
+     "body": "executive",
+     "month": "2027-01",
+     "date": "2027-01-18",
+     "start": "19:00",
+     "location": "Bronx CB10 Office",
+     "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/January_2027.pdf",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-21",
+     "location": "2049 Bartow Ave 10475, Rm 31",
+     "address": "2049 Bartow Avenue, Bronx, NY 10475",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/January_2027.pdf",
+     "body": "youth",
+     "month": "2027-01",
+     "date": "2027-01-25",
+     "start": "19:00",
+     "location": "Bronx CB10 Office",
+     "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+     "status": "confirmed"
+    }
+   ]
+  },
+  "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/november_2026.pdf": {
+   "source": "pdf",
+   "read": "2026-12-26",
+   "hash": "077d21bf6bcb84b0c304cb7e826cb0a8",
+   "seen": [
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/november_2026.pdf",
+     "body": "economic",
+     "month": "2026-11",
+     "date": "2026-11-02",
+     "start": "19:00",
+     "location": "Bronx CB10 Office",
+     "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/november_2026.pdf",
+     "body": "health",
+     "month": "2026-11",
+     "date": "2026-11-04",
+     "start": "19:00",
+     "location": "Bronx CB10 Office",
+     "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/november_2026.pdf",
+     "body": "municipal",
+     "month": "2026-11",
+     "date": "2026-11-09",
+     "start": "19:00",
+     "location": "Bronx CB10 Office",
+     "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/november_2026.pdf",
+     "body": "housing",
+     "month": "2026-11",
+     "date": "2026-11-10",
+     "start": "19:00",
+     "location": "Bronx CB10 Office",
+     "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/november_2026.pdf",
+     "body": "parks",
+     "month": "2026-11",
+     "date": "2026-11-12",
+     "start": "19:00",
+     "location": "Bronx CB10 Office",
+     "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/november_2026.pdf",
+     "body": "executive",
+     "month": "2026-11",
+     "date": "2026-11-16",
+     "start": "19:00",
+     "location": "Bronx CB10 Office",
+     "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/november_2026.pdf",
+     "body": "board",
+     "month": "2026-11",
+     "date": "2026-11-19",
+     "start": "19:00",
+     "location": "Greek American Institute, 3573 Bruckner Blvd.",
+     "address": "3573 Bruckner Boulevard, Bronx, NY 10461",
+     "status": "confirmed"
+    }
+   ]
+  },
+  "https://www.nyc.gov/site/bronxcb10/calendar/calendar.page": {
+   "source": "page",
+   "read": "2026-12-26",
+   "seen": null
+  }
+ },
+ "meetings": [
+  {
+   "id": "bronx-10-economic-2026-11-1",
+   "body": "economic",
+   "title": "Economic Development Committee",
+   "date": "2026-11-02",
+   "start": "19:00",
+   "location": "Bronx CB10 Office",
+   "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/november_2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-10-health-2026-11-1",
+   "body": "health",
+   "title": "Health \u0026 Human Services Committee",
+   "date": "2026-11-04",
+   "start": "19:00",
+   "location": "Bronx CB10 Office",
+   "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/november_2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-10-municipal-2026-11-1",
+   "body": "municipal",
+   "title": "Municipal Services Committee",
+   "date": "2026-11-09",
+   "start": "19:00",
+   "location": "Bronx CB10 Office",
+   "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/november_2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-10-housing-2026-11-1",
+   "body": "housing",
+   "title": "Housing \u0026 Zoning Committee",
+   "date": "2026-11-10",
+   "start": "19:00",
+   "location": "Bronx CB10 Office",
+   "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/november_2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-10-parks-2026-11-1",
+   "body": "parks",
+   "title": "Parks \u0026 Recreation Committee",
+   "date": "2026-11-12",
+   "start": "19:00",
+   "location": "Bronx CB10 Office",
+   "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/november_2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-10-executive-2026-11-1",
+   "body": "executive",
+   "title": "Executive Board Meeting",
+   "date": "2026-11-16",
+   "start": "19:00",
+   "location": "Bronx CB10 Office",
+   "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/november_2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-10-board-2026-11-1",
+   "body": "board",
+   "title": "Full Board Meeting \u0026 Public Hearing",
+   "date": "2026-11-19",
+   "start": "19:00",
+   "location": "Greek American Institute, 3573 Bruckner Blvd.",
+   "address": "3573 Bruckner Boulevard, Bronx, NY 10461",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/november_2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-10-economic-2027-01-1",
+   "body": "economic",
+   "title": "Economic Development Committee",
+   "date": "2027-01-05",
+   "start": "19:00",
+   "location": "Bronx CB10 Office",
+   "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/January_2027.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-10-health-2027-01-1",
+   "body": "health",
+   "title": "Health \u0026 Human Services Committee",
+   "date": "2027-01-06",
+   "start": "19:00",
+   "location": "Bronx CB10 Office",
+   "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/January_2027.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-10-housing-2027-01-1",
+   "body": "housing",
+   "title": "Housing \u0026 Zoning Committee",
+   "date": "2027-01-12",
+   "start": "19:00",
+   "location": "Bronx CB10 Office",
+   "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/January_2027.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-10-municipal-2027-01-1",
+   "body": "municipal",
+   "title": "Municipal Services Committee",
+   "date": "2027-01-13",
+   "start": "19:00",
+   "location": "Bronx CB10 Office",
+   "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/January_2027.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-10-parks-2027-01-1",
+   "body": "parks",
+   "title": "Parks \u0026 Recreation Committee",
+   "date": "2027-01-14",
+   "start": "19:00",
+   "location": "Grace Episcopal Church, 116 City Island Ave",
+   "address": "116 City Island Avenue, Bronx, NY 10464",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/January_2027.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-10-executive-2027-01-1",
+   "body": "executive",
+   "title": "Executive Board Meeting",
+   "date": "2027-01-18",
+   "start": "19:00",
+   "location": "Bronx CB10 Office",
+   "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/January_2027.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-10-board-2027-01-1",
+   "body": "board",
+   "title": "Full Board Meeting \u0026 Public Hearing",
+   "date": "2027-01-21",
+   "location": "2049 Bartow Ave 10475, Rm 31",
+   "address": "2049 Bartow Avenue, Bronx, NY 10475",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/January_2027.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-10-youth-2027-01-1",
+   "body": "youth",
+   "title": "Youth \u0026 Education Committee",
+   "date": "2027-01-25",
+   "start": "19:00",
+   "location": "Bronx CB10 Office",
+   "address": "3165 East Tremont Avenue, Bronx, NY 10461",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/January_2027.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  }
+ ]
+}

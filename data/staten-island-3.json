@@ -1,0 +1,159 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/assets/statenislandcb3/downloads/pdf/2027/CB3_January_2027_Calendar.pdf": {
+   "source": "pdf",
+   "read": "2026-12-26",
+   "hash": "5ef80260a8573ea8f94b5bac3b0c22ac",
+   "seen": [
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/statenislandcb3/downloads/pdf/2027/CB3_January_2027_Calendar.pdf",
+     "body": "community",
+     "month": "2027-01",
+     "date": "2027-01-05",
+     "start": "18:30",
+     "location": "CB3 District Office, 1243 Woodrow Road, 2nd Floor, Staten Island, NY 10309",
+     "address": "1243 Woodrow Road, Staten Island, NY 10309",
+     "note": "Public Hearing",
+     "status": "cancelled"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/statenislandcb3/downloads/pdf/2027/CB3_January_2027_Calendar.pdf",
+     "body": "traffic",
+     "month": "2027-01",
+     "date": "2027-01-06",
+     "start": "19:00",
+     "location": "CB3 District Office, 1243 Woodrow Road, 2nd Floor, Staten Island, NY 10309",
+     "address": "1243 Woodrow Road, Staten Island, NY 10309",
+     "note": "Public Hearing",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/statenislandcb3/downloads/pdf/2027/CB3_January_2027_Calendar.pdf",
+     "body": "parks",
+     "month": "2027-01",
+     "date": "2027-01-12",
+     "start": "18:30",
+     "location": "CB3 District Office, 1243 Woodrow Road, 2nd Floor, Staten Island, NY 10309",
+     "address": "1243 Woodrow Road, Staten Island, NY 10309",
+     "note": "Public Hearing",
+     "status": "cancelled"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/statenislandcb3/downloads/pdf/2027/CB3_January_2027_Calendar.pdf",
+     "body": "land",
+     "month": "2027-01",
+     "date": "2027-01-13",
+     "start": "19:00",
+     "location": "CB3 District Office, 1243 Woodrow Road, 2nd Floor, Staten Island, NY 10309",
+     "address": "1243 Woodrow Road, Staten Island, NY 10309",
+     "note": "Public Hearing",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/statenislandcb3/downloads/pdf/2027/CB3_January_2027_Calendar.pdf",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-26",
+     "start": "19:00",
+     "location": "CYO-MIV Community Center",
+     "address": "6541 Hylan Boulevard, Staten Island, NY 10309",
+     "note": "Public Hearing",
+     "status": "confirmed"
+    }
+   ]
+  },
+  "https://www.nyc.gov/site/statenislandcb3/meetings/meetings.page": {
+   "source": "page",
+   "read": "2026-12-26",
+   "seen": null
+  }
+ },
+ "meetings": [
+  {
+   "id": "staten-island-3-community-2027-01-1",
+   "body": "community",
+   "title": "Community Services Committee",
+   "date": "2027-01-05",
+   "start": "18:30",
+   "location": "CB3 District Office, 1243 Woodrow Road, 2nd Floor, Staten Island, NY 10309",
+   "address": "1243 Woodrow Road, Staten Island, NY 10309",
+   "note": "Public Hearing",
+   "status": "cancelled",
+   "sources": [
+    "https://www.nyc.gov/assets/statenislandcb3/downloads/pdf/2027/CB3_January_2027_Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "staten-island-3-traffic-2027-01-1",
+   "body": "traffic",
+   "title": "Traffic \u0026 Transportation Committee",
+   "date": "2027-01-06",
+   "start": "19:00",
+   "location": "CB3 District Office, 1243 Woodrow Road, 2nd Floor, Staten Island, NY 10309",
+   "address": "1243 Woodrow Road, Staten Island, NY 10309",
+   "note": "Public Hearing",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/statenislandcb3/downloads/pdf/2027/CB3_January_2027_Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "staten-island-3-parks-2027-01-1",
+   "body": "parks",
+   "title": "Parks \u0026 Recreation Committee",
+   "date": "2027-01-12",
+   "start": "18:30",
+   "location": "CB3 District Office, 1243 Woodrow Road, 2nd Floor, Staten Island, NY 10309",
+   "address": "1243 Woodrow Road, Staten Island, NY 10309",
+   "note": "Public Hearing",
+   "status": "cancelled",
+   "sources": [
+    "https://www.nyc.gov/assets/statenislandcb3/downloads/pdf/2027/CB3_January_2027_Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "staten-island-3-land-2027-01-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2027-01-13",
+   "start": "19:00",
+   "location": "CB3 District Office, 1243 Woodrow Road, 2nd Floor, Staten Island, NY 10309",
+   "address": "1243 Woodrow Road, Staten Island, NY 10309",
+   "note": "Public Hearing",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/statenislandcb3/downloads/pdf/2027/CB3_January_2027_Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "staten-island-3-board-2027-01-1",
+   "body": "board",
+   "title": "General Board Meeting \u0026 Public Hearing",
+   "date": "2027-01-26",
+   "start": "19:00",
+   "location": "CYO-MIV Community Center",
+   "address": "6541 Hylan Boulevard, Staten Island, NY 10309",
+   "note": "Public Hearing",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/statenislandcb3/downloads/pdf/2027/CB3_January_2027_Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  }
+ ]
+}

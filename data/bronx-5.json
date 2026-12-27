@@ -1,0 +1,597 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf": {
+   "source": "pdf",
+   "read": "2026-12-26",
+   "hash": "c236b01674d7414114e91468faaf4cd8",
+   "seen": [
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf",
+     "body": "executive",
+     "month": "2026-12",
+     "date": "2026-12-02",
+     "start": "18:00",
+     "location": "Davidson Community Center",
+     "address": "2038 Davidson Avenue, Bronx, NY 10453",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf",
+     "body": "municipal",
+     "month": "2026-12",
+     "date": "2026-12-03",
+     "start": "18:00",
+     "location": "Davidson Community Center",
+     "address": "2038 Davidson Avenue, Bronx, NY 10453",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf",
+     "body": "health",
+     "month": "2026-12",
+     "date": "2026-12-04",
+     "start": "16:00",
+     "location": "BronxWorks Morris Senior Center",
+     "address": "80 East 181st Street, Bronx, NY 10453",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf",
+     "body": "housing",
+     "month": "2026-12",
+     "date": "2026-12-07",
+     "start": "18:00",
+     "location": "Davidson Community Center",
+     "address": "2038 Davidson Avenue, Bronx, NY 10453",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf",
+     "body": "parks",
+     "month": "2026-12",
+     "date": "2026-12-07",
+     "start": "19:00",
+     "location": "Davidson Community Center",
+     "address": "2038 Davidson Avenue, Bronx, NY 10453",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf",
+     "body": "veterans",
+     "month": "2026-12",
+     "date": "2026-12-08",
+     "start": "18:00",
+     "location": "Davidson Community Center",
+     "address": "2038 Davidson Avenue, Bronx, NY 10453",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-09",
+     "start": "18:00",
+     "location": "Davidson Community Center",
+     "address": "2038 Davidson Avenue, Bronx, NY 10453",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf",
+     "body": "budget",
+     "month": "2026-12",
+     "date": "2026-12-10",
+     "start": "18:30",
+     "location": "Davidson Community Center",
+     "address": "2038 Davidson Avenue, Bronx, NY 10453",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf",
+     "body": "economic",
+     "month": "2026-12",
+     "date": "2026-12-14",
+     "start": "18:00",
+     "location": "Davidson Community Center",
+     "address": "2038 Davidson Avenue, Bronx, NY 10453",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf",
+     "body": "youth",
+     "month": "2026-12",
+     "date": "2026-12-16",
+     "start": "18:00",
+     "location": "Harmony Hub",
+     "address": "2001A Creston Avenue, Bronx, NY 10453",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf",
+     "body": "other",
+     "month": "2026-12",
+     "date": "2026-12-17",
+     "start": "17:00",
+     "title": "Public Hearing",
+     "location": "Davidson Community Center",
+     "address": "2038 Davidson Avenue, Bronx, NY 10453",
+     "note": "Aqueduct Walk ULURP proposal",
+     "status": "confirmed"
+    }
+   ]
+  },
+  "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf": {
+   "source": "pdf",
+   "read": "2026-12-26",
+   "hash": "43ac5600e0dc82654812ad40e7a3da1b",
+   "seen": [
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf",
+     "body": "housing",
+     "month": "2026-11",
+     "date": "2026-11-02",
+     "start": "18:00",
+     "location": "Davidson Community Center",
+     "address": "2038 Davidson Avenue, Bronx, NY 10453",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf",
+     "body": "executive",
+     "month": "2026-11",
+     "date": "2026-11-04",
+     "start": "18:00",
+     "location": "Davidson Community Center",
+     "address": "2038 Davidson Avenue, Bronx, NY 10453",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf",
+     "body": "municipal",
+     "month": "2026-11",
+     "date": "2026-11-05",
+     "start": "18:00",
+     "location": "Davidson Community Center",
+     "address": "2038 Davidson Avenue, Bronx, NY 10453",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf",
+     "body": "governance",
+     "month": "2026-11",
+     "date": "2026-11-05",
+     "start": "19:00",
+     "location": "Davidson Community Center",
+     "address": "2038 Davidson Avenue, Bronx, NY 10453",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf",
+     "body": "health",
+     "month": "2026-11",
+     "date": "2026-11-06",
+     "start": "16:00",
+     "location": "Davidson Community Center",
+     "address": "2038 Davidson Avenue, Bronx, NY 10453",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf",
+     "body": "economic",
+     "month": "2026-11",
+     "date": "2026-11-09",
+     "start": "18:00",
+     "location": "Union Community Health Center",
+     "address": "260 East 188th Street, Bronx, NY 10458",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf",
+     "body": "parks",
+     "month": "2026-11",
+     "date": "2026-11-09",
+     "start": "18:00",
+     "location": "Davidson Community Center",
+     "address": "2038 Davidson Avenue, Bronx, NY 10453",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf",
+     "body": "parks",
+     "month": "2026-11",
+     "date": "2026-11-10",
+     "start": "18:00",
+     "location": "Davidson Community Center",
+     "address": "2038 Davidson Avenue, Bronx, NY 10453",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf",
+     "body": "veterans",
+     "month": "2026-11",
+     "date": "2026-11-10",
+     "start": "18:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf",
+     "body": "budget",
+     "month": "2026-11",
+     "date": "2026-11-12",
+     "start": "18:00",
+     "location": "Davidson Community Center",
+     "address": "2038 Davidson Avenue, Bronx, NY 10453",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf",
+     "body": "board",
+     "month": "2026-11",
+     "date": "2026-11-18",
+     "start": "18:00",
+     "location": "Davidson Community Center",
+     "address": "2038 Davidson Avenue, Bronx, NY 10453",
+     "status": "confirmed"
+    }
+   ]
+  },
+  "https://www.nyc.gov/site/bronxcb5/calendar/calendar.page": {
+   "source": "page",
+   "read": "2026-12-26",
+   "seen": null
+  }
+ },
+ "meetings": [
+  {
+   "id": "bronx-5-housing-2026-11-1",
+   "body": "housing",
+   "title": "Housing, Land Use \u0026 Planning Committee",
+   "date": "2026-11-02",
+   "start": "18:00",
+   "location": "Davidson Community Center",
+   "address": "2038 Davidson Avenue, Bronx, NY 10453",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-5-executive-2026-11-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2026-11-04",
+   "start": "18:00",
+   "location": "Davidson Community Center",
+   "address": "2038 Davidson Avenue, Bronx, NY 10453",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-5-municipal-2026-11-1",
+   "body": "municipal",
+   "title": "Municipal Services Committee",
+   "date": "2026-11-05",
+   "start": "18:00",
+   "location": "Davidson Community Center",
+   "address": "2038 Davidson Avenue, Bronx, NY 10453",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-5-governance-2026-11-1",
+   "body": "governance",
+   "title": "Governance Committee",
+   "date": "2026-11-05",
+   "start": "19:00",
+   "location": "Davidson Community Center",
+   "address": "2038 Davidson Avenue, Bronx, NY 10453",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-5-health-2026-11-1",
+   "body": "health",
+   "title": "Health \u0026 Human Services Committee",
+   "date": "2026-11-06",
+   "start": "16:00",
+   "location": "Davidson Community Center",
+   "address": "2038 Davidson Avenue, Bronx, NY 10453",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-5-economic-2026-11-1",
+   "body": "economic",
+   "title": "Economic Development Committee",
+   "date": "2026-11-09",
+   "start": "18:00",
+   "location": "Union Community Health Center",
+   "address": "260 East 188th Street, Bronx, NY 10458",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-5-parks-2026-11-1",
+   "body": "parks",
+   "title": "Parks, Recreation \u0026 Cultural Affairs Committee",
+   "date": "2026-11-09",
+   "start": "18:00",
+   "location": "Davidson Community Center",
+   "address": "2038 Davidson Avenue, Bronx, NY 10453",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-5-parks-2026-11-2",
+   "body": "parks",
+   "title": "Parks, Recreation \u0026 Cultural Affairs Committee",
+   "date": "2026-11-10",
+   "start": "18:00",
+   "location": "Davidson Community Center",
+   "address": "2038 Davidson Avenue, Bronx, NY 10453",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-5-veterans-2026-11-1",
+   "body": "veterans",
+   "title": "Veterans Affairs Committee",
+   "date": "2026-11-10",
+   "start": "18:00",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-5-budget-2026-11-1",
+   "body": "budget",
+   "title": "Budget \u0026 Capital Planning Committee",
+   "date": "2026-11-12",
+   "start": "18:00",
+   "location": "Davidson Community Center",
+   "address": "2038 Davidson Avenue, Bronx, NY 10453",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-5-board-2026-11-1",
+   "body": "board",
+   "title": "General Board Meeting",
+   "date": "2026-11-18",
+   "start": "18:00",
+   "location": "Davidson Community Center",
+   "address": "2038 Davidson Avenue, Bronx, NY 10453",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-5-executive-2026-12-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2026-12-02",
+   "start": "18:00",
+   "location": "Davidson Community Center",
+   "address": "2038 Davidson Avenue, Bronx, NY 10453",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-5-municipal-2026-12-1",
+   "body": "municipal",
+   "title": "Municipal Services Committee",
+   "date": "2026-12-03",
+   "start": "18:00",
+   "location": "Davidson Community Center",
+   "address": "2038 Davidson Avenue, Bronx, NY 10453",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-5-health-2026-12-1",
+   "body": "health",
+   "title": "Health \u0026 Human Services Committee",
+   "date": "2026-12-04",
+   "start": "16:00",
+   "location": "BronxWorks Morris Senior Center",
+   "address": "80 East 181st Street, Bronx, NY 10453",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-5-housing-2026-12-1",
+   "body": "housing",
+   "title": "Housing, Land Use \u0026 Planning Committee",
+   "date": "2026-12-07",
+   "start": "18:00",
+   "location": "Davidson Community Center",
+   "address": "2038 Davidson Avenue, Bronx, NY 10453",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-5-parks-2026-12-1",
+   "body": "parks",
+   "title": "Parks, Recreation \u0026 Cultural Affairs Committee",
+   "date": "2026-12-07",
+   "start": "19:00",
+   "location": "Davidson Community Center",
+   "address": "2038 Davidson Avenue, Bronx, NY 10453",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-5-veterans-2026-12-1",
+   "body": "veterans",
+   "title": "Veterans Affairs Committee",
+   "date": "2026-12-08",
+   "start": "18:00",
+   "location": "Davidson Community Center",
+   "address": "2038 Davidson Avenue, Bronx, NY 10453",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-5-board-2026-12-1",
+   "body": "board",
+   "title": "General Board Meeting",
+   "date": "2026-12-09",
+   "start": "18:00",
+   "location": "Davidson Community Center",
+   "address": "2038 Davidson Avenue, Bronx, NY 10453",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-5-budget-2026-12-1",
+   "body": "budget",
+   "title": "Budget \u0026 Capital Planning Committee",
+   "date": "2026-12-10",
+   "start": "18:30",
+   "location": "Davidson Community Center",
+   "address": "2038 Davidson Avenue, Bronx, NY 10453",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-5-economic-2026-12-1",
+   "body": "economic",
+   "title": "Economic Development Committee",
+   "date": "2026-12-14",
+   "start": "18:00",
+   "location": "Davidson Community Center",
+   "address": "2038 Davidson Avenue, Bronx, NY 10453",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-5-youth-2026-12-1",
+   "body": "youth",
+   "title": "Youth Committee",
+   "date": "2026-12-16",
+   "start": "18:00",
+   "location": "Harmony Hub",
+   "address": "2001A Creston Avenue, Bronx, NY 10453",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-5-other-2026-12-1",
+   "body": "other",
+   "title": "Public Hearing",
+   "date": "2026-12-17",
+   "start": "17:00",
+   "location": "Davidson Community Center",
+   "address": "2038 Davidson Avenue, Bronx, NY 10453",
+   "note": "Aqueduct Walk ULURP proposal",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  }
+ ]
+}

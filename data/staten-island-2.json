@@ -1,0 +1,184 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/assets/statenislandcb2/downloads/pdf/2026/Community-Board-2-Calendar-January-2027.pdf": {
+   "source": "pdf",
+   "read": "2026-12-26",
+   "hash": "e6901febb2eed533e36e7cceb01a9ef3",
+   "seen": [
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/statenislandcb2/downloads/pdf/2026/Community-Board-2-Calendar-January-2027.pdf",
+     "body": "traffic",
+     "month": "2027-01",
+     "date": "2027-01-04",
+     "start": "19:00",
+     "location": "Executive Suites at the Garden, First Floor Conference Room",
+     "address": "1110 South Avenue, Staten Island, NY 10314",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/statenislandcb2/downloads/pdf/2026/Community-Board-2-Calendar-January-2027.pdf",
+     "body": "land",
+     "month": "2027-01",
+     "date": "2027-01-05",
+     "start": "19:00",
+     "location": "Executive Suites at the Garden, First Floor Conference Room",
+     "address": "1110 South Avenue, Staten Island, NY 10314",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/statenislandcb2/downloads/pdf/2026/Community-Board-2-Calendar-January-2027.pdf",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-19",
+     "start": "19:00",
+     "location": "Hilton Garden Inn, Fountain Room",
+     "address": "1100 South Avenue, Staten Island, NY 10314",
+     "status": "confirmed"
+    }
+   ]
+  },
+  "https://www.nyc.gov/assets/statenislandcb2/downloads/pdf/2026/Staten-Island-Community-Board-2-Calendar-December-2026.pdf": {
+   "source": "pdf",
+   "read": "2026-12-26",
+   "hash": "ddde20f3a6595c9850e06bfd4ab69b1e",
+   "seen": [
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/statenislandcb2/downloads/pdf/2026/Staten-Island-Community-Board-2-Calendar-December-2026.pdf",
+     "body": "land",
+     "month": "2026-12",
+     "date": "2026-12-01",
+     "start": "19:00",
+     "location": "Executive Suites at the Garden, First Floor Conference Room",
+     "address": "1110 South Avenue, Staten Island, NY 10314",
+     "note": "Followed by Aging and Health Services Committee Meeting",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/statenislandcb2/downloads/pdf/2026/Staten-Island-Community-Board-2-Calendar-December-2026.pdf",
+     "body": "aging",
+     "month": "2026-12",
+     "date": "2026-12-01",
+     "start": "19:30",
+     "location": "Executive Suites at the Garden, First Floor Conference Room",
+     "address": "1110 South Avenue, Staten Island, NY 10314",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/statenislandcb2/downloads/pdf/2026/Staten-Island-Community-Board-2-Calendar-December-2026.pdf",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-15",
+     "start": "19:00",
+     "location": "Hilton Garden Inn, Fountain Room",
+     "address": "1100 South Avenue, Staten Island, NY 10314",
+     "status": "confirmed"
+    }
+   ]
+  },
+  "https://www.nyc.gov/site/statenislandcb2/meetings/calendar.page": {
+   "source": "page",
+   "read": "2026-12-26",
+   "seen": null
+  }
+ },
+ "meetings": [
+  {
+   "id": "staten-island-2-land-2026-12-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2026-12-01",
+   "start": "19:00",
+   "location": "Executive Suites at the Garden, First Floor Conference Room",
+   "address": "1110 South Avenue, Staten Island, NY 10314",
+   "note": "Followed by Aging and Health Services Committee Meeting",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/statenislandcb2/downloads/pdf/2026/Staten-Island-Community-Board-2-Calendar-December-2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "staten-island-2-aging-2026-12-1",
+   "body": "aging",
+   "title": "Aging \u0026 Health Services Committee",
+   "date": "2026-12-01",
+   "start": "19:30",
+   "location": "Executive Suites at the Garden, First Floor Conference Room",
+   "address": "1110 South Avenue, Staten Island, NY 10314",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/statenislandcb2/downloads/pdf/2026/Staten-Island-Community-Board-2-Calendar-December-2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "staten-island-2-board-2026-12-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2026-12-15",
+   "start": "19:00",
+   "location": "Hilton Garden Inn, Fountain Room",
+   "address": "1100 South Avenue, Staten Island, NY 10314",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/statenislandcb2/downloads/pdf/2026/Staten-Island-Community-Board-2-Calendar-December-2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "staten-island-2-traffic-2027-01-1",
+   "body": "traffic",
+   "title": "Traffic, Transportation \u0026 Public Service Committee",
+   "date": "2027-01-04",
+   "start": "19:00",
+   "location": "Executive Suites at the Garden, First Floor Conference Room",
+   "address": "1110 South Avenue, Staten Island, NY 10314",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/statenislandcb2/downloads/pdf/2026/Community-Board-2-Calendar-January-2027.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "staten-island-2-land-2027-01-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2027-01-05",
+   "start": "19:00",
+   "location": "Executive Suites at the Garden, First Floor Conference Room",
+   "address": "1110 South Avenue, Staten Island, NY 10314",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/statenislandcb2/downloads/pdf/2026/Community-Board-2-Calendar-January-2027.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "staten-island-2-board-2027-01-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-01-19",
+   "start": "19:00",
+   "location": "Hilton Garden Inn, Fountain Room",
+   "address": "1100 South Avenue, Staten Island, NY 10314",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/statenislandcb2/downloads/pdf/2026/Community-Board-2-Calendar-January-2027.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  }
+ ]
+}

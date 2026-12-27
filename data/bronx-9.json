@@ -1,0 +1,312 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/assets/bronxcb9/pdf/BXCB9-Dec-2026-Calendar.pdf": {
+   "source": "pdf",
+   "read": "2026-12-26",
+   "hash": "f8a5ca0e8a7bb1e04ce74ed40f5dd5d1",
+   "seen": [
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb9/pdf/BXCB9-Dec-2026-Calendar.pdf",
+     "body": "social",
+     "month": "2026-12",
+     "date": "2026-12-01",
+     "start": "18:30",
+     "location": "Bronx CB9 Office, 1967 Turnbull Ave. Suite 201 Bronx, NY 10473",
+     "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb9/pdf/BXCB9-Dec-2026-Calendar.pdf",
+     "body": "safety",
+     "month": "2026-12",
+     "date": "2026-12-03",
+     "start": "19:00",
+     "location": "Bronx CB9 Office, 1967 Turnbull Ave. Suite 201 Bronx, NY 10473",
+     "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb9/pdf/BXCB9-Dec-2026-Calendar.pdf",
+     "body": "housing",
+     "month": "2026-12",
+     "date": "2026-12-07",
+     "start": "19:00",
+     "location": "Bronx CB9 Office, 1967 Turnbull Ave. Suite 201 Bronx, NY 10473",
+     "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb9/pdf/BXCB9-Dec-2026-Calendar.pdf",
+     "body": "parks",
+     "month": "2026-12",
+     "date": "2026-12-09",
+     "start": "19:00",
+     "location": "Bronx CB9 Office, 1967 Turnbull Ave. Suite 201 Bronx, NY 10473",
+     "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb9/pdf/BXCB9-Dec-2026-Calendar.pdf",
+     "body": "youth",
+     "month": "2026-12",
+     "date": "2026-12-10",
+     "start": "19:00",
+     "location": "Bronx CB9 Office, 1967 Turnbull Ave. Suite 201 Bronx, NY 10473",
+     "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb9/pdf/BXCB9-Dec-2026-Calendar.pdf",
+     "body": "land",
+     "month": "2026-12",
+     "date": "2026-12-14",
+     "start": "19:00",
+     "location": "Bronx CB9 Office, 1967 Turnbull Ave. Suite 201 Bronx, NY 10473",
+     "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb9/pdf/BXCB9-Dec-2026-Calendar.pdf",
+     "body": "executive",
+     "month": "2026-12",
+     "date": "2026-12-15",
+     "start": "19:00",
+     "location": "Bronx CB9 Office, 1967 Turnbull Ave. Suite 201 Bronx, NY 10473",
+     "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb9/pdf/BXCB9-Dec-2026-Calendar.pdf",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-17",
+     "start": "18:30",
+     "location": "El Texano Restaurant, 2031 Westchester Ave Bronx, NY 10462",
+     "address": "2031 Westchester Avenue, Bronx, NY 10462",
+     "status": "confirmed"
+    }
+   ]
+  },
+  "https://www.nyc.gov/site/bronxcb9/calendar/calendar.page": {
+   "source": "page",
+   "read": "2026-12-26",
+   "seen": [
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/bronxcb9/calendar/calendar.page",
+     "body": "housing",
+     "month": "2026-12",
+     "date": "2026-12-07",
+     "start": "19:00",
+     "location": "Bronx CB9 Office",
+     "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/bronxcb9/calendar/calendar.page",
+     "body": "social",
+     "month": "2026-12",
+     "date": "2026-12-01",
+     "start": "18:30",
+     "location": "Bronx CB9 Office",
+     "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/bronxcb9/calendar/calendar.page",
+     "body": "safety",
+     "month": "2026-12",
+     "date": "2026-12-03",
+     "start": "19:00",
+     "location": "Bronx CB9 Office",
+     "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/bronxcb9/calendar/calendar.page",
+     "body": "land",
+     "month": "2026-12",
+     "date": "2026-12-14",
+     "start": "19:00",
+     "location": "Bronx CB9 Office",
+     "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/bronxcb9/calendar/calendar.page",
+     "body": "parks",
+     "month": "2026-12",
+     "date": "2026-12-09",
+     "start": "19:00",
+     "location": "Bronx CB9 Office",
+     "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/bronxcb9/calendar/calendar.page",
+     "body": "youth",
+     "month": "2026-12",
+     "date": "2026-12-10",
+     "start": "19:00",
+     "location": "Bronx CB9 Office",
+     "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/bronxcb9/calendar/calendar.page",
+     "body": "executive",
+     "month": "2026-12",
+     "date": "2026-12-15",
+     "start": "19:00",
+     "location": "Bronx CB9 Office",
+     "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "bronx-9-social-2026-12-1",
+   "body": "social",
+   "title": "Social Services Committee",
+   "date": "2026-12-01",
+   "start": "18:30",
+   "location": "Bronx CB9 Office",
+   "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb9/calendar/calendar.page",
+    "https://www.nyc.gov/assets/bronxcb9/pdf/BXCB9-Dec-2026-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-9-safety-2026-12-1",
+   "body": "safety",
+   "title": "Public Safety \u0026 Transportation Committee",
+   "date": "2026-12-03",
+   "start": "19:00",
+   "location": "Bronx CB9 Office",
+   "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb9/calendar/calendar.page",
+    "https://www.nyc.gov/assets/bronxcb9/pdf/BXCB9-Dec-2026-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-9-housing-2026-12-1",
+   "body": "housing",
+   "title": "Homes \u0026 Housing Committee",
+   "date": "2026-12-07",
+   "start": "19:00",
+   "location": "Bronx CB9 Office",
+   "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb9/calendar/calendar.page",
+    "https://www.nyc.gov/assets/bronxcb9/pdf/BXCB9-Dec-2026-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-9-parks-2026-12-1",
+   "body": "parks",
+   "title": "Parks \u0026 Recreation Committee",
+   "date": "2026-12-09",
+   "start": "19:00",
+   "location": "Bronx CB9 Office",
+   "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb9/calendar/calendar.page",
+    "https://www.nyc.gov/assets/bronxcb9/pdf/BXCB9-Dec-2026-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-9-youth-2026-12-1",
+   "body": "youth",
+   "title": "Youth \u0026 Education Committee",
+   "date": "2026-12-10",
+   "start": "19:00",
+   "location": "Bronx CB9 Office",
+   "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb9/calendar/calendar.page",
+    "https://www.nyc.gov/assets/bronxcb9/pdf/BXCB9-Dec-2026-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-9-land-2026-12-1",
+   "body": "land",
+   "title": "Land, Zoning \u0026 Planning Committee",
+   "date": "2026-12-14",
+   "start": "19:00",
+   "location": "Bronx CB9 Office",
+   "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb9/calendar/calendar.page",
+    "https://www.nyc.gov/assets/bronxcb9/pdf/BXCB9-Dec-2026-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-9-executive-2026-12-1",
+   "body": "executive",
+   "title": "Executive \u0026 Operations Committee",
+   "date": "2026-12-15",
+   "start": "19:00",
+   "location": "Bronx CB9 Office",
+   "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb9/calendar/calendar.page",
+    "https://www.nyc.gov/assets/bronxcb9/pdf/BXCB9-Dec-2026-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-9-board-2026-12-1",
+   "body": "board",
+   "title": "General Board Meeting",
+   "date": "2026-12-17",
+   "start": "18:30",
+   "location": "El Texano Restaurant, 2031 Westchester Ave Bronx, NY 10462",
+   "address": "2031 Westchester Avenue, Bronx, NY 10462",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb9/pdf/BXCB9-Dec-2026-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  }
+ ]
+}

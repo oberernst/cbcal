@@ -1,0 +1,269 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/assets/queenscb8/downloads/pdf/2025/2026-Board-Meeting-Date.pdf": {
+   "source": "pdf",
+   "read": "2026-12-26",
+   "hash": "41e0425ae39b5821daacfa6a6984cf07",
+   "seen": [
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb8/downloads/pdf/2025/2026-Board-Meeting-Date.pdf",
+     "body": "board",
+     "month": "2026-01",
+     "date": "2026-01-07",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb8/downloads/pdf/2025/2026-Board-Meeting-Date.pdf",
+     "body": "board",
+     "month": "2026-02",
+     "date": "2026-02-11",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb8/downloads/pdf/2025/2026-Board-Meeting-Date.pdf",
+     "body": "board",
+     "month": "2026-03",
+     "date": "2026-03-11",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb8/downloads/pdf/2025/2026-Board-Meeting-Date.pdf",
+     "body": "board",
+     "month": "2026-04",
+     "date": "2026-04-15",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb8/downloads/pdf/2025/2026-Board-Meeting-Date.pdf",
+     "body": "board",
+     "month": "2026-05",
+     "date": "2026-05-13",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb8/downloads/pdf/2025/2026-Board-Meeting-Date.pdf",
+     "body": "board",
+     "month": "2026-06",
+     "date": "2026-06-10",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb8/downloads/pdf/2025/2026-Board-Meeting-Date.pdf",
+     "body": "board",
+     "month": "2026-09",
+     "date": "2026-09-09",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb8/downloads/pdf/2025/2026-Board-Meeting-Date.pdf",
+     "body": "board",
+     "month": "2026-10",
+     "date": "2026-10-14",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb8/downloads/pdf/2025/2026-Board-Meeting-Date.pdf",
+     "body": "board",
+     "month": "2026-11",
+     "date": "2026-11-18",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb8/downloads/pdf/2025/2026-Board-Meeting-Date.pdf",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-09",
+     "status": "confirmed"
+    }
+   ]
+  },
+  "https://www.nyc.gov/site/queenscb8/calendar/calendar.page": {
+   "source": "page",
+   "read": "2026-12-26",
+   "seen": null
+  }
+ },
+ "meetings": [
+  {
+   "id": "queens-8-board-2026-01-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2026-01-07",
+   "location": "Hillcrest Jewish Center",
+   "address": "183-02 Union Turnpike, Fresh Meadows, NY 11366",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a place, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb8/downloads/pdf/2025/2026-Board-Meeting-Date.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-8-board-2026-02-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2026-02-11",
+   "location": "Hillcrest Jewish Center",
+   "address": "183-02 Union Turnpike, Fresh Meadows, NY 11366",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a place, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb8/downloads/pdf/2025/2026-Board-Meeting-Date.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-8-board-2026-03-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2026-03-11",
+   "location": "Hillcrest Jewish Center",
+   "address": "183-02 Union Turnpike, Fresh Meadows, NY 11366",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a place, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb8/downloads/pdf/2025/2026-Board-Meeting-Date.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-8-board-2026-04-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2026-04-15",
+   "location": "Hillcrest Jewish Center",
+   "address": "183-02 Union Turnpike, Fresh Meadows, NY 11366",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a place, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb8/downloads/pdf/2025/2026-Board-Meeting-Date.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-8-board-2026-05-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2026-05-13",
+   "location": "Hillcrest Jewish Center",
+   "address": "183-02 Union Turnpike, Fresh Meadows, NY 11366",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a place, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb8/downloads/pdf/2025/2026-Board-Meeting-Date.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-8-board-2026-06-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2026-06-10",
+   "location": "Hillcrest Jewish Center",
+   "address": "183-02 Union Turnpike, Fresh Meadows, NY 11366",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a place, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb8/downloads/pdf/2025/2026-Board-Meeting-Date.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-8-board-2026-09-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2026-09-09",
+   "location": "Hillcrest Jewish Center",
+   "address": "183-02 Union Turnpike, Fresh Meadows, NY 11366",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a place, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb8/downloads/pdf/2025/2026-Board-Meeting-Date.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-8-board-2026-10-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2026-10-14",
+   "location": "Hillcrest Jewish Center",
+   "address": "183-02 Union Turnpike, Fresh Meadows, NY 11366",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a place, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb8/downloads/pdf/2025/2026-Board-Meeting-Date.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-8-board-2026-11-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2026-11-18",
+   "location": "Hillcrest Jewish Center",
+   "address": "183-02 Union Turnpike, Fresh Meadows, NY 11366",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a place, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb8/downloads/pdf/2025/2026-Board-Meeting-Date.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-8-board-2026-12-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2026-12-09",
+   "location": "Hillcrest Jewish Center",
+   "address": "183-02 Union Turnpike, Fresh Meadows, NY 11366",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a place, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb8/downloads/pdf/2025/2026-Board-Meeting-Date.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  }
+ ]
+}

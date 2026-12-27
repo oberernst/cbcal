@@ -1,0 +1,312 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/December-2026-Revised.pdf": {
+   "source": "pdf",
+   "read": "2026-12-26",
+   "hash": "a1304c1993415472278e8056a6cba4f6",
+   "seen": [
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/December-2026-Revised.pdf",
+     "body": "education",
+     "month": "2026-12",
+     "date": "2026-12-02",
+     "start": "18:30",
+     "location": "Online",
+     "note": "Webinar ID: 826 3535 7137; By Phone: (646) 558-8656",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/December-2026-Revised.pdf",
+     "body": "housing",
+     "month": "2026-12",
+     "date": "2026-12-08",
+     "start": "18:30",
+     "location": "The Bedford Community Room",
+     "address": "211 East 203rd Street, Bronx, NY 10458",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/December-2026-Revised.pdf",
+     "body": "executive",
+     "month": "2026-12",
+     "date": "2026-12-14",
+     "start": "18:30",
+     "location": "The Bedford Community Room",
+     "address": "211 East 203rd Street, Bronx, NY 10458",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/December-2026-Revised.pdf",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-15",
+     "start": "18:30",
+     "location": "KIPP Public Schools",
+     "address": "2720 Jerome Avenue, Bronx, NY 10468",
+     "status": "confirmed"
+    }
+   ]
+  },
+  "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/November-2026.pdf": {
+   "source": "pdf",
+   "read": "2026-12-26",
+   "hash": "58e994b3d17684e574d04d2d190608a5",
+   "seen": [
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/November-2026.pdf",
+     "body": "education",
+     "month": "2026-11",
+     "date": "2026-11-04",
+     "start": "18:30",
+     "location": "Bronx Library Center",
+     "address": "310 East Kingsbridge Road, Bronx, NY 10458",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/November-2026.pdf",
+     "body": "municipal",
+     "month": "2026-11",
+     "date": "2026-11-05",
+     "start": "18:30",
+     "location": "The Bedford Community Room",
+     "address": "211 East 203rd Street, Bronx, NY 10458",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/November-2026.pdf",
+     "body": "parks",
+     "month": "2026-11",
+     "date": "2026-11-09",
+     "start": "18:30",
+     "location": "Williamsbridge Oval Recreation Center",
+     "address": "3225 Reservoir Oval East, Bronx, NY 10467",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/November-2026.pdf",
+     "body": "housing",
+     "month": "2026-11",
+     "date": "2026-11-10",
+     "start": "18:30",
+     "location": "The Bedford Community Room",
+     "address": "211 East 203rd Street, Bronx, NY 10458",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/November-2026.pdf",
+     "body": "executive",
+     "month": "2026-11",
+     "date": "2026-11-12",
+     "start": "18:30",
+     "location": "The Bedford Community Room",
+     "address": "211 East 203rd Street, Bronx, NY 10458",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/November-2026.pdf",
+     "body": "board",
+     "month": "2026-11",
+     "date": "2026-11-17",
+     "start": "18:30",
+     "location": "Monroe University - Mintz Auditorium, 2501 Jerome Ave",
+     "address": "2501 Jerome Avenue, Bronx, NY 10468",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/November-2026.pdf",
+     "body": "veterans",
+     "month": "2026-11",
+     "date": "2026-11-18",
+     "start": "18:30",
+     "location": "Bronx Library Center",
+     "address": "310 East Kingsbridge Road, Bronx, NY 10458",
+     "status": "confirmed"
+    }
+   ]
+  },
+  "https://www.nyc.gov/site/bronxcb7/calendar/calendar.page": {
+   "source": "page",
+   "read": "2026-12-26",
+   "seen": null
+  }
+ },
+ "meetings": [
+  {
+   "id": "bronx-7-education-2026-11-1",
+   "body": "education",
+   "title": "Education, Youth \u0026 Libraries Committee",
+   "date": "2026-11-04",
+   "start": "18:30",
+   "location": "Bronx Library Center",
+   "address": "310 East Kingsbridge Road, Bronx, NY 10458",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/November-2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-7-municipal-2026-11-1",
+   "body": "municipal",
+   "title": "Municipal Services Committee",
+   "date": "2026-11-05",
+   "start": "18:30",
+   "location": "The Bedford Community Room",
+   "address": "211 East 203rd Street, Bronx, NY 10458",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/November-2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-7-parks-2026-11-1",
+   "body": "parks",
+   "title": "Parks, Recreation \u0026 Cultural Affairs Committee",
+   "date": "2026-11-09",
+   "start": "18:30",
+   "location": "Williamsbridge Oval Recreation Center",
+   "address": "3225 Reservoir Oval East, Bronx, NY 10467",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/November-2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-7-housing-2026-11-1",
+   "body": "housing",
+   "title": "Housing, Land Use \u0026 Economic Development Committee",
+   "date": "2026-11-10",
+   "start": "18:30",
+   "location": "The Bedford Community Room",
+   "address": "211 East 203rd Street, Bronx, NY 10458",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/November-2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-7-executive-2026-11-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2026-11-12",
+   "start": "18:30",
+   "location": "The Bedford Community Room",
+   "address": "211 East 203rd Street, Bronx, NY 10458",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/November-2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-7-board-2026-11-1",
+   "body": "board",
+   "title": "General Board Meeting",
+   "date": "2026-11-17",
+   "start": "18:30",
+   "location": "Monroe University - Mintz Auditorium, 2501 Jerome Ave",
+   "address": "2501 Jerome Avenue, Bronx, NY 10468",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/November-2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-7-veterans-2026-11-1",
+   "body": "veterans",
+   "title": "Veterans Affairs \u0026 Human Services Committee",
+   "date": "2026-11-18",
+   "start": "18:30",
+   "location": "Bronx Library Center",
+   "address": "310 East Kingsbridge Road, Bronx, NY 10458",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/November-2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-7-education-2026-12-1",
+   "body": "education",
+   "title": "Education, Youth \u0026 Libraries Committee",
+   "date": "2026-12-02",
+   "start": "18:30",
+   "location": "Online",
+   "note": "Webinar ID: 826 3535 7137; By Phone: (646) 558-8656",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/December-2026-Revised.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-7-housing-2026-12-1",
+   "body": "housing",
+   "title": "Housing, Land Use \u0026 Economic Development Committee",
+   "date": "2026-12-08",
+   "start": "18:30",
+   "location": "The Bedford Community Room",
+   "address": "211 East 203rd Street, Bronx, NY 10458",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/December-2026-Revised.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-7-executive-2026-12-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2026-12-14",
+   "start": "18:30",
+   "location": "The Bedford Community Room",
+   "address": "211 East 203rd Street, Bronx, NY 10458",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/December-2026-Revised.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-7-board-2026-12-1",
+   "body": "board",
+   "title": "General Board Meeting",
+   "date": "2026-12-15",
+   "start": "18:30",
+   "location": "KIPP Public Schools",
+   "address": "2720 Jerome Avenue, Bronx, NY 10468",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/December-2026-Revised.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  }
+ ]
+}

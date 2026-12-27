@@ -1,0 +1,582 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2026-CB1-Calendars-5.pdf": {
+   "source": "pdf",
+   "read": "2026-12-26",
+   "hash": "ef7eee9e8ae74c9983cb8a4cd5eaf028",
+   "seen": [
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2026-CB1-Calendars-5.pdf",
+     "body": "licenses",
+     "month": "2026-12",
+     "date": "2026-12-02",
+     "start": "18:00",
+     "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+     "address": "3024 Third Avenue, Bronx, NY 10455",
+     "note": "Committee Meeting",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2026-CB1-Calendars-5.pdf",
+     "body": "municipal",
+     "month": "2026-12",
+     "date": "2026-12-03",
+     "start": "18:00",
+     "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+     "address": "3024 Third Avenue, Bronx, NY 10455",
+     "note": "Committee Meeting",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2026-CB1-Calendars-5.pdf",
+     "body": "housing",
+     "month": "2026-12",
+     "date": "2026-12-07",
+     "start": "18:00",
+     "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+     "address": "3024 Third Avenue, Bronx, NY 10455",
+     "note": "Committee Meeting",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2026-CB1-Calendars-5.pdf",
+     "body": "economic",
+     "month": "2026-12",
+     "date": "2026-12-08",
+     "start": "18:00",
+     "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+     "address": "3024 Third Avenue, Bronx, NY 10455",
+     "note": "Committee Meeting",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2026-CB1-Calendars-5.pdf",
+     "body": "seniors",
+     "month": "2026-12",
+     "date": "2026-12-09",
+     "start": "13:00",
+     "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+     "address": "3024 Third Avenue, Bronx, NY 10455",
+     "note": "Committee Meeting",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2026-CB1-Calendars-5.pdf",
+     "body": "education",
+     "month": "2026-12",
+     "date": "2026-12-09",
+     "start": "18:00",
+     "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+     "address": "3024 Third Avenue, Bronx, NY 10455",
+     "note": "Committee Meeting",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2026-CB1-Calendars-5.pdf",
+     "body": "policy",
+     "month": "2026-12",
+     "date": "2026-12-10",
+     "start": "18:00",
+     "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+     "address": "3024 Third Avenue, Bronx, NY 10455",
+     "note": "Committee Meeting",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2026-CB1-Calendars-5.pdf",
+     "body": "health",
+     "month": "2026-12",
+     "date": "2026-12-14",
+     "start": "18:00",
+     "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+     "address": "3024 Third Avenue, Bronx, NY 10455",
+     "note": "Committee Meeting",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2026-CB1-Calendars-5.pdf",
+     "body": "executive",
+     "month": "2026-12",
+     "date": "2026-12-16",
+     "start": "18:00",
+     "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+     "address": "3024 Third Avenue, Bronx, NY 10455",
+     "note": "Board Meeting",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2026-CB1-Calendars-5.pdf",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-17",
+     "start": "18:00",
+     "note": "Board Meeting",
+     "status": "confirmed"
+    }
+   ]
+  },
+  "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2027-CB1-Calendars-1.pdf": {
+   "source": "pdf",
+   "read": "2026-12-26",
+   "hash": "9e97baaf93d97b6dfe171ddc10e3426f",
+   "seen": [
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2027-CB1-Calendars-1.pdf",
+     "body": "housing",
+     "month": "2027-01",
+     "date": "2027-01-04",
+     "start": "18:00",
+     "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+     "address": "3024 Third Avenue, Bronx, NY 10455",
+     "note": "Committee Meeting",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2027-CB1-Calendars-1.pdf",
+     "body": "executive",
+     "month": "2027-01",
+     "date": "2027-01-05",
+     "start": "18:00",
+     "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+     "address": "3024 Third Avenue, Bronx, NY 10455",
+     "note": "Board Meeting",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2027-CB1-Calendars-1.pdf",
+     "body": "municipal",
+     "month": "2027-01",
+     "date": "2027-01-07",
+     "start": "18:00",
+     "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+     "address": "3024 Third Avenue, Bronx, NY 10455",
+     "note": "Committee Meeting",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2027-CB1-Calendars-1.pdf",
+     "body": "licenses",
+     "month": "2027-01",
+     "date": "2027-01-12",
+     "start": "18:00",
+     "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+     "address": "3024 Third Avenue, Bronx, NY 10455",
+     "note": "Committee Meeting",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2027-CB1-Calendars-1.pdf",
+     "body": "seniors",
+     "month": "2027-01",
+     "date": "2027-01-13",
+     "start": "13:00",
+     "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+     "address": "3024 Third Avenue, Bronx, NY 10455",
+     "note": "Committee Meeting",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2027-CB1-Calendars-1.pdf",
+     "body": "education",
+     "month": "2027-01",
+     "date": "2027-01-13",
+     "start": "18:30",
+     "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+     "address": "3024 Third Avenue, Bronx, NY 10455",
+     "note": "Committee Meeting",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2027-CB1-Calendars-1.pdf",
+     "body": "economic",
+     "month": "2027-01",
+     "date": "2027-01-19",
+     "start": "18:00",
+     "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+     "address": "3024 Third Avenue, Bronx, NY 10455",
+     "note": "Committee Meeting",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2027-CB1-Calendars-1.pdf",
+     "body": "health",
+     "month": "2027-01",
+     "date": "2027-01-20",
+     "start": "18:00",
+     "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+     "address": "3024 Third Avenue, Bronx, NY 10455",
+     "note": "Committee Meeting",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2027-CB1-Calendars-1.pdf",
+     "body": "policy",
+     "month": "2027-01",
+     "date": "2027-01-21",
+     "start": "18:00",
+     "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+     "address": "3024 Third Avenue, Bronx, NY 10455",
+     "note": "Committee Meeting",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2027-CB1-Calendars-1.pdf",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-28",
+     "start": "18:00",
+     "location": "Lincoln Hospital",
+     "address": "234 East 149th Street, Bronx, NY 10451",
+     "note": "Board Meeting",
+     "status": "confirmed"
+    }
+   ]
+  },
+  "https://www.nyc.gov/site/bronxcb1/calendar/calendar.page": {
+   "source": "page",
+   "read": "2026-12-26",
+   "seen": null
+  }
+ },
+ "meetings": [
+  {
+   "id": "bronx-1-licenses-2026-12-1",
+   "body": "licenses",
+   "title": "License \u0026 Permits Committee",
+   "date": "2026-12-02",
+   "start": "18:00",
+   "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+   "address": "3024 Third Avenue, Bronx, NY 10455",
+   "note": "Committee Meeting",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2026-CB1-Calendars-5.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-1-municipal-2026-12-1",
+   "body": "municipal",
+   "title": "Municipal Services \u0026 Environmental Justice Committee",
+   "date": "2026-12-03",
+   "start": "18:00",
+   "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+   "address": "3024 Third Avenue, Bronx, NY 10455",
+   "note": "Committee Meeting",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2026-CB1-Calendars-5.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-1-housing-2026-12-1",
+   "body": "housing",
+   "title": "Public \u0026 Transitional Housing Committee",
+   "date": "2026-12-07",
+   "start": "18:00",
+   "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+   "address": "3024 Third Avenue, Bronx, NY 10455",
+   "note": "Committee Meeting",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2026-CB1-Calendars-5.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-1-economic-2026-12-1",
+   "body": "economic",
+   "title": "Economic Development, Land Use, Housing \u0026 Zoning Committee",
+   "date": "2026-12-08",
+   "start": "18:00",
+   "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+   "address": "3024 Third Avenue, Bronx, NY 10455",
+   "note": "Committee Meeting",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2026-CB1-Calendars-5.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-1-seniors-2026-12-1",
+   "body": "seniors",
+   "title": "Seniors \u0026 Aging Committee",
+   "date": "2026-12-09",
+   "start": "13:00",
+   "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+   "address": "3024 Third Avenue, Bronx, NY 10455",
+   "note": "Committee Meeting",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2026-CB1-Calendars-5.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-1-education-2026-12-1",
+   "body": "education",
+   "title": "Education, Youth \u0026 Young Adult Committee",
+   "date": "2026-12-09",
+   "start": "18:00",
+   "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+   "address": "3024 Third Avenue, Bronx, NY 10455",
+   "note": "Committee Meeting",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2026-CB1-Calendars-5.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-1-policy-2026-12-1",
+   "body": "policy",
+   "title": "Policy, Legislation \u0026 Immigration Committee",
+   "date": "2026-12-10",
+   "start": "18:00",
+   "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+   "address": "3024 Third Avenue, Bronx, NY 10455",
+   "note": "Committee Meeting",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2026-CB1-Calendars-5.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-1-health-2026-12-1",
+   "body": "health",
+   "title": "Health, Human \u0026 LGBTQIA+ Committee",
+   "date": "2026-12-14",
+   "start": "18:00",
+   "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+   "address": "3024 Third Avenue, Bronx, NY 10455",
+   "note": "Committee Meeting",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2026-CB1-Calendars-5.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-1-executive-2026-12-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2026-12-16",
+   "start": "18:00",
+   "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+   "address": "3024 Third Avenue, Bronx, NY 10455",
+   "note": "Board Meeting",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2026-CB1-Calendars-5.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-1-board-2026-12-1",
+   "body": "board",
+   "title": "General Board Meeting",
+   "date": "2026-12-17",
+   "start": "18:00",
+   "note": "Board Meeting",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2026-CB1-Calendars-5.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-1-housing-2027-01-1",
+   "body": "housing",
+   "title": "Public \u0026 Transitional Housing Committee",
+   "date": "2027-01-04",
+   "start": "18:00",
+   "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+   "address": "3024 Third Avenue, Bronx, NY 10455",
+   "note": "Committee Meeting",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2027-CB1-Calendars-1.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-1-executive-2027-01-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2027-01-05",
+   "start": "18:00",
+   "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+   "address": "3024 Third Avenue, Bronx, NY 10455",
+   "note": "Board Meeting",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2027-CB1-Calendars-1.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-1-municipal-2027-01-1",
+   "body": "municipal",
+   "title": "Municipal Services \u0026 Environmental Justice Committee",
+   "date": "2027-01-07",
+   "start": "18:00",
+   "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+   "address": "3024 Third Avenue, Bronx, NY 10455",
+   "note": "Committee Meeting",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2027-CB1-Calendars-1.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-1-licenses-2027-01-1",
+   "body": "licenses",
+   "title": "License \u0026 Permits Committee",
+   "date": "2027-01-12",
+   "start": "18:00",
+   "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+   "address": "3024 Third Avenue, Bronx, NY 10455",
+   "note": "Committee Meeting",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2027-CB1-Calendars-1.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-1-seniors-2027-01-1",
+   "body": "seniors",
+   "title": "Seniors \u0026 Aging Committee",
+   "date": "2027-01-13",
+   "start": "13:00",
+   "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+   "address": "3024 Third Avenue, Bronx, NY 10455",
+   "note": "Committee Meeting",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2027-CB1-Calendars-1.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-1-education-2027-01-1",
+   "body": "education",
+   "title": "Education, Youth \u0026 Young Adult Committee",
+   "date": "2027-01-13",
+   "start": "18:30",
+   "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+   "address": "3024 Third Avenue, Bronx, NY 10455",
+   "note": "Committee Meeting",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2027-CB1-Calendars-1.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-1-economic-2027-01-1",
+   "body": "economic",
+   "title": "Economic Development, Land Use, Housing \u0026 Zoning Committee",
+   "date": "2027-01-19",
+   "start": "18:00",
+   "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+   "address": "3024 Third Avenue, Bronx, NY 10455",
+   "note": "Committee Meeting",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2027-CB1-Calendars-1.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-1-health-2027-01-1",
+   "body": "health",
+   "title": "Health, Human \u0026 LGBTQIA+ Committee",
+   "date": "2027-01-20",
+   "start": "18:00",
+   "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+   "address": "3024 Third Avenue, Bronx, NY 10455",
+   "note": "Committee Meeting",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2027-CB1-Calendars-1.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-1-policy-2027-01-1",
+   "body": "policy",
+   "title": "Policy, Legislation \u0026 Immigration Committee",
+   "date": "2027-01-21",
+   "start": "18:00",
+   "location": "CB1 Office, 3024 Third Ave, Bronx, NY 10455",
+   "address": "3024 Third Avenue, Bronx, NY 10455",
+   "note": "Committee Meeting",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2027-CB1-Calendars-1.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "bronx-1-board-2027-01-1",
+   "body": "board",
+   "title": "General Board Meeting",
+   "date": "2027-01-28",
+   "start": "18:00",
+   "location": "Lincoln Hospital",
+   "address": "234 East 149th Street, Bronx, NY 10451",
+   "note": "Board Meeting",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2027-CB1-Calendars-1.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  }
+ ]
+}

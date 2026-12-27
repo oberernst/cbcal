@@ -1,0 +1,548 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf": {
+   "source": "pdf",
+   "read": "2026-12-26",
+   "hash": "7b13de96563c58026e7639e4bb725356",
+   "seen": [
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf",
+     "body": "economic",
+     "month": "2026-11",
+     "date": "2026-11-02",
+     "start": "19:00",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf",
+     "body": "parks",
+     "month": "2026-11",
+     "date": "2026-11-04",
+     "start": "19:00",
+     "location": "Online",
+     "status": "cancelled"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf",
+     "body": "executive",
+     "month": "2026-11",
+     "date": "2026-11-05",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf",
+     "body": "transportation",
+     "month": "2026-11",
+     "date": "2026-11-10",
+     "start": "18:00",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf",
+     "body": "land",
+     "month": "2026-11",
+     "date": "2026-11-12",
+     "start": "19:00",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf",
+     "body": "youth",
+     "month": "2026-11",
+     "date": "2026-11-13",
+     "location": "Online",
+     "note": "TBD",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf",
+     "body": "education",
+     "month": "2026-11",
+     "date": "2026-11-16",
+     "start": "19:00",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf",
+     "body": "board",
+     "month": "2026-11",
+     "date": "2026-11-18",
+     "start": "19:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf",
+     "body": "sanitation",
+     "month": "2026-11",
+     "date": "2026-11-23",
+     "start": "19:00",
+     "location": "Online",
+     "status": "cancelled"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf",
+     "body": "safety",
+     "month": "2026-11",
+     "date": "2026-11-24",
+     "start": "19:00",
+     "location": "Online",
+     "status": "cancelled"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf",
+     "body": "seniors",
+     "month": "2026-11",
+     "date": "2026-11-25",
+     "start": "19:00",
+     "location": "Online",
+     "status": "cancelled"
+    }
+   ]
+  },
+  "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf": {
+   "source": "pdf",
+   "read": "2026-12-26",
+   "hash": "71fa2798175c13d8a0206439bcff8097",
+   "seen": [
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf",
+     "body": "land",
+     "month": "2026-12",
+     "date": "2026-12-01",
+     "start": "19:00",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf",
+     "body": "parks",
+     "month": "2026-12",
+     "date": "2026-12-02",
+     "start": "19:00",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf",
+     "body": "executive",
+     "month": "2026-12",
+     "date": "2026-12-03",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf",
+     "body": "economic",
+     "month": "2026-12",
+     "date": "2026-12-07",
+     "start": "19:00",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf",
+     "body": "transportation",
+     "month": "2026-12",
+     "date": "2026-12-08",
+     "start": "18:00",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf",
+     "body": "youth",
+     "month": "2026-12",
+     "date": "2026-12-11",
+     "location": "Online",
+     "note": "TBD",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf",
+     "body": "education",
+     "month": "2026-12",
+     "date": "2026-12-14",
+     "start": "19:00",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-16",
+     "start": "19:00",
+     "note": "Please check with the office or on our Facebook page for meeting location details.",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf",
+     "body": "safety",
+     "month": "2026-12",
+     "date": "2026-12-22",
+     "start": "19:00",
+     "location": "Online",
+     "status": "cancelled"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf",
+     "body": "seniors",
+     "month": "2026-12",
+     "date": "2026-12-23",
+     "start": "19:00",
+     "location": "Online",
+     "status": "cancelled"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf",
+     "body": "sanitation",
+     "month": "2026-12",
+     "date": "2026-12-28",
+     "start": "19:00",
+     "location": "Online",
+     "status": "confirmed"
+    }
+   ]
+  },
+  "https://www.nyc.gov/site/queenscb12/calendar/calendar.page": {
+   "source": "page",
+   "read": "2026-12-26",
+   "seen": null
+  }
+ },
+ "meetings": [
+  {
+   "id": "queens-12-economic-2026-11-1",
+   "body": "economic",
+   "title": "Economic Development Committee",
+   "date": "2026-11-02",
+   "start": "19:00",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-12-parks-2026-11-1",
+   "body": "parks",
+   "title": "Parks, Arts \u0026 Culture Committee",
+   "date": "2026-11-04",
+   "start": "19:00",
+   "location": "Online",
+   "status": "cancelled",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-12-executive-2026-11-1",
+   "body": "executive",
+   "title": "Executive Board Committee",
+   "date": "2026-11-05",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-12-transportation-2026-11-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2026-11-10",
+   "start": "18:00",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-12-land-2026-11-1",
+   "body": "land",
+   "title": "Land Use \u0026 Environmental Committee",
+   "date": "2026-11-12",
+   "start": "19:00",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-12-youth-2026-11-1",
+   "body": "youth",
+   "title": "Youth Committee",
+   "date": "2026-11-13",
+   "location": "Online",
+   "note": "TBD",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-12-education-2026-11-1",
+   "body": "education",
+   "title": "Education Committee",
+   "date": "2026-11-16",
+   "start": "19:00",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-12-board-2026-11-1",
+   "body": "board",
+   "title": "General Board Meeting",
+   "date": "2026-11-18",
+   "start": "19:00",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-12-sanitation-2026-11-1",
+   "body": "sanitation",
+   "title": "Sanitation Committee",
+   "date": "2026-11-23",
+   "start": "19:00",
+   "location": "Online",
+   "status": "cancelled",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-12-safety-2026-11-1",
+   "body": "safety",
+   "title": "Public Safety \u0026 Quality of Life Committee",
+   "date": "2026-11-24",
+   "start": "19:00",
+   "location": "Online",
+   "status": "cancelled",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-12-seniors-2026-11-1",
+   "body": "seniors",
+   "title": "Senior Citizen \u0026 Health Committee",
+   "date": "2026-11-25",
+   "start": "19:00",
+   "location": "Online",
+   "status": "cancelled",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-12-land-2026-12-1",
+   "body": "land",
+   "title": "Land Use \u0026 Environmental Committee",
+   "date": "2026-12-01",
+   "start": "19:00",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-12-parks-2026-12-1",
+   "body": "parks",
+   "title": "Parks, Arts \u0026 Culture Committee",
+   "date": "2026-12-02",
+   "start": "19:00",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-12-executive-2026-12-1",
+   "body": "executive",
+   "title": "Executive Board Committee",
+   "date": "2026-12-03",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-12-economic-2026-12-1",
+   "body": "economic",
+   "title": "Economic Development Committee",
+   "date": "2026-12-07",
+   "start": "19:00",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-12-transportation-2026-12-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2026-12-08",
+   "start": "18:00",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-12-youth-2026-12-1",
+   "body": "youth",
+   "title": "Youth Committee",
+   "date": "2026-12-11",
+   "location": "Online",
+   "note": "TBD",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-12-education-2026-12-1",
+   "body": "education",
+   "title": "Education Committee",
+   "date": "2026-12-14",
+   "start": "19:00",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-12-board-2026-12-1",
+   "body": "board",
+   "title": "General Board Meeting",
+   "date": "2026-12-16",
+   "start": "19:00",
+   "note": "Please check with the office or on our Facebook page for meeting location details.",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-12-safety-2026-12-1",
+   "body": "safety",
+   "title": "Public Safety \u0026 Quality of Life Committee",
+   "date": "2026-12-22",
+   "start": "19:00",
+   "location": "Online",
+   "status": "cancelled",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-12-seniors-2026-12-1",
+   "body": "seniors",
+   "title": "Senior Citizen \u0026 Health Committee",
+   "date": "2026-12-23",
+   "start": "19:00",
+   "location": "Online",
+   "status": "cancelled",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  },
+  {
+   "id": "queens-12-sanitation-2026-12-1",
+   "body": "sanitation",
+   "title": "Sanitation Committee",
+   "date": "2026-12-28",
+   "start": "19:00",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:03:12Z"
+  }
+ ]
+}
