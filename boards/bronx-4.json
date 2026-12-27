@@ -1,0 +1,27 @@
+{
+  "id": "bronx-4",
+  "name": "Bronx Community Board 4",
+  "url": "https://www.nyc.gov/site/bronxcb4/index.page",
+  "email": "bx04@cb.nyc.gov",
+  "phone": "718-299-0800",
+  "timezone": "America/New_York",
+  "bodies": [
+    {"id": "housing", "name": "Housing & Land Use Committee", "match": ["housing"], "rule": "1 monday", "start": "18:30", "end": "20:00"},
+    {"id": "municipal", "name": "Municipal Services Committee", "match": ["municipal"], "rule": "1 wednesday", "start": "19:00", "end": "20:30"},
+    {"id": "health", "name": "Health & Human Services Committee", "match": ["health"], "rule": "2 monday", "start": "18:30", "end": "20:00"},
+    {"id": "parks", "name": "Parks & Recreation Committee", "match": ["parks"], "rule": "2 wednesday", "start": "19:00", "end": "20:30"},
+    {"id": "economic", "name": "Economic Development Committee", "match": ["economic"], "rule": "3 tuesday", "start": "18:00", "end": "19:30"},
+    {"id": "youth", "name": "Youth Services & Education Committee", "match": ["youth"], "rule": "3 thursday", "start": "18:30", "end": "20:00"},
+    {"id": "general", "name": "General Board Meeting", "match": ["general board"], "rule": "4 tuesday", "start": "18:00", "end": "21:00"},
+    {"id": "executive", "name": "Executive Committee", "match": ["executive"]}
+  ],
+  "ignore": ["district service cabinet"],
+  "recess": [7, 8],
+  "project_months": 2,
+  "sources": [
+    {"id": "page", "url": "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page", "parser": "html-datelist"},
+    {"id": "pdf", "from": "page", "link": "(?i)/downloads/pdf/[^\"]*calendar[^\"]*\\.pdf$", "latest": 2, "parser": "claude-document"},
+    {"id": "pattern", "parser": "pattern"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

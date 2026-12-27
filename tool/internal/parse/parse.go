@@ -1,0 +1,96 @@
+// Package parse turns a fetched document into the meetings it names.
+package parse
+
+import (
+	"cmp"
+	"context"
+	"html"
+	"net/url"
+	"regexp"
+	"slices"
+	"strings"
+	"time"
+
+	"cbcal/internal/meeting"
+)
+
+type Document struct {
+	URL     string
+	Body    []byte
+	Fetched time.Time
+}
+
+// Func reads a document. A document it finds no meetings in is an error,
+// since a blocked or rebuilt page would otherwise read as an empty calendar.
+type Func func(context.Context, meeting.Board, Document) ([]meeting.Observation, error)
+
+var (
+	hidden = regexp.MustCompile(`(?is)<(script|style)\b.*?</(script|style)>|<!--.*?-->`)
+	breaks = regexp.MustCompile(`(?i)</?(li|p|br|div|tr|h[1-6]|ul|ol|table)\b[^>]*>`)
+	tag    = regexp.MustCompile(`<[^>]*>`)
+	anchor = regexp.MustCompile(`(?is)<a\b[^>]*\bhref="([^"]+)"`)
+)
+
+// Lines gives the text of a page a block at a time, with space collapsed.
+func Lines(page []byte) []string {
+	text := hidden.ReplaceAllString(string(page), "")
+	text = strings.Join(strings.Fields(text), " ")
+	text = breaks.ReplaceAllString(text, "\n")
+	text = html.UnescapeString(tag.ReplaceAllString(text, ""))
+	var lines []string
+	for line := range strings.SplitSeq(text, "\n") {
+		if line = strings.Join(strings.Fields(line), " "); line != "" {
+			lines = append(lines, line)
+		}
+	}
+	return lines
+}
+
+// Links gives the addresses on a page that match a pattern, those naming the
+// latest month first and at most n of them.
+func Links(d Document, pattern string, n int) ([]string, error) {
+	want, err := regexp.Compile(pattern)
+	if err != nil {
+		return nil, err
+	}
+	base, err := url.Parse(d.URL)
+	if err != nil {
+		return nil, err
+	}
+	var found []string
+	for _, m := range anchor.FindAllSubmatch(d.Body, -1) {
+		href := html.UnescapeString(string(m[1]))
+		if !want.MatchString(href) {
+			continue
+		}
+		at, err := base.Parse(href)
+		if err != nil || slices.Contains(found, at.String()) {
+			continue
+		}
+		found = append(found, at.String())
+	}
+	slices.SortStableFunc(found, func(a, b string) int { return cmp.Compare(monthNamed(b), monthNamed(a)) })
+	if n > 0 && len(found) > n {
+		found = found[:n]
+	}
+	return found, nil
+}
+
+var (
+	monthWord = regexp.MustCompile(`(?i)(january|february|march|april|may|june|july|august|september|october|november|december)`)
+	yearWord  = regexp.MustCompile(`20\d\d`)
+)
+
+// monthNamed is the YYYY-MM a file's address names, or "" if it names none.
+func monthNamed(address string) string {
+	file := address[strings.LastIndex(address, "/")+1:]
+	year := yearWord.FindString(file)
+	if year == "" {
+		year = yearWord.FindString(address)
+	}
+	month := monthNumber(monthWord.FindString(file))
+	if year == "" || month == 0 {
+		return ""
+	}
+	return meeting.DateOf(time.Date(number(year), month, 1, 0, 0, 0, 0, time.UTC)).Month()
+}

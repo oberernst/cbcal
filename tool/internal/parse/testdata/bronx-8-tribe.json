@@ -1,0 +1,138 @@
+{
+ "events": [
+  {
+   "id": 10000653,
+   "url": "https://cbbronx.cityofnewyork.us/cb8/event/aging/2026-11-09/",
+   "title": "Aging",
+   "start_date": "2026-11-09 16:00:00",
+   "end_date": "2026-11-09 17:00:00",
+   "all_day": false,
+   "timezone": "UTC+0",
+   "status": "publish",
+   "venue": []
+  },
+  {
+   "id": 10001079,
+   "url": "https://cbbronx.cityofnewyork.us/cb8/event/aging/2026-11-09/",
+   "title": "Aging",
+   "start_date": "2026-11-09 16:00:00",
+   "end_date": "2026-11-09 17:00:00",
+   "all_day": false,
+   "timezone": "UTC+0",
+   "status": "publish",
+   "venue": []
+  },
+  {
+   "id": 10001148,
+   "url": "https://cbbronx.cityofnewyork.us/cb8/event/aging/2026-11-09/",
+   "title": "Aging",
+   "start_date": "2026-11-09 16:00:00",
+   "end_date": "2026-11-09 17:00:00",
+   "all_day": false,
+   "timezone": "UTC+0",
+   "status": "publish",
+   "venue": []
+  },
+  {
+   "id": 10001216,
+   "url": "https://cbbronx.cityofnewyork.us/cb8/event/aging/2026-11-09/",
+   "title": "Aging",
+   "start_date": "2026-11-09 16:00:00",
+   "end_date": "2026-11-09 17:00:00",
+   "all_day": false,
+   "timezone": "UTC+0",
+   "status": "publish",
+   "venue": []
+  },
+  {
+   "id": 10001283,
+   "url": "https://cbbronx.cityofnewyork.us/cb8/event/aging/2026-11-09/",
+   "title": "Aging",
+   "start_date": "2026-11-09 16:00:00",
+   "end_date": "2026-11-09 17:00:00",
+   "all_day": false,
+   "timezone": "UTC+0",
+   "status": "publish",
+   "venue": []
+  },
+  {
+   "id": 10000715,
+   "url": "https://cbbronx.cityofnewyork.us/cb8/event/law-rules-ethics-2/2026-11-09/",
+   "title": "Law, Rules &amp; Ethics",
+   "start_date": "2026-11-09 19:00:00",
+   "end_date": "2026-11-09 20:00:00",
+   "all_day": false,
+   "timezone": "UTC+0",
+   "status": "publish",
+   "venue": []
+  },
+  {
+   "id": 10001003,
+   "url": "https://cbbronx.cityofnewyork.us/cb8/event/executive-2-2/2026-11-09/",
+   "title": "EXECUTIVE COMMITTEE",
+   "start_date": "2026-11-09 19:00:00",
+   "end_date": "2026-11-09 20:30:00",
+   "all_day": false,
+   "timezone": "UTC+0",
+   "status": "publish",
+   "venue": []
+  },
+  {
+   "id": 10000524,
+   "url": "https://cbbronx.cityofnewyork.us/cb8/event/full-board/2026-11-10/",
+   "title": "Full Board",
+   "start_date": "2026-11-10 19:00:00",
+   "end_date": "2026-11-10 20:00:00",
+   "all_day": false,
+   "timezone": "UTC+0",
+   "status": "publish",
+   "venue": []
+  },
+  {
+   "id": 10000459,
+   "url": "https://cbbronx.cityofnewyork.us/cb8/event/health-hospitals-social-services/2026-11-11/",
+   "title": "Health, Hospitals &amp; Social Services",
+   "start_date": "2026-11-11 19:00:00",
+   "end_date": "2026-11-11 20:00:00",
+   "all_day": false,
+   "timezone": "UTC+0",
+   "status": "publish",
+   "venue": []
+  },
+  {
+   "id": 10000925,
+   "url": "https://cbbronx.cityofnewyork.us/cb8/event/environment-sanitation-2/2026-11-18/",
+   "title": "Environment &amp; Sanitation",
+   "start_date": "2026-11-18 19:00:00",
+   "end_date": "2026-11-18 20:30:00",
+   "all_day": false,
+   "timezone": "UTC+0",
+   "status": "publish",
+   "venue": []
+  },
+  {
+   "id": 10000785,
+   "url": "https://cbbronx.cityofnewyork.us/cb8/event/education-libraries-cultural-affairs/2026-11-24/",
+   "title": "Education, Libraries &amp; Cultural Affairs",
+   "start_date": "2026-11-24 19:30:00",
+   "end_date": "2026-11-24 20:30:00",
+   "all_day": false,
+   "timezone": "UTC+0",
+   "status": "publish",
+   "venue": []
+  },
+  {
+   "id": 10000525,
+   "url": "https://cbbronx.cityofnewyork.us/cb8/event/full-board/2026-12-08/",
+   "title": "Full Board",
+   "start_date": "2026-12-08 19:00:00",
+   "end_date": "2026-12-08 20:00:00",
+   "all_day": false,
+   "timezone": "UTC+0",
+   "status": "publish",
+   "venue": []
+  }
+ ],
+ "total": 221,
+ "total_pages": 5
+}

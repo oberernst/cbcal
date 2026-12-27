@@ -1,0 +1,135 @@
+package meeting
+
+import (
+	"encoding/json"
+	"errors"
+	"fmt"
+	"os"
+	"strconv"
+	"strings"
+	"time"
+)
+
+type Board struct {
+	ID            string   `json:"id"`
+	Name          string   `json:"name"`
+	URL           string   `json:"url"`
+	Email         string   `json:"email"`
+	Phone         string   `json:"phone"`
+	Timezone      string   `json:"timezone"`
+	Bodies        []Body   `json:"bodies"`
+	Ignore        []string `json:"ignore"`
+	Recess        []int    `json:"recess"`
+	ProjectMonths int      `json:"project_months"`
+	Sources       []Source `json:"sources"`
+	Publish       []string `json:"publish"`
+	// GoogleCalendar is the ID of the calendar the board is published to.
+	GoogleCalendar string `json:"google_calendar"`
+}
+
+// Body is a committee or the full board. Match lists the words, in lower
+// case, that name it in a source. Rule is its usual day.
+type Body struct {
+	ID    string   `json:"id"`
+	Name  string   `json:"name"`
+	Match []string `json:"match"`
+	Rule  string   `json:"rule"`
+	Start string   `json:"start"`
+	End   string   `json:"end"`
+}
+
+// Source is something to read. One with From is found among the links of
+// another source, matched by Link, and the newest Latest of them are read.
+type Source struct {
+	ID     string `json:"id"`
+	URL    string `json:"url"`
+	From   string `json:"from"`
+	Link   string `json:"link"`
+	Latest int    `json:"latest"`
+	Parser string `json:"parser"`
+}
+
+func LoadBoard(path string) (Board, error) {
+	f, err := os.Open(path)
+	if err != nil {
+		return Board{}, err
+	}
+	defer f.Close()
+	var b Board
+	dec := json.NewDecoder(f)
+	dec.DisallowUnknownFields()
+	if err := dec.Decode(&b); err != nil {
+		return Board{}, fmt.Errorf("%s: %w", path, err)
+	}
+	if _, err := time.LoadLocation(b.Timezone); err != nil {
+		return Board{}, fmt.Errorf("%s: %w", path, err)
+	}
+	for _, body := range b.Bodies {
+		if body.Rule == "" {
+			continue
+		}
+		if _, err := ParseRule(body.Rule); err != nil {
+			return Board{}, fmt.Errorf("%s: %s: %w", path, body.ID, err)
+		}
+	}
+	return b, nil
+}
+
+// Body finds the body a line of text names. A line the board ignores, or
+// that names none, is not one.
+func (b Board) Body(text string) (Body, bool) {
+	text = strings.ToLower(text)
+	for _, skip := range b.Ignore {
+		if strings.Contains(text, skip) {
+			return Body{}, false
+		}
+	}
+	for _, body := range b.Bodies {
+		for _, word := range body.Match {
+			if strings.Contains(text, word) {
+				return body, true
+			}
+		}
+	}
+	return Body{}, false
+}
+
+// Rule is a day such as the second Monday of a month. N is 0 for the last.
+type Rule struct {
+	N       int
+	Weekday time.Weekday
+}
+
+var errRule = errors.New(`a rule is written "1 monday" to "4 friday", or "last friday"`)
+
+func ParseRule(text string) (Rule, error) {
+	nth, day, ok := strings.Cut(text, " ")
+	if !ok {
+		return Rule{}, errRule
+	}
+	r := Rule{Weekday: -1}
+	for d := time.Sunday; d <= time.Saturday; d++ {
+		if strings.EqualFold(d.String(), day) {
+			r.Weekday = d
+		}
+	}
+	if nth != "last" {
+		r.N, _ = strconv.Atoi(nth)
+		if r.N < 1 || r.N > 4 {
+			return Rule{}, errRule
+		}
+	}
+	if r.Weekday < 0 {
+		return Rule{}, errRule
+	}
+	return r, nil
+}
+
+func (r Rule) In(year int, month time.Month) Date {
+	if r.N == 0 {
+		last := time.Date(year, month+1, 0, 0, 0, 0, 0, time.UTC)
+		return DateOf(last.AddDate(0, 0, -int(last.Weekday()-r.Weekday+7)%7))
+	}
+	first := time.Date(year, month, 1, 0, 0, 0, 0, time.UTC)
+	return DateOf(first.AddDate(0, 0, int(r.Weekday-first.Weekday()+7)%7+7*(r.N-1)))
+}

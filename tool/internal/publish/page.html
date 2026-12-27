@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{.Board.Name}} meetings</title>
+<link rel="alternate" type="text/calendar" href="{{.Board.ID}}.ics">
+<style>
+:root{color-scheme:light dark;--ink:light-dark(#1b1f24,#e8eaed);--soft:light-dark(#57606a,#a3abb5);--line:light-dark(#d8dee4,#343a42);--paper:light-dark(#fff,#15181c);--go:light-dark(#0b5cad,#7db8f5);--warn:light-dark(#8a4b00,#f0b265);--bad:light-dark(#b3261e,#ff9a92)}
+body{font:16px/1.5 system-ui,sans-serif;color:var(--ink);background:var(--paper);max-width:44rem;margin:0 auto;padding:2rem 1rem}
+h1{font-size:1.6rem;line-height:1.2;margin:0 0 1rem}h2{font-size:1.05rem;margin:2rem 0 .25rem}h3{font-size:1rem;margin:0}
+a{color:var(--go)}.get{display:flex;flex-wrap:wrap;gap:.5rem}.get a{border:1px solid var(--go);border-radius:.4rem;padding:.45rem .8rem;text-decoration:none}
+article{display:grid;grid-template-columns:10rem 1fr;gap:0 1rem;padding:.8rem 0;border-top:1px solid var(--line)}
+p{margin:0}.soft{color:var(--soft);font-size:.9rem}.tentative h3::before{content:"Tentative: ";color:var(--warn)}
+.cancelled h3{text-decoration:line-through}.cancelled .tag{color:var(--bad);font-weight:600}.note{color:var(--warn);font-size:.9rem}
+footer{margin-top:2.5rem;border-top:1px solid var(--line);padding-top:1rem}[hidden]{display:none}
+@media(max-width:30rem){article{grid-template-columns:1fr}}
+</style>
+<h1>{{.Board.Name}} meetings</h1>
+<p class="get">{{with .Google}}<a href="{{.}}">Add to Google Calendar</a>{{end}}<a id="subscribe" href="{{.Board.ID}}.ics">Subscribe in Apple or Outlook</a><a href="{{.Board.ID}}.atom">Follow changes</a></p>
+<main>
+{{$month := ""}}{{range .Events}}{{if ne .Month $month}}{{$month = .Month}}<h2>{{.Month}}</h2>
+{{end}}<article class="{{.Status}}" data-date="{{.Date}}">
+<div><strong>{{.Day}}</strong><p class="soft">{{.Time}}</p></div>
+<div><h3>{{.Title}}</h3>{{if eq .Status "cancelled"}}<p class="tag">Cancelled</p>{{end}}
+{{with .Location}}<p class="soft">{{.}}</p>{{end}}{{range .Notes}}<p class="note">{{.}}</p>{{end}}
+{{range .Sources}}<a class="soft" href="{{.}}">Source</a> {{end}}</div>
+</article>
+{{end}}<p id="none" hidden>No meetings are listed ahead.</p>
+</main>
+<footer class="soft">
+<p>Checked {{.Checked}}. Unofficial: read by a program from <a href="{{.Board.URL}}">the board's own pages</a>. Before you travel, confirm with the board{{with .Board.Phone}} at {{.}}{{end}}{{with .Board.Email}} or <a href="mailto:{{.}}">{{.}}</a>{{end}}.</p>
+{{range .Failing}}<p class="note">Could not be read at the last check: {{.}}</p>{{end}}
+</footer>
+{{range .Data}}<script type="application/ld+json">{{.}}</script>
+{{end}}<script>
+const today = new Intl.DateTimeFormat("en-CA", {timeZone: {{.Board.Timezone}}}).format(new Date());
+for (const a of document.querySelectorAll("article")) a.hidden = a.dataset.date < today;
+for (const h of document.querySelectorAll("h2")) {
+  let next = h.nextElementSibling, shown = false;
+  while (next?.matches("article")) { shown ||= !next.hidden; next = next.nextElementSibling; }
+  h.hidden = !shown;
+}
+document.getElementById("none").hidden = !!document.querySelector("article:not([hidden])");
+const feed = document.getElementById("subscribe");
+if (location.protocol.startsWith("http")) feed.href = feed.href.replace(/^https?/, "webcal");
+</script>

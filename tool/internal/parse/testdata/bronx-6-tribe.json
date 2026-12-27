@@ -1,0 +1,178 @@
+{
+ "events": [
+  {
+   "id": 10000732,
+   "url": "https://cbbronx.cityofnewyork.us/cb6/event/executive-committee-tbd/2026-11-04/",
+   "title": "Executive Committee (TBD)",
+   "start_date": "2026-11-04 18:30:00",
+   "end_date": "2026-11-04 20:00:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "status": "publish",
+   "venue": {
+    "venue": "Board District Office",
+    "address": "1932 Arthur Avenue 403A",
+    "city": "Bronx"
+   }
+  },
+  {
+   "id": 10000855,
+   "url": "https://cbbronx.cityofnewyork.us/cb6/event/disciplinary-committee-7/2026-11-09/",
+   "title": "Disciplinary Committee",
+   "start_date": "2026-11-09 12:00:00",
+   "end_date": "2026-11-09 13:00:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "status": "publish",
+   "venue": []
+  },
+  {
+   "id": 10000752,
+   "url": "https://cbbronx.cityofnewyork.us/cb6/event/housing-land-use-youth-education-committees/2026-11-10/",
+   "title": "Housing &#038; Land Use, Youth &#038; Education Committees",
+   "start_date": "2026-11-10 18:30:00",
+   "end_date": "2026-11-10 20:00:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "status": "publish",
+   "venue": {
+    "venue": "Board District Office",
+    "address": "1932 Arthur Avenue 403A",
+    "city": "Bronx"
+   }
+  },
+  {
+   "id": 10000742,
+   "url": "https://cbbronx.cityofnewyork.us/cb6/event/economic-development-environment-and-parks-sanitation-committees-2/2026-11-11/",
+   "title": "Economic Development, Environment &#038; Parks, Sanitation, Public Safety Committees",
+   "start_date": "2026-11-11 18:30:00",
+   "end_date": "2026-11-11 20:00:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "status": "publish",
+   "venue": {
+    "venue": "Board District Office",
+    "address": "1932 Arthur Avenue 403A",
+    "city": "Bronx"
+   }
+  },
+  {
+   "id": 10000762,
+   "url": "https://cbbronx.cityofnewyork.us/cb6/event/transportation-health-committees/2026-11-12/",
+   "title": "Transportation &#038; Health Committees",
+   "start_date": "2026-11-12 18:30:00",
+   "end_date": "2026-11-12 20:00:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "status": "publish",
+   "venue": {
+    "venue": "Board District Office",
+    "address": "1932 Arthur Avenue 403A",
+    "city": "Bronx"
+   }
+  },
+  {
+   "id": 3183,
+   "url": "https://cbbronx.cityofnewyork.us/cb6/event/general-board-2/",
+   "title": "General Board",
+   "start_date": "2026-11-18 18:30:00",
+   "end_date": "2026-11-18 20:00:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "status": "publish",
+   "venue": {
+    "venue": "Tremont Library",
+    "address": "1866 Washington Avenue",
+    "city": "Bronx"
+   }
+  },
+  {
+   "id": 10000733,
+   "url": "https://cbbronx.cityofnewyork.us/cb6/event/executive-committee-tbd/2026-12-02/",
+   "title": "Executive Committee (TBD)",
+   "start_date": "2026-12-02 18:30:00",
+   "end_date": "2026-12-02 20:00:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "status": "publish",
+   "venue": {
+    "venue": "Board District Office",
+    "address": "1932 Arthur Avenue 403A",
+    "city": "Bronx"
+   }
+  },
+  {
+   "id": 10000753,
+   "url": "https://cbbronx.cityofnewyork.us/cb6/event/housing-land-use-youth-education-committees/2026-12-08/",
+   "title": "Housing &#038; Land Use, Youth &#038; Education Committees",
+   "start_date": "2026-12-08 18:30:00",
+   "end_date": "2026-12-08 20:00:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "status": "publish",
+   "venue": {
+    "venue": "Board District Office",
+    "address": "1932 Arthur Avenue 403A",
+    "city": "Bronx"
+   }
+  },
+  {
+   "id": 10000839,
+   "url": "https://cbbronx.cityofnewyork.us/cb6/event/economic-development-environment-and-parks-sanitation-committees-2/2026-12-09/",
+   "title": "Economic Development, Environment &#038; Parks, Sanitation, Public Safety Committees",
+   "start_date": "2026-12-09 18:30:00",
+   "end_date": "2026-12-09 20:00:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "status": "publish",
+   "venue": {
+    "venue": "Board District Office",
+    "address": "1932 Arthur Avenue 403A",
+    "city": "Bronx"
+   }
+  },
+  {
+   "id": 10000763,
+   "url": "https://cbbronx.cityofnewyork.us/cb6/event/transportation-health-committees/2026-12-10/",
+   "title": "Transportation &#038; Health Committees",
+   "start_date": "2026-12-10 18:30:00",
+   "end_date": "2026-12-10 20:00:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "status": "publish",
+   "venue": {
+    "venue": "Board District Office",
+    "address": "1932 Arthur Avenue 403A",
+    "city": "Bronx"
+   }
+  },
+  {
+   "id": 10000856,
+   "url": "https://cbbronx.cityofnewyork.us/cb6/event/disciplinary-committee-7/2026-12-14/",
+   "title": "Disciplinary Committee",
+   "start_date": "2026-12-14 12:00:00",
+   "end_date": "2026-12-14 13:00:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "status": "publish",
+   "venue": []
+  },
+  {
+   "id": 3221,
+   "url": "https://cbbronx.cityofnewyork.us/cb6/event/general-board-3/",
+   "title": "General Board",
+   "start_date": "2026-12-16 18:30:00",
+   "end_date": "2026-12-16 20:00:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "status": "publish",
+   "venue": {
+    "venue": "Fordham University",
+    "address": "441 East Fordham Road",
+    "city": "Bronx"
+   }
+  }
+ ],
+ "total": 58,
+ "total_pages": 2
+}

@@ -1,0 +1,128 @@
+# cbcal
+
+Reads community boards' meeting calendars, in whatever form each board posts
+them, and publishes them as feeds people can subscribe to. GitHub Actions runs
+it; nothing else has to stay up.
+
+Bronx Community Board 4 is the first board (`boards/bronx-4.json`).
+
+## How it works
+
+```
+boards/<id>.json   what to read, how to read it, where to publish
+      │
+  sources ──► parsers ──► reconcile ──► data/<id>.json ──► publishers
+```
+
+| Parser | Reads |
+|---|---|
+| `html-datelist` | a page that names a meeting a line, its date first |
+| `claude-document` | a PDF or a picture, looked at by a model |
+| `ics` | an iCalendar feed |
+| `tribe` | The Events Calendar for WordPress: `/wp-json/tribe/events/v1/events?per_page=50` |
+| `nyc-calevents` | the `calendar-events.js` script behind some nyc.gov calendars |
+| `pattern` | nothing: projects each body's usual day, as tentative |
+
+| Publisher | Gives |
+|---|---|
+| `ics` | `<id>.ics`, to subscribe to from Apple Calendar or Outlook |
+| `google` | a public Google Calendar, written through its API |
+| `site` | `<id>.html`, with schema.org events |
+| `atom` | `<id>.atom`, an entry for each meeting posted, moved or cancelled |
+| `json` | `<id>.json` |
+
+What the reconciler holds to:
+
+- Sources are trusted in the order the board file lists them. The first to
+  give a day, a time or a place is believed; a different day from another is
+  shown as a problem.
+- A cancellation is believed from any source, dated or not.
+- A meeting that vanishes is marked tentative, never cancelled.
+- A source that cannot be read keeps its last reading.
+- A meeting keeps its ID when it moves within its month, and when a projection
+  becomes a posted meeting.
+
+## Running it here
+
+```sh
+cd tool && go test ./internal/parse          # one package
+cd tool && go build -o ../cbcal ./cmd/cbcal && cd .. && ./cbcal
+```
+
+It writes `data/` and `site/`. Reading PDFs needs a Claude sign-in:
+`ant auth login   # or set ANTHROPIC_API_KEY, ant CLI: https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart`.
+Without one the PDFs are listed as failing and the rest is published.
+
+## The workflows
+
+`sync.yml` runs hourly, when a board file changes, and by hand. A run that
+finds nothing new is one job that downloads the program and uses no action.
+The program is a static binary released under the git hash of `tool/`, so the
+one downloaded is always the one checked in; if it is missing the job builds it.
+
+The first run of each day records the day, which shows on the page and moves
+the projections on. A failure turns the `alert` job red when it starts and once
+a day while it lasts.
+
+`tool.yml` tests a change, checks the workflows with actionlint and zizmor,
+and releases the program with a provenance attestation.
+
+GitHub delays and drops scheduled runs. Where that matters, have an outside
+clock start `sync.yml` through `workflow_dispatch`.
+
+## Setting it up
+
+The repository has to be public for free Pages and runners. In its settings,
+set **Pages → Source** to **GitHub Actions**, and turn on immutable releases.
+Everything below is optional, and no key is stored.
+
+### Claude, to read PDFs
+
+In the Claude Console, add `https://token.actions.githubusercontent.com` as a
+federation issuer, and a rule for a service account with the audience
+`https://api.anthropic.com` that matches these claims:
+
+| Claim | Value |
+|---|---|
+| `repository_id` | `gh api repos/OWNER/REPO --jq .id` |
+| `workflow_ref` | `OWNER/REPO/.github/workflows/sync.yml@refs/heads/main` |
+
+Set the repository variables `ANTHROPIC_FEDERATION_RULE_ID`,
+`ANTHROPIC_ORGANIZATION_ID` and, if the rule covers several workspaces,
+`ANTHROPIC_WORKSPACE_ID`. An `ANTHROPIC_API_KEY` secret works instead.
+
+The model is Claude Opus 5.6, which keeps requests for 30 days. A request it
+declines is retried on another model.
+
+### Google Calendar
+
+```sh
+gcloud services enable calendar-json.googleapis.com iamcredentials.googleapis.com sts.googleapis.com
+gcloud iam service-accounts create cbcal
+gcloud iam workload-identity-pools create github --location=global
+gcloud iam workload-identity-pools providers create-oidc github \
+  --location=global --workload-identity-pool=github \
+  --issuer-uri=https://token.actions.githubusercontent.com \
+  --attribute-mapping=google.subject=assertion.sub,attribute.repository_id=assertion.repository_id \
+  --attribute-condition="assertion.repository_id == 'REPO_ID' && assertion.ref == 'refs/heads/main'"
+gcloud iam service-accounts add-iam-policy-binding cbcal@PROJECT.iam.gserviceaccount.com \
+  --role=roles/iam.workloadIdentityUser \
+  --member="principalSet://iam.googleapis.com/projects/PROJECT_NUMBER/locations/global/workloadIdentityPools/github/attribute.repository_id/REPO_ID"
+```
+
+Make a calendar for the board in Google Calendar, make it public, and share it
+with the service account with **Make changes to events**. Put its ID in the
+board file as `google_calendar`. Set the repository variables
+`GOOGLE_SERVICE_ACCOUNT` to the account's address and
+`GOOGLE_WORKLOAD_PROVIDER` to
+`projects/PROJECT_NUMBER/locations/global/workloadIdentityPools/github/providers/github`.
+
+## Adding a board
+
+Copy `boards/bronx-4.json`. `bodies` are its committees, each with the
+lower-case words that name it in a source and, if it has one, its usual day
+(`"2 monday"`, `"last friday"`). A source is an address, or with `from` and
+`link` the newest documents another source links to.
+
+nyc.gov refuses the names HTTP libraries go by and answers a program that says
+what it is. Leave out a board whose site refuses this one, and ask the board.

@@ -1,0 +1,101 @@
+name: Sync
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [boards/**]
+
+permissions: {}
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  sync:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: write
+      id-token: write
+    outputs:
+      changed: ${{ steps.sync.outputs.changed }}
+      failed: ${{ steps.sync.outputs.failed }}
+    steps:
+      # The program is published under the hash of its source, so the one
+      # downloaded is always the one checked in. Until it is there, it is built.
+      - name: Get the boards and the program
+        run: |
+          git clone -q --depth 1 --branch main "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" .
+          bin="$RUNNER_TEMP/cbcal"
+          curl -fsSL --retry 3 -o "$bin" "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/tool-$(git rev-parse HEAD:tool)/cbcal" ||
+            (cd tool && CGO_ENABLED=0 go build -trimpath -o "$bin" ./cmd/cbcal)
+          chmod +x "$bin"
+
+      - name: Read the boards
+        id: sync
+        env:
+          ANTHROPIC_FEDERATION_RULE_ID: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
+          ANTHROPIC_ORGANIZATION_ID: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
+          ANTHROPIC_WORKSPACE_ID: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GOOGLE_WORKLOAD_PROVIDER: ${{ vars.GOOGLE_WORKLOAD_PROVIDER }}
+          GOOGLE_SERVICE_ACCOUNT: ${{ vars.GOOGLE_SERVICE_ACCOUNT }}
+        run: '"$RUNNER_TEMP/cbcal"'
+
+      - name: Hand over the site
+        if: steps.sync.outputs.changed == 'true'
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: site
+
+      - name: Commit the state
+        if: steps.sync.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote set-url --push origin "https://x-access-token:$GH_TOKEN@${GITHUB_SERVER_URL#https://}/$GITHUB_REPOSITORY"
+          git add data
+          git commit -q -F "$RUNNER_TEMP/message"
+          git push -q origin HEAD:main || { git pull -q --rebase origin main && git push -q origin HEAD:main; }
+
+  deploy:
+    needs: sync
+    if: needs.sync.outputs.changed == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.again.outputs.page_url || steps.first.outputs.page_url }}
+    steps:
+      - id: first
+        continue-on-error: true
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+      - id: again
+        if: steps.first.outcome == 'failure'
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  # A job of its own, so that a source that cannot be read sends its alert
+  # without holding back what the others gave.
+  alert:
+    needs: sync
+    if: needs.sync.outputs.failed == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 1
+    permissions: {}
+    steps:
+      - run: |
+          echo "::error::A source or a calendar failed. The warnings of the sync job say which."
+          exit 1
