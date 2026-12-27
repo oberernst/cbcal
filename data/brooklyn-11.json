@@ -1,8 +1,92 @@
 {
  "checked": "2026-12-26",
- "failing": [
-  "https://www.brooklyncb11.org/wp-json/tribe/events/v1/events?per_page=50\u0026start_date=first+day+of+this+month"
- ],
- "documents": {},
- "meetings": null
+ "documents": {
+  "https://www.brooklyncb11.org/wp-json/tribe/events/v1/events?per_page=50\u0026start_date=first+day+of+this+month": {
+   "source": "events",
+   "seen": [
+    {
+     "source": "events",
+     "url": "https://www.brooklyncb11.org/event/planning-and-zoning-committee-7/",
+     "body": "planning",
+     "month": "2026-12",
+     "date": "2026-12-07",
+     "start": "19:00",
+     "location": "Health Essential Association",
+     "address": "2336 86th Street, Brooklyn, NY 11214",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.brooklyncb11.org/event/general-meeting-and-public-hearing-2/",
+     "body": "general",
+     "month": "2026-12",
+     "date": "2026-12-10",
+     "start": "19:00",
+     "location": "Bensonhurst Center for Rehabilitation and Healthcare",
+     "address": "1740 84th Street, Brooklyn, NY 11214",
+     "note": "Posted as “General Meeting and Public Hearing”",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.brooklyncb11.org/event/planning-and-zoning-committee-8/",
+     "body": "planning",
+     "month": "2027-01",
+     "date": "2027-01-05",
+     "start": "19:00",
+     "location": "Homecrest Bensonhurst Community Center, 70th Street entrance",
+     "address": "6915 15th Avenue, Brooklyn, NY 11228",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "brooklyn-11-planning-2026-12-1",
+   "body": "planning",
+   "title": "Planning \u0026 Zoning Committee",
+   "date": "2026-12-07",
+   "start": "19:00",
+   "location": "Health Essential Association",
+   "address": "2336 86th Street, Brooklyn, NY 11214",
+   "status": "confirmed",
+   "sources": [
+    "https://www.brooklyncb11.org/event/planning-and-zoning-committee-7/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:37:33Z"
+  },
+  {
+   "id": "brooklyn-11-general-2026-12-1",
+   "body": "general",
+   "title": "General Meeting",
+   "date": "2026-12-10",
+   "start": "19:00",
+   "location": "Bensonhurst Center for Rehabilitation and Healthcare",
+   "address": "1740 84th Street, Brooklyn, NY 11214",
+   "note": "Posted as “General Meeting and Public Hearing”",
+   "status": "confirmed",
+   "sources": [
+    "https://www.brooklyncb11.org/event/general-meeting-and-public-hearing-2/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:37:33Z"
+  },
+  {
+   "id": "brooklyn-11-planning-2027-01-1",
+   "body": "planning",
+   "title": "Planning \u0026 Zoning Committee",
+   "date": "2027-01-05",
+   "start": "19:00",
+   "location": "Homecrest Bensonhurst Community Center, 70th Street entrance",
+   "address": "6915 15th Avenue, Brooklyn, NY 11228",
+   "status": "confirmed",
+   "sources": [
+    "https://www.brooklyncb11.org/event/planning-and-zoning-committee-8/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:37:33Z"
+  }
+ ]
 }
