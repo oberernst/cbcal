@@ -1,6 +1,8 @@
 // core is the map's arithmetic: no drawing, no page. Points are on the flat
 // grid make.py lays, x east and y south.
 const core = (() => {
+  const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+
   const unpack = steps => {
     const out = [];
     let x = 0, y = 0;
@@ -70,6 +72,33 @@ const core = (() => {
   const screen = (cam, v, x, y) => { const [mx, my] = middle(v); return [(x - cam.x) * cam.k + mx, (y - cam.y) * cam.k + my]; };
   const world = (cam, v, x, y) => { const [mx, my] = middle(v); return [(x - mx) / cam.k + cam.x, (y - my) / cam.k + cam.y]; };
 
+  // sight is the box of the sheet the whole canvas shows, and pad pixels more.
+  const sight = (cam, v, pad) => [...world(cam, v, -pad, -pad), ...world(cam, v, v.width + pad, v.height + pad)];
+  const meets = ([a, b, c, d], [e, f, g, h]) => a <= g && e <= c && b <= h && f <= d;
+
+  // pace watches how long the frames of a flight take, in milliseconds, and
+  // halves the resolution of later ones where the machine falls behind.
+  const pace = () => {
+    let usual = 16, behind = false;
+    return {
+      took: gap => { usual += (Math.min(gap, 100) - usual) * 0.1; behind ||= usual > 32; },
+      scale: (full, flying) => flying && behind ? full / 2 : full,
+    };
+  };
+
+  // thin leaves out the points of a line that stand less than gap off it.
+  const thin = (points, gap) => {
+    if (points.length < 3) return points;
+    const [x1, y1] = points[0], [x2, y2] = points.at(-1), long = Math.hypot(x2 - x1, y2 - y1);
+    let far = 0, at = 0;
+    for (let i = 1; i < points.length - 1; i++) {
+      const [x, y] = points[i], u = long && clamp(((x - x1) * (x2 - x1) + (y - y1) * (y2 - y1)) / long ** 2, 0, 1);
+      const off = Math.hypot(x - x1 - u * (x2 - x1), y - y1 - u * (y2 - y1));
+      if (off > far) { far = off; at = i; }
+    }
+    return far <= gap ? [points[0], points.at(-1)] : [...thin(points.slice(0, at + 1), gap).slice(0, -1), ...thin(points.slice(at), gap)];
+  };
+
   const zone = "America/New_York";
   const calendar = new Intl.DateTimeFormat("en-CA", { timeZone: zone, year: "numeric", month: "2-digit", day: "2-digit" });
   const today = now => calendar.format(now);
@@ -104,5 +133,5 @@ const core = (() => {
   };
   const warning = b => b.covered ? null : warnings[b.id] ?? null;
 
-  return { hours, open, unpack, box, project, tip, bar, warning, locate, step, middle, fit, screen, world, zone, today, apart, until, ahead };
+  return { hours, open, unpack, box, project, tip, bar, warning, locate, step, middle, fit, screen, world, sight, meets, pace, thin, zone, today, apart, until, ahead };
 })();

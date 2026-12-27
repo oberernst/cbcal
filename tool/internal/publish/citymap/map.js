@@ -29,7 +29,13 @@ const posts = {
 };
 const paint = (e, b) => { const [plate, letter] = signs[b.borough]; e.style.setProperty("--plate", plate); e.style.setProperty("--letter", letter); return e; };
 
-const canvas = $("map"), ctx = canvas.getContext("2d");
+// Three canvases lie one on another: the water, always moving, the land, drawn
+// again only when the view of it changes, and what is picked, pointed at or
+// flashing.
+const canvas = $("map");
+const below = () => { const e = el("canvas"); e.setAttribute("aria-hidden", "true"); canvas.before(e); return e.getContext("2d"); };
+const water = below(), land = below(), live = canvas.getContext("2d");
+let ctx = live;
 const calm = matchMedia("(prefers-reduced-motion:reduce)"), night = matchMedia("(prefers-color-scheme:dark)"), narrow = matchMedia("(max-width:860px)");
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 const ease = t => 1 - (1 - clamp(t, 0, 1)) ** 3;
@@ -41,13 +47,14 @@ let picked = null, chosen = null, over = null, touring = false;
 let view = { width: 1, height: 1, left: 0, right: 0, top: 0, bottom: 0 }, dpr = 1;
 let cam = null, goal = null, limits = [0.01, 3];
 
+const pace = core.pace();
+const grain = flying => {
+  dpr = pace.scale(Math.min(devicePixelRatio || 1, 2), flying);
+  const w = Math.round(view.width * dpr), h = Math.round(view.height * dpr);
+  if (canvas.width !== w || canvas.height !== h) for (const layer of [water, land, live]) Object.assign(layer.canvas, { width: w, height: h });
+};
 const measure = () => {
   const { width, height } = canvas.getBoundingClientRect();
-  dpr = Math.min(devicePixelRatio || 1, 2);
-  if (canvas.width !== Math.round(width * dpr) || canvas.height !== Math.round(height * dpr)) {
-    canvas.width = Math.round(width * dpr);
-    canvas.height = Math.round(height * dpr);
-  }
   view = narrow.matches ? { width, height, left: 12, right: 12, top: picked ? 88 : 84, bottom: picked ? 56 : 16 }
     : { width, height, left: 356, right: picked ? 392 : 40, top: 56, bottom: 136 };
   limits = [core.fit(all, view).k * 0.8, 2.6];
@@ -63,6 +70,7 @@ const go = (to = aim()) => { goal = { ...to, k: clamp(to.k, ...limits) }; if (ca
 
 /* The drawing. */
 const tone = {};
+let inked = 0;
 const probe = document.body.appendChild(el("i", { hidden: true }));
 const mix = () => {
   for (const name of ["water", "ripple", "around", "sheet", "lit", "pencil", "hatch", "on", "sign", "bad"]) {
@@ -70,6 +78,7 @@ const mix = () => {
     tone[name] = getComputedStyle(probe).color;
   }
   hatching = null;
+  inked++;
 };
 let hatching = null;
 
@@ -81,52 +90,65 @@ const trace = (path, points, close) => {
 const solid = rings => rings.reduce((p, r) => trace(p, r, true), new Path2D());
 const fills = new Map([...city.districts].map(([cd, d]) => [cd, solid(d.rings)]));
 const beyond = solid(city.around);
-const ripples = city.rings.map(lines => lines.reduce((p, l) => trace(p, l), new Path2D()));
+
+// Each line of water with the box it fills, and as it is drawn for a small map.
+const ripples = city.rings.map(lines => lines.map(l => ({ box: core.box(l), path: trace(new Path2D(), l), thin: trace(new Path2D(), core.thin(l, 8)) })));
+// At the scale of the whole city a street's small bends are under a pixel.
+const small = 0.12, bend = 8;
 const roads = new Map(covered.map(b => {
-  const lay = lines => lines.map(core.unpack).reduce((p, l) => trace(p, l), new Path2D());
-  return [b.id, { streets: lay(b.covered.streets.streets), highways: lay(b.covered.streets.highways) }];
+  const lay = lines => lines.reduce((p, l) => trace(p, l), new Path2D());
+  const streets = b.covered.streets.streets.map(core.unpack), highways = b.covered.streets.highways.map(core.unpack);
+  return [b.id, { shape: fills.get(b.cd), streets: lay(streets), highways: lay(highways), thin: lay(streets.map(l => core.thin(l, bend))) }];
 }));
+const join = paths => paths.reduce((all, p) => (all.addPath(p), all), new Path2D());
+
+// The covered boards of a borough, one by one and as a single slab.
+const slabs = Object.entries(signs).map(([borough, colors]) => {
+  const own = covered.filter(b => b.borough === borough), of = part => join(own.map(b => roads.get(b.id)[part]));
+  return { colors, own, whole: { shape: of("shape"), streets: of("thin"), highways: of("highways") } };
+}).filter(s => s.own.length);
 
 let seed = 7;
 const chance = () => (seed = seed * 16807 % 2147483647) / 2147483647;
 
 // A pencil line wavers by the same amount on paper however large the map is
-// drawn, so the lines are drawn afresh for each doubling of the scale.
-const drafts = new Map();
-const draft = level => {
-  if (drafts.has(level)) return drafts.get(level);
-  seed = 7;
+// drawn, so a line is drawn afresh for each doubling of the scale. One that
+// bounds covered boards alone is hidden once they stand off the sheet.
+const start = covered[0]?.at ?? [8000, 6000];
+const pencil = city.arcs.filter(a => a.of.length).map((arc, i) => {
+  const [x, y] = arc.points[arc.points.length >> 1];
+  return { ...arc, seed: 7 + i * 7919, box: core.box(arc.points), shore: arc.of.length < 2, bare: arc.of.some(cd => !byCd.get(cd)?.covered), wait: Math.hypot(x - start[0], y - start[1]) / 9500, drafts: new Map() };
+});
+const draft = (arc, level) => {
+  if (arc.drafts.has(level)) return arc.drafts.get(level);
+  seed = arc.seed;
   const px = 2 ** -level;
-  const lines = city.arcs.filter(a => a.of.length).map(arc => {
-    const passes = [0.8, 1.3].map(sway => {
-      const out = [];
-      let ox = 0, oy = 0, length = 0;
-      arc.points.forEach(([x, y], i) => {
-        const [px0, py0] = arc.points[Math.max(0, i - 1)];
-        const far = Math.hypot(x - px0, y - py0), n = i ? Math.max(1, Math.ceil(far / (26 * px))) : 1;
-        length += far;
-        for (let s = 1; s <= n; s++) {
-          ox = ox * 0.6 + (chance() - 0.5) * sway * px;
-          oy = oy * 0.6 + (chance() - 0.5) * sway * px;
-          out.push([px0 + (x - px0) * s / n + ox, py0 + (y - py0) * s / n + oy]);
-        }
-      });
-      if (arc.of.length > 1 && out.length > 1) {
-        const past = (a, b) => { const l = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, by = (2 + chance() * 4) * px; return [b[0] + (b[0] - a[0]) / l * by, b[1] + (b[1] - a[1]) / l * by]; };
-        out.unshift(past(out[1], out[0]));
-        out.push(past(out.at(-2), out.at(-1)));
+  let length = 0;
+  const passes = [0.8, 1.3].map(sway => {
+    const out = [];
+    let ox = 0, oy = 0;
+    length = 0;
+    arc.points.forEach(([x, y], i) => {
+      const [px0, py0] = arc.points[Math.max(0, i - 1)];
+      const far = Math.hypot(x - px0, y - py0), n = i ? Math.max(1, Math.ceil(far / (26 * px))) : 1;
+      length += far;
+      for (let s = 1; s <= n; s++) {
+        ox = ox * 0.6 + (chance() - 0.5) * sway * px;
+        oy = oy * 0.6 + (chance() - 0.5) * sway * px;
+        out.push([px0 + (x - px0) * s / n + ox, py0 + (y - py0) * s / n + oy]);
       }
-      return { path: trace(new Path2D(), out), length: length * 1.1 + 12 * px };
     });
-    const [x, y] = arc.points[arc.points.length >> 1];
-    return { passes, shore: arc.of.length < 2, wait: Math.hypot(x - start[0], y - start[1]) / 9500 };
+    if (!arc.shore && out.length > 1) {
+      const past = (a, b) => { const l = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, by = (2 + chance() * 4) * px; return [b[0] + (b[0] - a[0]) / l * by, b[1] + (b[1] - a[1]) / l * by]; };
+      out.unshift(past(out[1], out[0]));
+      out.push(past(out.at(-2), out.at(-1)));
+    }
+    return trace(new Path2D(), out);
   });
-  const join = (pass, shore) => lines.filter(l => l.shore === shore).reduce((p, l) => (p.addPath(l.passes[pass].path), p), new Path2D());
-  const made = { lines, shore: [join(0, true), join(1, true)], inner: [join(0, false), join(1, false)] };
-  drafts.set(level, made);
+  const made = { passes, length: length * 1.1 + 12 * px };
+  arc.drafts.set(level, made);
   return made;
 };
-const start = covered[0]?.at ?? [8000, 6000];
 
 // Neighbors are hatched at different slants, so each district reads apart.
 const slants = [32, -38, 74, -8, 52], slant = new Map();
@@ -207,41 +229,78 @@ const names = [["MANHATTAN", 6320, 4830, -1.03, 3300], ["THE BRONX", 9200, 760, 
 
 const raised = new Map(boards.map(b => [b.id, 0]));
 const lens = new Map(boards.map(b => [b.id, 0]));
-let frame = null, begun = performance.now(), last = begun, drawn = 0;
+let frame = null, nap = null, begun = performance.now(), last = begun;
 let opening = calm.matches ? 9 : 0;
 
-const draw = (now, dt) => {
-  const age = opening + (now - begun) / 1000, t = now / 1000, { k } = cam;
-  const [mx, my] = core.middle(view);
-  const place = (dx = 0, dy = 0) => ctx.setTransform(dpr * k, 0, 0, dpr * k, dpr * (mx - cam.x * k + dx), dpr * (my - cam.y * k + dy));
-  const px = 1 / k;
+const place = (dx = 0, dy = 0) => {
+  const [mx, my] = core.middle(view), { x, y, k } = cam;
+  ctx.setTransform(dpr * k, 0, 0, dpr * k, dpr * (mx - x * k + dx), dpr * (my - y * k + dy));
+};
+const wipe = layer => {
+  ctx = layer;
   ctx.setTransform(1, 0, 0, 1, 0, 0);
   ctx.globalAlpha = 1;
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  ctx.lineJoin = ctx.lineCap = "round";
+};
+const flat = () => ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+const washed = { key: "", at: 0 }, laid = { key: "" };
+const draw = (now, dt) => {
+  const age = opening + (now - begun) / 1000, t = now / 1000, px = 1 / cam.k, sight = core.sight(cam, view, 24);
+  const key = [cam.x, cam.y, cam.k, canvas.width, canvas.height, view.left, view.right, view.top, view.bottom, inked, Math.min(age, 4)].join();
+  if (washed.key !== key || !calm.matches && now - washed.at > 90) { sea(age, t, px, sight); washed.key = key; washed.at = now; }
+  const lit = key + plain.map(b => lens.get(b.id)).join();
+  if (laid.key !== lit) { ground(age, px, sight); laid.key = lit; }
+
+  wipe(live);
+  for (const b of boards) {
+    const up = lens.get(b.id);
+    if (up <= 0 || !core.meets(sight, b.box)) continue;
+    if (b.covered) plate(b, age, px);
+    else if (picked === b) { place(); ctx.globalAlpha = up; ctx.strokeStyle = tone.pencil; ctx.lineWidth = px * 2.4; ctx.stroke(fills.get(b.cd)); }
+  }
+  for (const [id, w] of alarm) {
+    const b = byId.get(id);
+    if (core.meets(sight, b.box)) (w.kind === "medical" ? medical : hazard)(b, age, t, px);
+  }
+  flat();
+  marks(dt);
+};
+
+const sea = (age, t, px, sight) => {
+  wipe(water);
   ctx.fillStyle = tone.water;
   ctx.fillRect(0, 0, canvas.width, canvas.height);
   place();
-  ctx.lineJoin = ctx.lineCap = "round";
-
   ctx.strokeStyle = tone.ripple;
-  ripples.forEach((path, i) => {
+  ctx.lineJoin = "bevel";
+  ripples.forEach((lines, i) => {
     const swell = calm.matches ? 0.5 : (0.5 + 0.5 * Math.sin(t * 0.7 - i * 0.85)) ** 2;
     ctx.globalAlpha = ease(age - 0.3 - i * 0.12) * (1 - i / 9) * (0.3 + 0.6 * swell);
     ctx.lineWidth = px * (1.15 - i * 0.07);
-    ctx.stroke(path);
+    for (const l of lines) if (core.meets(sight, l.box)) ctx.stroke(cam.k < small ? l.thin : l.path);
   });
   ctx.globalAlpha = 1;
+  if (!calm.matches) ferry(t, px);
+};
+
+const plain = boards.filter(b => !b.covered && !alarm.has(b.id));
+const rest = 6;
+const ground = (age, px, sight) => {
+  const { k } = cam, up = ease((age - 1.7) / 0.9);
+  wipe(land);
+  place();
   ctx.fillStyle = tone.around;
   ctx.fill(beyond, "evenodd");
-  if (!calm.matches) ferry(t, px);
-
   const pattern = hatch();
   for (const [cd, d] of city.districts) {
     const b = byCd.get(cd), warm = b ? lens.get(b.id) : 0, path = fills.get(cd);
+    if (b?.covered && up === 1 || !core.meets(sight, d.box)) continue;
     ctx.globalAlpha = 1;
     ctx.fillStyle = tone.sheet;
     ctx.fill(path, "evenodd");
-    if (b?.covered) continue;
-    if (!b) continue;
+    if (!b || b.covered) continue;
     if (alarm.has(b.id)) {
       const tape = alarm.get(b.id).kind === "medical" ? charted() : taped();
       tape.setTransform(new DOMMatrix().translate(d.at[0], d.at[1]).scale(px * clamp(0.7 + k * 5, 0.8, 2.4)));
@@ -251,44 +310,88 @@ const draw = (now, dt) => {
       continue;
     }
     if (warm > 0.01) { ctx.globalAlpha = warm; ctx.fillStyle = tone.lit; ctx.fill(path, "evenodd"); }
-    const drift = new DOMMatrix().translate(d.at[0], d.at[1]).scale(px).rotate(slant.get(cd));
-    pattern.setTransform(drift);
+    pattern.setTransform(new DOMMatrix().translate(d.at[0], d.at[1]).scale(px).rotate(slant.get(cd)));
     ctx.globalAlpha = ease(age - 0.9 - Math.hypot(d.at[0] - start[0], d.at[1] - start[1]) / 7000) * (1 - warm * 0.8);
     ctx.fillStyle = pattern;
     ctx.fill(path, "evenodd");
   }
 
-  const lines = draft(Math.round(Math.log2(k)));
+  const level = Math.round(Math.log2(k));
   ctx.strokeStyle = tone.pencil;
   if (age < 2.6) {
-    for (const l of lines.lines) {
-      const p = ease((age - l.wait) / 1.1), { path, length } = l.passes[0];
+    for (const arc of pencil) {
+      const p = ease((age - arc.wait) / 1.1);
       if (p <= 0) continue;
-      ctx.globalAlpha = l.shore ? 0.95 : 0.8;
-      ctx.lineWidth = px * (l.shore ? 1.5 : 1);
+      const { passes, length } = draft(arc, level);
+      ctx.globalAlpha = arc.shore ? 0.95 : 0.8;
+      ctx.lineWidth = px * (arc.shore ? 1.5 : 1);
       ctx.setLineDash([length * p, length]);
-      ctx.stroke(path);
+      ctx.stroke(passes[0]);
     }
     ctx.setLineDash([]);
-  } else {
-    for (const [path, width, alpha] of [[lines.shore[0], 1.5, 0.95], [lines.inner[0], 1, 0.8]]) { ctx.lineWidth = px * width; ctx.globalAlpha = alpha; ctx.stroke(path); }
   }
-  ctx.globalAlpha = 0.5 * ramp(age, 1.8, 3);
-  ctx.lineWidth = px * 0.8;
-  ctx.stroke(lines.shore[1]);
-  ctx.stroke(lines.inner[1]);
-
-  if (picked && !picked.covered) {
-    ctx.globalAlpha = lens.get(picked.id);
-    ctx.lineWidth = px * 2.4;
-    ctx.stroke(fills.get(picked.cd));
+  const near = pencil.filter(a => a.bare && core.meets(sight, a.box));
+  for (const [shore, width] of [[true, 1.5], [false, 1]]) {
+    const lines = near.filter(a => a.shore === shore).map(a => draft(a, level).passes);
+    for (const pass of [0, 1]) {
+      ctx.globalAlpha = pass ? 0.5 * ramp(age, 1.8, 3) : age < 2.6 ? 0 : shore ? 0.95 : 0.8;
+      ctx.lineWidth = px * (pass ? 0.8 : width);
+      if (ctx.globalAlpha) ctx.stroke(join(lines.map(p => p[pass])));
+    }
   }
-
-  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  flat();
   letter(age, k);
-  for (const b of covered) plate(b, age, place, px);
-  for (const [id, w] of alarm) (w.kind === "medical" ? medical : hazard)(byId.get(id), age, t, place, px);
-  marks(dt);
+  if (up > 0) stand(age, px, sight, up);
+};
+
+// Covered boards stand off the sheet in their street signs' colors. Those of a
+// borough stand together, their shadows and sides under every face.
+const stand = (age, px, sight, up) => {
+  const { k } = cam, high = Math.round(up * rest * 2) / 2, all = slabs.map(({ colors, own, whole }) => {
+    const shown = own.filter(b => core.meets(sight, b.box));
+    return { colors, shown, parts: k < small && shown.length === own.length ? [whole] : shown.map(b => roads.get(b.id)) };
+  });
+  const each = (part, draw) => { for (const s of all) for (const p of s.parts) draw(p[part], s.colors); };
+  ctx.globalAlpha = 0.32 * up;
+  ctx.fillStyle = "#000";
+  place(high * 0.9, high * 0.8);
+  each("shape", p => ctx.fill(p, "evenodd"));
+  ctx.globalAlpha = 1;
+  for (let h = 0; h < high; h += 2) { place(0, -h); each("shape", (p, [, , side]) => { ctx.fillStyle = side; ctx.fill(p, "evenodd"); }); }
+  place(0, -high);
+  each("shape", (p, [face]) => { ctx.fillStyle = face; ctx.fill(p, "evenodd"); });
+  // Round joins cost the most of all in a long thin line, and are not seen there.
+  ctx.lineJoin = "bevel";
+  ctx.save();
+  if (age < 3.7) {
+    const spread = ease((age - 2) / 1.6);
+    ctx.beginPath();
+    for (const { shown } of all) for (const { at: [x, y], box: [a, b, c, d] } of shown) { const r = Math.max(Math.hypot(c - a, d - b) * spread, 0.01); ctx.moveTo(x + r, y); ctx.arc(x, y, r, 0, 7); }
+    ctx.clip();
+  }
+  each("streets", (p, [, ink]) => { paved(k, px, ink); ctx.stroke(p); });
+  each("highways", (p, [, ink]) => { paved(k, px, ink, true); ctx.stroke(p); });
+  ctx.restore();
+  ctx.globalAlpha = 1;
+  ctx.lineWidth = px * 2.4;
+  each("shape", (p, [, ink]) => { ctx.strokeStyle = ink; ctx.stroke(p); });
+  flat();
+  for (const { shown } of all) for (const b of shown) titled(b, high, up);
+};
+const paved = (k, px, ink, highway) => {
+  ctx.strokeStyle = ink;
+  ctx.globalAlpha = 0.25 + 0.5 * ramp(k, 0.06, 0.26);
+  ctx.lineWidth = px * (highway ? clamp(k * 7, 1, 9) : clamp(k * 3.4, 0.45, 5));
+};
+const titled = (b, high, alpha) => {
+  const [face, ink] = signs[b.borough], [x, y] = core.screen(cam, view, ...b.at);
+  ctx.globalAlpha = alpha;
+  ctx.font = `${clamp(12 + cam.k * 62, 15, 58)}px Lettering`;
+  ctx.lineWidth = 7;
+  ctx.strokeStyle = face;
+  ctx.strokeText(b.number, x, y - high);
+  ctx.fillStyle = ink;
+  ctx.fillText(b.number, x, y - high);
 };
 
 const letter = (age, k) => {
@@ -325,56 +428,32 @@ const letter = (age, k) => {
   }
 };
 
-// A covered board stands off the sheet as a plate in its street sign's colors.
-const plate = (b, age, place, px) => {
-  const [face, ink, side] = signs[b.borough], path = fills.get(b.cd), { k } = cam;
-  const up = ease((age - 1.7) / 0.9), high = Math.round(up * (6 + 5 * raised.get(b.id)) * 2) / 2;
+// The board that is picked or pointed at stands higher, over the rest.
+const plate = (b, age, px) => {
+  const [face, ink, side] = signs[b.borough], { shape, streets, highways } = roads.get(b.id), { k } = cam;
+  const up = ease((age - 1.7) / 0.9), high = Math.round(up * (rest + 5 * raised.get(b.id)) * 2) / 2;
   if (up <= 0) return;
-  ctx.globalAlpha = 0.32 * up;
-  ctx.fillStyle = "#000";
-  place(high * 0.9, high * 0.8);
-  ctx.fill(path, "evenodd");
   ctx.globalAlpha = 1;
   ctx.fillStyle = side;
-  for (let h = 0; h < high; h++) { place(0, -h); ctx.fill(path, "evenodd"); }
+  for (let h = 0; h < high; h += 2) { place(0, -h); ctx.fill(shape, "evenodd"); }
   place(0, -high);
-  ctx.globalAlpha = 1;
   ctx.fillStyle = face;
-  ctx.fill(path, "evenodd");
-  ctx.save();
-  ctx.clip(path, "evenodd");
-  const [a, c, e, f] = b.box, reach = Math.hypot(e - a, f - c) * ease((age - 2) / 1.6);
-  const { streets, highways } = roads.get(b.id), seen = ramp(k, 0.06, 0.26);
-  ctx.save();
-  ctx.beginPath();
-  ctx.arc(...b.at, Math.max(reach, 0.01), 0, 7);
-  ctx.clip();
-  ctx.strokeStyle = ink;
-  ctx.globalAlpha = 0.25 + 0.5 * seen;
-  ctx.lineWidth = px * clamp(k * 3.4, 0.45, 5);
+  ctx.fill(shape, "evenodd");
+  paved(k, px, ink);
   ctx.stroke(streets);
-  ctx.lineWidth = px * clamp(k * 7, 1, 9);
+  paved(k, px, ink, true);
   ctx.stroke(highways);
-  ctx.restore();
   ctx.globalAlpha = 1;
-  ctx.strokeStyle = ink;
-  ctx.lineWidth = px * 3.2;
-  ctx.stroke(path);
-  ctx.restore();
-
-  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  const [x, y] = core.screen(cam, view, ...b.at), size = clamp(12 + k * 62, 15, 58), clear = picked === b ? 1 - ramp(k, 0.1, 0.22) : 1;
-  ctx.globalAlpha = up * clear;
-  ctx.font = `${size}px Lettering`;
-  ctx.lineWidth = 7;
-  ctx.strokeStyle = face;
-  ctx.strokeText(b.number, x, y - high);
-  ctx.fillStyle = ink;
-  ctx.fillText(b.number, x, y - high);
+  ctx.lineWidth = px * 2.4;
+  ctx.stroke(shape);
+  flat();
+  ctx.textAlign = "center";
+  ctx.textBaseline = "middle";
+  titled(b, high, up * (picked === b ? 1 - ramp(k, 0.1, 0.22) : 1));
 };
 
 // The warning triangle, and a slow beacon round the district.
-const hazard = (b, age, t, place, px) => {
+const hazard = (b, age, t, px) => {
   const seen = ramp(age, 1.8, 2.6), { k } = cam;
   if (seen <= 0) return;
   place(0, 0);
@@ -406,7 +485,7 @@ const hazard = (b, age, t, place, px) => {
 // The trace runs across the district and goes flat, over and over. A heart
 // beats on a placard, and the border with it.
 const badge = heart(192, "#fff", scarlet);
-const medical = (b, age, t, place, px) => {
+const medical = (b, age, t, px) => {
   const seen = ramp(age, 1.8, 2.6), { k } = cam, path = fills.get(b.cd);
   if (seen <= 0) return;
   const still = calm.matches, run = still ? 1 : t / 6 % 1.25, thump = still ? 0 : Math.exp(-(t * 1.1 % 1) * 5);
@@ -492,6 +571,9 @@ const ferry = (t, px) => {
 const tick = now => {
   frame = null;
   const dt = Math.min((now - last) / 1000, 0.05), age = opening + (now - begun) / 1000;
+  const flying = !!goal || held.size > 0 && moved > 5;
+  if (flying && flown) pace.took(now - last);
+  flown = flying;
   let moving = age < 4;
   if (goal) {
     const near = 1 - Math.exp(-dt * 5.5), dk = Math.log(goal.k / cam.k);
@@ -507,13 +589,17 @@ const tick = now => {
     moving = true;
   }
   last = now;
+  grain(!!goal || held.size > 0 && moved > 5);
+  draw(now, dt);
+  pinned(age);
   // Still water needs few frames.
-  if (moving || now - drawn > 45) { draw(now, dt); pinned(age); drawn = now; }
-  if (moving || !calm.matches) wake();
+  if (moving) wake();
+  else if (!calm.matches) { clearTimeout(nap); nap = setTimeout(wake, 45); }
 };
-const wake = () => { if (!frame && !document.hidden) frame = requestAnimationFrame(tick); };
-const soon = () => { drawn = 0; wake(); };
+let shown = true, flown = false;
+const wake = () => { if (!frame && shown && !document.hidden) frame = requestAnimationFrame(tick); };
 document.addEventListener("visibilitychange", () => { last = performance.now(); wake(); });
+new IntersectionObserver(all => { shown = all.at(-1).isIntersecting; last = performance.now(); wake(); }).observe(canvas);
 
 /* The page over the map. */
 const written = (date, options) => new Date(`${date}T12:00:00Z`).toLocaleDateString("en-US", { timeZone: "UTC", ...options });
@@ -530,8 +616,8 @@ const roster = () => {
     for (const b of boards.filter(b => b.borough === borough)) {
       const cell = paint(el("button", { className: b.covered ? "cell done" : alarm.has(b.id) ? `cell ${alarm.get(b.id).kind}` : "cell", type: "button", textContent: b.number, onclick: () => pick(b) }), b);
       cell.setAttribute("aria-label", `${b.label}, ${b.name}, ${b.covered ? "covered" : alarm.get(b.id)?.title.toLowerCase() ?? "not covered yet"}`);
-      cell.onpointerenter = cell.onfocus = () => { over = b.cd; soon(); };
-      cell.onpointerleave = cell.onblur = () => { over = null; soon(); };
+      cell.onpointerenter = cell.onfocus = () => { over = b.cd; wake(); };
+      cell.onpointerleave = cell.onblur = () => { over = null; wake(); };
       cells.set(b.id, cell);
       grid.append(cell);
     }
@@ -619,15 +705,15 @@ const pinned = age => {
 
 /* The days ahead. */
 const span = 62;
-let days = [], shown = [];
+let days = [], listed = [];
 const calendar = () => {
   const first = core.today(Date.now()), strip = $("days");
   strip.style.setProperty("--n", span);
   const dates = Array.from({ length: span }, (_, i) => new Date(Date.parse(first) + i * 864e5).toISOString().slice(0, 10));
-  shown = coming.filter(x => x.meeting.date <= dates.at(-1));
-  const most = Math.max(...dates.map(date => shown.filter(x => x.meeting.date === date).length));
+  listed = coming.filter(x => x.meeting.date <= dates.at(-1));
+  const most = Math.max(...dates.map(date => listed.filter(x => x.meeting.date === date).length));
   days = dates.map((date, i) => {
-    const on = shown.filter(x => x.meeting.date === date);
+    const on = listed.filter(x => x.meeting.date === date);
     const monday = written(date, { weekday: "short" }) === "Mon", opens = i === 0 || date.endsWith("-01");
     const e = el(on.length ? "button" : "div", { className: "day" });
     if (monday) e.classList.add("mon");
@@ -648,8 +734,8 @@ const calendar = () => {
 };
 const note = () => {
   const x = chosen ? coming.find(x => x.meeting === chosen) : coming[0];
-  $("now").replaceChildren(...(x ? [el("b", { textContent: chosen ? `${short(x.meeting.date)}: ${x.board.label}` : "The next two months" }), chosen ? x.meeting.title : `${shown.length} ${shown.length === 1 ? "meeting" : "meetings"} ahead`] : ["No meetings are listed ahead."]));
-  $("tour").disabled = !shown.length;
+  $("now").replaceChildren(...(x ? [el("b", { textContent: chosen ? `${short(x.meeting.date)}: ${x.board.label}` : "The next two months" }), chosen ? x.meeting.title : `${listed.length} ${listed.length === 1 ? "meeting" : "meetings"} ahead`] : ["No meetings are listed ahead."]));
+  $("tour").disabled = !listed.length;
   for (const d of days) d.e.classList.toggle("at", d.date === chosen?.date);
   const lit = days.find(d => d.date === chosen?.date)?.e, strip = $("days");
   if (lit) strip.scrollTo({ left: lit.offsetLeft - strip.clientWidth / 2, behavior: calm.matches ? "auto" : "smooth" });
@@ -658,9 +744,9 @@ const note = () => {
 let timer;
 const stop = () => { touring = false; clearInterval(timer); $("tour").textContent = "Play"; $("tour").setAttribute("aria-pressed", "false"); };
 const next = () => {
-  const at = shown.findIndex(x => x.meeting === chosen) + 1;
-  if (at >= shown.length) { stop(); return pick(null); }
-  pick(shown[at].board, shown[at].meeting, true);
+  const at = listed.findIndex(x => x.meeting === chosen) + 1;
+  if (at >= listed.length) { stop(); return pick(null); }
+  pick(listed[at].board, listed[at].meeting, true);
 };
 $("tour").onclick = () => {
   if (touring) return stop();
@@ -684,7 +770,7 @@ function pick(b, meeting = null, tour = false) {
   note();
   measure();
   go();
-  soon();
+  wake();
 }
 
 /* Hands on the map. */
@@ -709,7 +795,7 @@ canvas.onpointermove = e => {
     } else if (moved > 5) cam = { ...cam, x: clamp(cam.x - (x - was[0]) / cam.k, all[0], all[2]), y: clamp(cam.y - (y - was[1]) / cam.k, all[1], all[3]) };
     if (moved > 5) { goal = null; if (touring) stop(); }
     held.set(e.pointerId, [x, y]);
-    return soon();
+    return wake();
   }
   if (e.pointerType === "touch") return;
   const cd = core.locate(city, ...core.world(cam, view, x, y)), b = byCd.get(cd), tip = $("tip");
@@ -720,15 +806,16 @@ canvas.onpointermove = e => {
     const right = x + 270 > view.width;
     tip.style.transform = `translate(${right ? x - 16 : x + 16}px,${y + 18}px)${right ? " translateX(-100%)" : ""}`;
   }
-  if (over !== (b?.cd ?? null)) { over = b?.cd ?? null; soon(); }
+  if (over !== (b?.cd ?? null)) { over = b?.cd ?? null; wake(); }
 };
 const drop = e => {
   if (!held.delete(e.pointerId) || held.size) return;
   canvas.classList.remove("held");
+  wake();
   if (e.type === "pointerup" && moved <= 5) { const b = byCd.get(core.locate(city, ...core.world(cam, view, ...local(e)))); pick(b === picked ? null : b ?? null); }
 };
 canvas.onpointerup = canvas.onpointercancel = drop;
-canvas.onpointerleave = () => { $("tip").hidden = true; over = null; soon(); };
+canvas.onpointerleave = () => { $("tip").hidden = true; over = null; wake(); };
 canvas.addEventListener("wheel", e => { e.preventDefault(); skip(); zoom(Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0016)), local(e)); }, { passive: false });
 $("view").onclick = e => { const by = e.target.dataset?.zoom; if (by) zoom(+by); };
 $("whole").onclick = () => pick(null);
@@ -760,8 +847,8 @@ $("find").onsubmit = async e => {
 
 /* Setting out. */
 for (const q of [calm, narrow]) q.addEventListener("change", () => { flag(); measure(); go(); });
-night.addEventListener("change", () => { mix(); soon(); });
-new ResizeObserver(() => { const settled = !goal; measure(); if (!cam || settled) cam = null; go(); soon(); }).observe(canvas);
+night.addEventListener("change", () => { mix(); wake(); });
+new ResizeObserver(() => { const settled = !goal; measure(); if (!cam || settled) cam = null; go(); wake(); }).observe(canvas);
 addEventListener("hashchange", () => pick(byId.get(location.hash.slice(1)) ?? null));
 mix();
 roster();
@@ -769,5 +856,5 @@ calendar();
 measure();
 const first = byId.get(location.hash.slice(1));
 if (first) { opening = 9; pick(first); } else { flag(); note(); go(); }
-document.fonts.load("20px Lettering").then(soon);
+document.fonts.load("20px Lettering").then(() => { inked++; wake(); });
 }

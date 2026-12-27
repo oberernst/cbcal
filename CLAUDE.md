@@ -29,7 +29,10 @@ cd tool && gofmt -w .
   edit those by hand. `found.json` is kept by hand: how each board posts its
   calendar and where, as seen in December 2026.
 - `core.js` is the map's logic and has tests:
-  `node --test tool/internal/publish/citymap/core_test.mjs`. `map.js` draws.
+  `node --test tool/internal/publish/citymap/core_test.mjs`. `map.js` draws,
+  on three canvases: water, land and what moves over them. The land is drawn
+  again only when what `draw` puts in its key changes, so anything new that
+  shows there has to go in the key.
 - The lettering font's license reserves its name, so the cut-down copy has
   another one.
 - `data/site.sum` is what lets a change of design deploy. Nothing on a page may
