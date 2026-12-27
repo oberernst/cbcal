@@ -23,6 +23,7 @@ var (
 	calendar  = regexp.MustCompile(`(?i)\b(calendar|dates|meetings?|schedule)\b`)
 	clockSaid = regexp.MustCompile(`(?i)\bmeetings?\b.*\d ?[ap]\.?m\b`)
 	venued    = regexp.MustCompile(`(?i)([\p{L}\d][^–—]{2,80}?) [-–—]+ (\d[\w-]* [^(]{2,60}?\b(?:avenue|ave|blvd|boulevard|broadway|parkway|place|plaza|road|st|street)\b)`)
+	across    = regexp.MustCompile(`^[-–—_=*]{5,}$`)
 	ifNeeded  = regexp.MustCompile(`(?i)^\*\*\W*meetings? will be held if necessary`)
 )
 
@@ -78,7 +79,8 @@ func open(d Document) (page, error) {
 	return p, nil
 }
 
-// under gives the lines below a day, up to the next one.
+// under gives the lines below a day, up to the next one or a line drawn across
+// the page.
 func (p page) under(day dayLine) []string {
 	const most = 12
 	end := min(day.at+1+most, len(p.lines))
@@ -88,7 +90,11 @@ func (p page) under(day dayLine) []string {
 			break
 		}
 	}
-	return p.lines[day.at+1 : end]
+	lines := p.lines[day.at+1 : end]
+	if at := slices.IndexFunc(lines, across.MatchString); at >= 0 {
+		return lines[:at]
+	}
+	return lines
 }
 
 // usual is the time a page says its meetings are held at, in the nearest

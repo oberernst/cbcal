@@ -1,0 +1,26 @@
+{
+  "id": "brooklyn-12",
+  "name": "Brooklyn Community Board 12",
+  "url": "https://www.nyc.gov/site/brooklyncb12/index.page",
+  "email": "bk12@cb.nyc.gov",
+  "phone": "718-851-0800",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "amico", "name": "Amico Senior Center", "address": "5901 13th Avenue, Brooklyn, NY 11219", "at": [-73.99787, 40.629107], "match": ["amico", "5901 13"]},
+    {"id": "office", "name": "Brooklyn CB12 Office", "address": "5910 13th Avenue, Brooklyn, NY 11219", "at": [-73.998434, 40.629358], "match": ["5910"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Board Meeting & Public Hearing", "match": ["board meeting", "monthly meeting"], "rule": "4 tuesday", "start": "19:00", "place": "amico"},
+    {"id": "zoning", "name": "Zoning & Variance Committee", "match": ["zoning"]},
+    {"id": "transportation", "name": "Transportation Committee", "match": ["transportation"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee"]}
+  ],
+  "ignore": ["closed"],
+  "recess": [7, 8],
+  "project_months": 2,
+  "sources": [
+    {"id": "page", "url": "https://www.nyc.gov/site/brooklyncb12/index.page", "parser": "html-entries"},
+    {"id": "pattern", "parser": "pattern"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

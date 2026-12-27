@@ -22,7 +22,7 @@
   "brooklyn-9": ["script", "https://www.nyc.gov/site/brooklyncb9/calendar/calendar.page"],
   "brooklyn-10": ["events", "https://cbbrooklyn.cityofnewyork.us/cb10/calendar/"],
   "brooklyn-11": ["events", "https://www.brooklyncb11.org/category/meeting-notice/"],
-  "brooklyn-12": ["none", "https://www.nyc.gov/site/brooklyncb12/index.page"],
+  "brooklyn-12": ["page", "https://www.nyc.gov/site/brooklyncb12/index.page"],
   "brooklyn-13": ["page", "https://www.nyc.gov/site/brooklyncb13/index.page"],
   "brooklyn-14": ["events", "https://cb14brooklyn.com/meetings/"],
   "brooklyn-15": ["page", "https://www.nyc.gov/site/brooklyncb15/calendar/calendar.page"],
