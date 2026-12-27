@@ -267,13 +267,14 @@
    "date": "2026-10-05",
    "start": "18:30",
    "end": "20:00",
-   "location": "BronxCare- 1650 Grand Concourse, Murray Cohen Auditorium",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "confirmed",
    "sources": [
     "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T02:35:26Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-municipal-2026-10-1",
@@ -282,13 +283,14 @@
    "date": "2026-10-07",
    "start": "19:00",
    "end": "20:30",
-   "location": "BronxCare- 1650 Grand Concourse, Murray Cohen Auditorium",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "confirmed",
    "sources": [
     "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T02:35:26Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-executive-2026-10-1",
@@ -297,13 +299,14 @@
    "date": "2026-10-08",
    "start": "18:30",
    "end": "20:30",
-   "location": "BronxCare- 1650 Grand Concourse, Murray Cohen Auditorium",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "confirmed",
    "sources": [
     "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T02:35:26Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-parks-2026-10-1",
@@ -312,13 +315,14 @@
    "date": "2026-10-14",
    "start": "19:00",
    "end": "20:30",
-   "location": "BronxCare- 1650 Grand Concourse, Murray Cohen Auditorium",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "confirmed",
    "sources": [
     "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T02:35:26Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-youth-2026-10-1",
@@ -327,13 +331,14 @@
    "date": "2026-10-15",
    "start": "18:30",
    "end": "20:00",
-   "location": "BronxCare- 1650 Grand Concourse, Murray Cohen Auditorium",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "confirmed",
    "sources": [
     "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T02:35:26Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-health-2026-10-1",
@@ -342,13 +347,14 @@
    "date": "2026-10-19",
    "start": "18:30",
    "end": "20:00",
-   "location": "BronxCare- 1650 Grand Concourse, Murray Cohen Auditorium",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "confirmed",
    "sources": [
     "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T02:35:26Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-economic-2026-10-1",
@@ -357,13 +363,14 @@
    "date": "2026-10-20",
    "start": "18:00",
    "end": "19:30",
-   "location": "BronxCare- 1650 Grand Concourse, Murray Cohen Auditorium",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "confirmed",
    "sources": [
     "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T02:35:26Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-general-2026-10-1",
@@ -372,14 +379,15 @@
    "date": "2026-10-27",
    "start": "18:00",
    "end": "21:00",
-   "location": "The Bronx Museum – 1040 Grand Concourse \u0026 E. 165 Street",
+   "location": "The Bronx Museum",
+   "address": "1040 Grand Concourse, Bronx, NY 10456",
    "note": "Public Hearing on FY2028 Budget Priorities",
    "status": "confirmed",
    "sources": [
     "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T02:35:26Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-housing-2026-11-1",
@@ -388,14 +396,15 @@
    "date": "2026-11-02",
    "start": "18:30",
    "end": "20:00",
-   "location": "BronxCare- 1650 Grand Concourse Murray Cohen Auditorium",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "confirmed",
    "sources": [
     "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page",
     "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf"
    ],
-   "sequence": 1,
-   "updated": "2026-12-27T02:35:26Z"
+   "sequence": 2,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-municipal-2026-11-1",
@@ -404,14 +413,15 @@
    "date": "2026-11-04",
    "start": "19:00",
    "end": "20:30",
-   "location": "BronxCare- 1650 Grand Concourse Murray Cohen Auditorium",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "confirmed",
    "sources": [
     "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page",
     "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf"
    ],
-   "sequence": 1,
-   "updated": "2026-12-27T02:35:26Z"
+   "sequence": 2,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-health-2026-11-1",
@@ -420,14 +430,15 @@
    "date": "2026-11-09",
    "start": "18:30",
    "end": "20:00",
-   "location": "BronxCare- 1650 Grand Concourse Murray Cohen Auditorium",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "confirmed",
    "sources": [
     "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page",
     "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf"
    ],
-   "sequence": 1,
-   "updated": "2026-12-27T02:35:26Z"
+   "sequence": 2,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-parks-2026-11-1",
@@ -436,14 +447,15 @@
    "date": "2026-11-11",
    "start": "19:00",
    "end": "20:30",
-   "location": "BronxCare- 1650 Grand Concourse Murray Cohen Auditorium",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "cancelled",
    "sources": [
     "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf",
     "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page"
    ],
-   "sequence": 2,
-   "updated": "2026-12-27T02:35:26Z"
+   "sequence": 3,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-executive-2026-11-1",
@@ -452,14 +464,15 @@
    "date": "2026-11-12",
    "start": "18:30",
    "end": "20:30",
-   "location": "BronxCare- 1650 Grand Concourse Murray Cohen Auditorium",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "confirmed",
    "sources": [
     "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page",
     "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf"
    ],
-   "sequence": 1,
-   "updated": "2026-12-27T02:35:26Z"
+   "sequence": 2,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-economic-2026-11-1",
@@ -468,14 +481,15 @@
    "date": "2026-11-17",
    "start": "18:00",
    "end": "19:30",
-   "location": "BronxCare- 1650 Grand Concourse Murray Cohen Auditorium",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "confirmed",
    "sources": [
     "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page",
     "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf"
    ],
-   "sequence": 1,
-   "updated": "2026-12-27T02:35:26Z"
+   "sequence": 2,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-youth-2026-11-1",
@@ -484,14 +498,15 @@
    "date": "2026-11-19",
    "start": "18:30",
    "end": "20:00",
-   "location": "BronxCare- 1650 Grand Concourse Murray Cohen Auditorium",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "confirmed",
    "sources": [
     "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page",
     "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf"
    ],
-   "sequence": 1,
-   "updated": "2026-12-27T02:35:26Z"
+   "sequence": 2,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-general-2026-11-1",
@@ -500,14 +515,15 @@
    "date": "2026-11-24",
    "start": "18:00",
    "end": "21:00",
-   "location": "The Bronx Museum –1040 Grand Concourse \u0026 E. 165 Street",
+   "location": "The Bronx Museum",
+   "address": "1040 Grand Concourse, Bronx, NY 10456",
    "status": "confirmed",
    "sources": [
     "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page",
     "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf"
    ],
-   "sequence": 1,
-   "updated": "2026-12-27T02:35:26Z"
+   "sequence": 2,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-housing-2027-01-1",
@@ -516,10 +532,12 @@
    "date": "2027-01-04",
    "start": "18:30",
    "end": "20:00",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "tentative",
    "projected": true,
-   "sequence": 0,
-   "updated": "2026-12-27T02:24:25Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-municipal-2027-01-1",
@@ -528,10 +546,12 @@
    "date": "2027-01-06",
    "start": "19:00",
    "end": "20:30",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "tentative",
    "projected": true,
-   "sequence": 0,
-   "updated": "2026-12-27T02:24:25Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-health-2027-01-1",
@@ -540,10 +560,12 @@
    "date": "2027-01-11",
    "start": "18:30",
    "end": "20:00",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "tentative",
    "projected": true,
-   "sequence": 0,
-   "updated": "2026-12-27T02:24:25Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-parks-2027-01-1",
@@ -552,10 +574,12 @@
    "date": "2027-01-13",
    "start": "19:00",
    "end": "20:30",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "tentative",
    "projected": true,
-   "sequence": 0,
-   "updated": "2026-12-27T02:24:25Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-economic-2027-01-1",
@@ -564,10 +588,12 @@
    "date": "2027-01-19",
    "start": "18:00",
    "end": "19:30",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "tentative",
    "projected": true,
-   "sequence": 0,
-   "updated": "2026-12-27T02:24:25Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-youth-2027-01-1",
@@ -576,10 +602,12 @@
    "date": "2027-01-21",
    "start": "18:30",
    "end": "20:00",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "tentative",
    "projected": true,
-   "sequence": 0,
-   "updated": "2026-12-27T02:24:25Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-general-2027-01-1",
@@ -588,10 +616,12 @@
    "date": "2027-01-26",
    "start": "18:00",
    "end": "21:00",
+   "location": "The Bronx Museum",
+   "address": "1040 Grand Concourse, Bronx, NY 10456",
    "status": "tentative",
    "projected": true,
-   "sequence": 0,
-   "updated": "2026-12-27T02:24:25Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-housing-2027-02-1",
@@ -600,10 +630,12 @@
    "date": "2027-02-01",
    "start": "18:30",
    "end": "20:00",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "tentative",
    "projected": true,
-   "sequence": 0,
-   "updated": "2026-12-27T02:24:25Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-municipal-2027-02-1",
@@ -612,10 +644,12 @@
    "date": "2027-02-03",
    "start": "19:00",
    "end": "20:30",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "tentative",
    "projected": true,
-   "sequence": 0,
-   "updated": "2026-12-27T02:24:25Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-health-2027-02-1",
@@ -624,10 +658,12 @@
    "date": "2027-02-08",
    "start": "18:30",
    "end": "20:00",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "tentative",
    "projected": true,
-   "sequence": 0,
-   "updated": "2026-12-27T02:24:25Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-parks-2027-02-1",
@@ -636,10 +672,12 @@
    "date": "2027-02-10",
    "start": "19:00",
    "end": "20:30",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "tentative",
    "projected": true,
-   "sequence": 0,
-   "updated": "2026-12-27T02:24:25Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-economic-2027-02-1",
@@ -648,10 +686,12 @@
    "date": "2027-02-16",
    "start": "18:00",
    "end": "19:30",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "tentative",
    "projected": true,
-   "sequence": 0,
-   "updated": "2026-12-27T02:24:25Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-youth-2027-02-1",
@@ -660,10 +700,12 @@
    "date": "2027-02-18",
    "start": "18:30",
    "end": "20:00",
+   "location": "BronxCare, Murray Cohen Auditorium",
+   "address": "1650 Grand Concourse, Bronx, NY 10457",
    "status": "tentative",
    "projected": true,
-   "sequence": 0,
-   "updated": "2026-12-27T02:24:25Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:40:58Z"
   },
   {
    "id": "bronx-4-general-2027-02-1",
@@ -672,10 +714,12 @@
    "date": "2027-02-23",
    "start": "18:00",
    "end": "21:00",
+   "location": "The Bronx Museum",
+   "address": "1040 Grand Concourse, Bronx, NY 10456",
    "status": "tentative",
    "projected": true,
-   "sequence": 0,
-   "updated": "2026-12-27T02:24:25Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:40:58Z"
   }
  ]
 }
