@@ -1,0 +1,30 @@
+{
+  "id": "brooklyn-11",
+  "name": "Brooklyn Community Board 11",
+  "url": "https://www.brooklyncb11.org/",
+  "email": "bk11@cb.nyc.gov",
+  "phone": "718-266-8800",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "bensonhurst", "name": "Bensonhurst Center for Rehabilitation and Healthcare", "address": "1740 84th Street, Brooklyn, NY 11214", "at": [-74.002688, 40.609049], "match": ["1740 84th"]},
+    {"id": "homecrest", "name": "Homecrest Bensonhurst Community Center, 70th Street entrance", "address": "6915 15th Avenue, Brooklyn, NY 11228", "at": [-73.999599, 40.620591], "match": ["6915 15th"]},
+    {"id": "health", "name": "Health Essential Association", "address": "2336 86th Street, Brooklyn, NY 11214", "at": [-73.990847, 40.599788], "match": ["2336 86th"]},
+    {"id": "ilcentro", "name": "Il Centro", "address": "8711 18th Avenue, Brooklyn, NY 11214", "at": [-74.004447, 40.6051], "match": ["8711 18th"]},
+    {"id": "marks", "name": "Marks JCH of Bensonhurst", "address": "7802 Bay Parkway, Brooklyn, NY 11214", "at": [-73.989752, 40.606376], "match": ["7802 bay"]},
+    {"id": "cb10", "name": "Brooklyn CB10 District Office", "address": "8119 5th Avenue, Brooklyn, NY 11209", "at": [-74.024407, 40.624474], "match": ["8119 5th"]}
+  ],
+  "bodies": [
+    {"id": "general", "name": "General Meeting", "match": ["general meeting"]},
+    {"id": "health", "name": "Health, Social Services & Seniors Committee", "match": ["social service"]},
+    {"id": "parks", "name": "Parks & Libraries Committee", "match": ["parks"]},
+    {"id": "planning", "name": "Planning & Zoning Committee", "match": ["planning"]},
+    {"id": "transportation", "name": "Transportation Committee", "match": ["transportation"]},
+    {"id": "youth", "name": "Youth & Education Committee", "match": ["youth"]},
+    {"id": "other", "match": [""]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "events", "url": "https://www.brooklyncb11.org/wp-json/tribe/events/v1/events?per_page=50&start_date=first+day+of+this+month", "parser": "tribe"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

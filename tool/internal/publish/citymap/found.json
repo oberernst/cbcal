@@ -43,7 +43,7 @@
   "manhattan-12": ["page", "https://cb12m.org/en/calendar"],
   "queens-1": ["page", "https://www.nyc.gov/site/queenscb1/calendar/calendar.page"],
   "queens-2": ["google", "https://www.nyc.gov/site/queenscb2/calendar/calendar.page"],
-  "queens-3": ["refused", "https://queenscb3.cityofnewyork.us/"],
+  "queens-3": ["events", "https://queenscb3.cityofnewyork.us/calendar/"],
   "queens-4": ["none", "https://www.nyc.gov/site/queenscb4/calendar/calendar.page"],
   "queens-5": ["script", "https://www.nyc.gov/site/queenscb5/calendar/calendar.page"],
   "queens-6": ["google", "https://www.nyc.gov/site/queenscb6/calendar/calendar.page"],

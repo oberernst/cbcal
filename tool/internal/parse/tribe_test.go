@@ -46,6 +46,10 @@ func TestTribeReadsWhatEachBoardPosts(t *testing.T) {
 		{board: "brooklyn-17", date: "2027-01-05", body: "parks", start: "19:30", end: "21:00", location: "Online", note: "no room"},
 		{board: "brooklyn-17", date: "2027-01-20", body: "general", start: "19:00", end: "21:30", location: "SUNY Downstate Medical Center Auditorium", address: "395 Lenox Road, Brooklyn, NY 11203"},
 		{board: "brooklyn-10", date: "2026-10-28", body: "transportation", start: "19:00", end: "22:00", location: "Brooklyn CB10 District Office, limited room, or by Zoom", address: "8119 5th Avenue, Brooklyn, NY 11209"},
+		{board: "brooklyn-11", date: "2026-12-10", body: "general", start: "19:00", location: "Bensonhurst Center for Rehabilitation and Healthcare", address: "1740 84th Street, Brooklyn, NY 11214", note: "General Meeting and Public Hearing"},
+		{board: "brooklyn-11", date: "2027-01-05", body: "planning", start: "19:00", location: "Homecrest Bensonhurst Community Center, 70th Street entrance", address: "6915 15th Avenue, Brooklyn, NY 11228"},
+		{board: "queens-3", date: "2026-12-17", body: "board", start: "19:00", end: "21:30", location: "Langston Hughes Library", address: "100-01 Northern Boulevard, Queens, NY 11368"},
+		{board: "queens-3", date: "2027-01-21", body: "board", start: "19:00", end: "21:30"},
 		{board: "brooklyn-10", date: "2027-02-16", body: "board", start: "19:00", end: "21:30", location: "Bay Ridge Center", address: "15 Bay Ridge Avenue, Brooklyn, NY 11220"},
 	} {
 		t.Run(c.board+" "+c.date, func(t *testing.T) {

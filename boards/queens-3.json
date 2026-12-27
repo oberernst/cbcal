@@ -1,0 +1,34 @@
+{
+  "id": "queens-3",
+  "name": "Queens Community Board 3",
+  "url": "https://queenscb3.cityofnewyork.us/",
+  "email": "communityboard@queenscb3.cityofnewyork.us",
+  "phone": "718-458-2707",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "library", "name": "Langston Hughes Library", "address": "100-01 Northern Boulevard, Queens, NY 11368", "at": [-73.868174, 40.757656], "match": ["100-01 northern"]},
+    {"id": "office", "name": "Queens CB3 District Office", "address": "82-11 37th Avenue, Suite 606, Queens, NY 11372", "at": [-73.884065, 40.750024], "match": ["82-11 37th"]},
+    {"id": "renaissance", "name": "Renaissance Charter School", "address": "35-59 81st Street, Queens, NY 11372", "at": [-73.884816, 40.749932], "match": ["35-59 81st"]},
+    {"id": "armstrong", "name": "I.S. 227 Louis Armstrong Middle School, Auditorium", "address": "32-02 Junction Boulevard, Queens, NY 11369", "at": [-73.874763, 40.758093], "match": ["32-02 junction"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Monthly Board Meeting", "match": ["monthly meeting"]},
+    {"id": "budget", "name": "Capital & Expense Budget Committee", "match": ["expense budget"]},
+    {"id": "business", "name": "Business & Economic Development Committee", "match": ["business"]},
+    {"id": "communications", "name": "Communications & Technology Committee", "match": ["communications"]},
+    {"id": "engagement", "name": "Community Engagement & Assessment Committee", "match": ["community engagement"]},
+    {"id": "health", "name": "Health & Social Services Committee", "match": ["health & social"]},
+    {"id": "housing", "name": "Housing Committee", "match": ["housing"]},
+    {"id": "immigration", "name": "Immigration Affairs Committee", "match": ["immigration"]},
+    {"id": "landmarks", "name": "Landmarks Committee", "match": ["landmarks"]},
+    {"id": "land", "name": "Land Use Committee", "match": ["land use"]},
+    {"id": "traffic", "name": "Traffic & Transportation Committee", "match": ["traffic"]},
+    {"id": "youth", "name": "Youth & Education Committee", "match": ["youth"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee"]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "events", "url": "https://queenscb3.cityofnewyork.us/wp-json/tribe/events/v1/events?per_page=50&start_date=first+day+of+this+month", "parser": "tribe"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

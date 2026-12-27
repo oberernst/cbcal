@@ -4,8 +4,8 @@ Reads community boards' meeting calendars, in whatever form each board posts
 them, and publishes them as feeds people can subscribe to. GitHub Actions runs
 it; nothing else has to stay up.
 
-Twelve of the city's 59 boards are covered: Bronx 4, 6 and 8, Brooklyn 6, 7, 10,
-14 and 17, and Manhattan 1, 2, 4 and 10.
+Fourteen of the city's 59 boards are covered: Bronx 4, 6 and 8, Brooklyn 6, 7,
+10, 11, 14 and 17, Manhattan 1, 2, 4 and 10, and Queens 3.
 
 ## How it works
 
@@ -176,4 +176,4 @@ the address for each.
 | Manhattan 11 | an Airtable | a parser for one board |
 | Bronx 11, Brooklyn 9, Queens 10 | agendas only | reading dates out of agendas |
 | Bronx 12, Brooklyn 4 and 12, Queens 4 | nothing current | asking the board |
-| Brooklyn 11, Manhattan 5, Queens 3 | a calendar closed to programs | asking the board |
+| Manhattan 5 | a site behind Cloudflare's browser check, which turns every program away | asking the board to let the calendar through |
