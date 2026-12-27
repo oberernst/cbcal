@@ -163,7 +163,9 @@ func settle(body meeting.Body, s slot) meeting.Meeting {
 	}
 	if m.Start == "" && body.Start != "" {
 		m.Start, m.End = body.Start, body.End
-		m.Problems = append(m.Problems, "The board has not posted a time, so this is its usual one")
+		if m.Status != meeting.Cancelled {
+			m.Problems = append(m.Problems, "The board has not posted a time, so this is its usual one")
+		}
 	}
 	return m
 }

@@ -51,7 +51,7 @@ func TestAnUndatedCancellationCancelsTheDatedMeeting(t *testing.T) {
 func TestACancellationNoSourceDatesFallsOnTheUsualDay(t *testing.T) {
 	page := meeting.Observation{Source: "page", Body: "parks", Month: "2026-11", Status: meeting.Cancelled}
 	m := one(t, Merge(board(t), nil, []meeting.Observation{page}, now), "parks")
-	if m.Status != meeting.Cancelled || m.Date != "2026-11-11" {
+	if m.Status != meeting.Cancelled || m.Date != "2026-11-11" || m.Start != "19:00" || len(m.Problems) != 0 {
 		t.Errorf("got %+v", m)
 	}
 }

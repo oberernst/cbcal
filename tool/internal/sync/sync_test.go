@@ -6,6 +6,7 @@ import (
 	"errors"
 	"os"
 	"strings"
+	"sync/atomic"
 	"testing"
 	"time"
 
@@ -28,7 +29,7 @@ func (w web) Get(_ context.Context, address string) ([]byte, error) {
 	return nil, errors.New("403 Forbidden")
 }
 
-func setup(t *testing.T) (meeting.Board, web, *int, Engine) {
+func setup(t *testing.T) (meeting.Board, web, *atomic.Int32, Engine) {
 	t.Helper()
 	b, err := meeting.LoadBoard("../../../boards/bronx-4.json")
 	if err != nil {
@@ -39,9 +40,9 @@ func setup(t *testing.T) (meeting.Board, web, *int, Engine) {
 		t.Fatal(err)
 	}
 	w := web{page: string(html), nov: "%PDF-nov", oct: "%PDF-oct"}
-	reads := new(int)
+	reads := new(atomic.Int32)
 	read := func(_ context.Context, _ meeting.Board, d parse.Document) ([]meeting.Observation, error) {
-		*reads++
+		reads.Add(1)
 		if string(d.Body) != "%PDF-nov" {
 			return []meeting.Observation{{URL: d.URL, Body: "health", Date: "2026-10-19", Month: "2026-10", Start: "18:30", Status: meeting.Confirmed}}, nil
 		}
@@ -74,8 +75,8 @@ func TestABoardIsReadFromAllItsSources(t *testing.T) {
 	if m, ok := find(s, "bronx-4-health-2026-10-1"); !ok || m.Date != "2026-10-19" {
 		t.Errorf("health in October: %+v", m)
 	}
-	if *reads != 2 || len(s.Failing) != 0 || s.Checked != "2026-12-26" {
-		t.Errorf("%d reads, failing %v, checked %s", *reads, s.Failing, s.Checked)
+	if reads.Load() != 2 || len(s.Failing) != 0 || s.Checked != "2026-12-26" {
+		t.Errorf("%d reads, failing %v, checked %s", reads.Load(), s.Failing, s.Checked)
 	}
 }
 
@@ -87,21 +88,21 @@ func TestAnUnchangedBoardIsNotReadAgainAndGivesTheSameState(t *testing.T) {
 	if err := json.Unmarshal(saved, &held); err != nil {
 		t.Fatal(err)
 	}
-	*reads = 0
+	reads.Store(0)
 	again, _ := json.Marshal(e.Run(context.Background(), b, held, at.Add(4*time.Hour)))
-	if *reads != 0 || string(saved) != string(again) {
-		t.Errorf("%d reads\nfirst %s\nagain %s", *reads, saved, again)
+	if reads.Load() != 0 || string(saved) != string(again) {
+		t.Errorf("%d reads\nfirst %s\nagain %s", reads.Load(), saved, again)
 	}
 }
 
 func TestADocumentReplacedAtItsAddressIsReadAgain(t *testing.T) {
 	b, w, reads, e := setup(t)
 	held := e.Run(context.Background(), b, State{}, at)
-	*reads = 0
+	reads.Store(0)
 	w[oct] = "%PDF-oct-revised"
 	e.Run(context.Background(), b, held, at)
-	if *reads != 1 {
-		t.Errorf("%d reads, want 1", *reads)
+	if reads.Load() != 1 {
+		t.Errorf("%d reads, want 1", reads.Load())
 	}
 }
 
