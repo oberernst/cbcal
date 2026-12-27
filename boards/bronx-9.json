@@ -1,0 +1,30 @@
+{
+  "id": "bronx-9",
+  "name": "Bronx Community Board 9",
+  "url": "https://www.nyc.gov/site/bronxcb9/index.page",
+  "email": "bx09@cb.nyc.gov",
+  "phone": "718-823-3034",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Bronx CB9 Office", "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473", "at": [-73.857127, 40.823407], "match": ["1967 turnbull"]},
+    {"id": "texano", "name": "El Texano Restaurant", "address": "2031 Westchester Avenue, Bronx, NY 10462", "at": [-73.856755, 40.833876], "match": ["2031 westchester"]},
+    {"id": "shoprite", "name": "ShopRite Community Room, 2nd Floor", "address": "1994 Bruckner Boulevard, Bronx, NY 10473", "at": [-73.856335, 40.824164], "match": ["shoprite", "1994 bruckner"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "General Board Meeting", "match": ["general board"]},
+    {"id": "executive", "name": "Executive & Operations Committee", "match": ["executive"]},
+    {"id": "housing", "name": "Homes & Housing Committee", "match": ["housing"]},
+    {"id": "social", "name": "Social Services Committee", "match": ["social services"]},
+    {"id": "safety", "name": "Public Safety & Transportation Committee", "match": ["public safety"]},
+    {"id": "land", "name": "Land, Zoning & Planning Committee", "match": ["land, zoning", "land/zoning"]},
+    {"id": "parks", "name": "Parks & Recreation Committee", "match": ["parks"]},
+    {"id": "youth", "name": "Youth & Education Committee", "match": ["youth"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee", "town hall", "townhall"]}
+  ],
+  "ignore": ["closed", "service cabinet", "precinct", "pct", "psa "],
+  "sources": [
+    {"id": "page", "url": "https://www.nyc.gov/site/bronxcb9/calendar/calendar.page", "parser": "html-entries"},
+    {"id": "pdf", "from": "page", "link": "(?i)^(?:download the )?\\pL+,? 20\\d\\d(?: calendar)?(?: \\(?(?:revised|updated)\\)?)?$", "latest": 1, "parser": "claude-document"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

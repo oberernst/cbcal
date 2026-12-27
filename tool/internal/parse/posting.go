@@ -32,7 +32,7 @@ var (
 	offFirst  = regexp.MustCompile(`(?i)^\W*(?:this meeting (?:is|has been) )?(cancell?ed|postponed)\b`)
 	standing  = regexp.MustCompile(`(?i)^\W*(?:meeting )?(?:cancell?ed|postponed)\W*|\W+(?:cancell?ed|postponed)\W*$`)
 	telling   = regexp.MustCompile(`(?i)\b(amended|hearings?|joint|only|rescheduled|session|tbd)\b`)
-	undecided = regexp.MustCompile(`(?i)\b(tbd|to be (?:announced|determined))\b`)
+	undecided = regexp.MustCompile(`(?i)\b(tba|tbd|to be (?:announced|determined))\b`)
 	remote    = regexp.MustCompile(`(?i)\bvirtual(ly)? only\b|\bvirtual meeting only\b|\bzoom only\b|\bno in[- ]person\b|\b(completely|entirely|fully) (remote|virtual)\b`)
 	present   = regexp.MustCompile(`(?i)\bin[- ]person\b`)
 	joining   = regexp.MustCompile(`(?i)\b(webex\.com|zoom\.us|zoomgov\.com|teams\.microsoft\.com)/|\bvia (?:webex|zoom)\b`)

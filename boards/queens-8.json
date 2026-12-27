@@ -1,0 +1,19 @@
+{
+  "id": "queens-8",
+  "name": "Queens Community Board 8",
+  "url": "https://www.nyc.gov/site/queenscb8/index.page",
+  "email": "qn08@cb.nyc.gov",
+  "phone": "718-264-7895",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "hillcrest", "name": "Hillcrest Jewish Center", "address": "183-02 Union Turnpike, Fresh Meadows, NY 11366", "at": [-73.785052, 40.727647], "match": ["hillcrest jewish", "183-02 union"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Board Meeting", "match": ["board"], "place": "hillcrest"}
+  ],
+  "sources": [
+    {"id": "page", "url": "https://www.nyc.gov/site/queenscb8/calendar/calendar.page", "parser": "links"},
+    {"id": "pdf", "from": "page", "link": "(?i)board meeting schedule$", "latest": 2, "parser": "claude-document"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

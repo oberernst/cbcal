@@ -3,6 +3,7 @@ package parse
 import (
 	"context"
 	"os"
+	"strings"
 	"testing"
 	"time"
 
@@ -85,5 +86,17 @@ func TestLinksAreResolvedAndNewestFirst(t *testing.T) {
 	}
 	if len(got) != 2 || got[0] != want[0] || got[1] != want[1] {
 		t.Errorf("got %v, want %v", got, want)
+	}
+}
+
+func TestALinkIsJudgedByItsWordsBeforeItsFileName(t *testing.T) {
+	d := Document{URL: "https://www.nyc.gov/site/bronxcb5/calendar/calendar.page", Body: []byte(`
+		<a href="/a/Agenda-2027.pdf">January 2027 Agenda</a>
+		<a href="/a/October-2026.pdf">October 2026</a>
+		<a href="/a/October-2026December-2026.pdf"><span>November</span> 2026</a>
+		<a href="/a/-2026-CB1-Calendars-5.pdf">Download the December 2026 Calendar</a>`)}
+	got, err := Links(d, `(?i)^(?:download the )?\pL+ 20\d\d(?: calendar)?$`, 2)
+	if err != nil || len(got) != 2 || !strings.HasSuffix(got[0], "Calendars-5.pdf") || !strings.HasSuffix(got[1], "October-2026December-2026.pdf") {
+		t.Errorf("got %v, %v", got, err)
 	}
 }

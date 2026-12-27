@@ -1,0 +1,26 @@
+{
+  "id": "staten-island-3",
+  "name": "Staten Island Community Board 3",
+  "url": "https://www.nyc.gov/site/statenislandcb3/index.page",
+  "email": "sicb3@cb.nyc.gov",
+  "phone": "718-356-7900",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Staten Island CB3 Office, 2nd Floor", "address": "1243 Woodrow Road, Staten Island, NY 10309", "at": [-74.206772, 40.542188], "match": ["1243 woodrow"]},
+    {"id": "miv", "name": "CYO-MIV Community Center", "address": "6541 Hylan Boulevard, Staten Island, NY 10309", "at": [-74.21841, 40.51201], "match": ["6541 hylan"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "General Board Meeting & Public Hearing", "match": ["general board"], "place": "miv"},
+    {"id": "community", "name": "Community Services Committee", "match": ["community services"], "place": "office"},
+    {"id": "traffic", "name": "Traffic & Transportation Committee", "match": ["traffic"], "place": "office"},
+    {"id": "parks", "name": "Parks & Recreation Committee", "match": ["parks"], "place": "office"},
+    {"id": "land", "name": "Land Use Committee", "match": ["land use"], "place": "office"},
+    {"id": "other", "match": ["meeting", "hearing", "committee", "town hall", "townhall"]}
+  ],
+  "ignore": ["closed", "service cabinet", "precinct", "pct", "psa "],
+  "sources": [
+    {"id": "page", "url": "https://www.nyc.gov/site/statenislandcb3/meetings/meetings.page", "parser": "links"},
+    {"id": "pdf", "from": "page", "link": "(?i)^(?:download the )?\\pL+,? 20\\d\\d(?: calendar)?(?: \\(?(?:revised|updated)\\)?)?$", "latest": 2, "parser": "claude-document"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

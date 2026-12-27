@@ -88,6 +88,9 @@ func (e Engine) Run(ctx context.Context, board meeting.Board, held State, now ti
 			e.Log("%s: %s: %v", board.ID, s.ID, err)
 		}
 		if len(addresses) == 0 {
+			if from.body != nil && !from.failed {
+				results[s.ID] = append(results[s.ID], result{address: from.address, failed: true})
+			}
 			for address, doc := range held.Documents {
 				if doc.Source == s.ID {
 					results[s.ID] = append(results[s.ID], result{address: address, doc: doc})

@@ -1,0 +1,32 @@
+{
+  "id": "bronx-7",
+  "name": "Bronx Community Board 7",
+  "url": "https://www.nyc.gov/site/bronxcb7/index.page",
+  "phone": "718-933-5650",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "bedford", "name": "The Bedford Community Room", "address": "211 East 203rd Street, Bronx, NY 10458", "at": [-73.88603, 40.87408], "match": ["bedford community room", "211 east 203"]},
+    {"id": "library", "name": "Bronx Library Center", "address": "310 East Kingsbridge Road, Bronx, NY 10458", "at": [-73.894521, 40.863022], "match": ["bronx library center", "310 east kingsbridge"]},
+    {"id": "oval", "name": "Williamsbridge Oval Recreation Center", "address": "3225 Reservoir Oval East, Bronx, NY 10467", "at": [-73.878603, 40.876672], "match": ["williamsbridge oval", "3225 reservoir"]},
+    {"id": "tracey", "name": "Tracey Towers", "address": "40 West Mosholu Parkway South, Bronx, NY 10468", "at": [-73.886225, 40.8793], "match": ["tracey towers", "40 west mosholu"]},
+    {"id": "kipp", "name": "KIPP Public Schools", "address": "2720 Jerome Avenue, Bronx, NY 10468", "at": [-73.89609, 40.86856], "match": ["2720 jerome"]},
+    {"id": "monroe", "name": "Monroe University, Mintz Auditorium", "address": "2501 Jerome Avenue, Bronx, NY 10468", "at": [-73.900274, 40.864389], "match": ["monroe university", "2501 jerome"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "General Board Meeting", "match": ["general board"]},
+    {"id": "executive", "name": "Executive Committee", "match": ["executive"]},
+    {"id": "education", "name": "Education, Youth & Libraries Committee", "match": ["education"]},
+    {"id": "municipal", "name": "Municipal Services Committee", "match": ["municipal"]},
+    {"id": "parks", "name": "Parks, Recreation & Cultural Affairs Committee", "match": ["parks"]},
+    {"id": "housing", "name": "Housing, Land Use & Economic Development Committee", "match": ["housing"]},
+    {"id": "veterans", "name": "Veterans Affairs & Human Services Committee", "match": ["veterans affairs"]},
+    {"id": "budget", "name": "Budget, Personnel & Ethics Committee", "match": ["budget, personnel"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee", "town hall", "townhall"]}
+  ],
+  "ignore": ["closed", "service cabinet", "precinct", "pct", "psa ", "tree lighting"],
+  "sources": [
+    {"id": "page", "url": "https://www.nyc.gov/site/bronxcb7/calendar/calendar.page", "parser": "links"},
+    {"id": "pdf", "from": "page", "link": "(?i)^(?:download the )?\\pL+,? 20\\d\\d(?: calendar)?(?: \\(?(?:revised|updated)\\)?)?$", "latest": 2, "parser": "claude-document"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

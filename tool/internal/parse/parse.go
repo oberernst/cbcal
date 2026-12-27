@@ -28,7 +28,7 @@ var (
 	hidden = regexp.MustCompile(`(?is)<(script|style)\b.*?</(script|style)>|<!--.*?-->`)
 	breaks = regexp.MustCompile(`(?i)</?(li|p|br|div|tr|h[1-6]|ul|ol|table)\b[^>]*>`)
 	tag    = regexp.MustCompile(`<[^>]*>`)
-	anchor = regexp.MustCompile(`(?is)<a\b[^>]*\bhref="([^"]+)"`)
+	anchor = regexp.MustCompile(`(?is)<a\b[^>]*\bhref="([^"]+)"[^>]*>(.*?)</a>`)
 )
 
 // Lines gives the text of a page a block at a time, with space collapsed.
@@ -46,8 +46,10 @@ func Lines(page []byte) []string {
 	return lines
 }
 
-// Links gives the addresses on a page that match a pattern, those naming the
-// latest month first and at most n of them.
+// Links gives the addresses on a page that match a pattern themselves or in
+// the words of the link, those naming the latest month first and at most n of
+// them. The words go before the file's name, which boards copy from month to
+// month.
 func Links(d Document, pattern string, n int) ([]string, error) {
 	want, err := regexp.Compile(pattern)
 	if err != nil {
@@ -58,9 +60,11 @@ func Links(d Document, pattern string, n int) ([]string, error) {
 		return nil, err
 	}
 	var found []string
+	months := map[string]string{}
 	for _, m := range anchor.FindAllSubmatch(d.Body, -1) {
 		href := html.UnescapeString(string(m[1]))
-		if !want.MatchString(href) {
+		words := strings.Join(Lines(m[2]), " ")
+		if !want.MatchString(href) && !want.MatchString(words) {
 			continue
 		}
 		at, err := base.Parse(href)
@@ -68,8 +72,9 @@ func Links(d Document, pattern string, n int) ([]string, error) {
 			continue
 		}
 		found = append(found, at.String())
+		months[at.String()] = cmp.Or(monthNamed(words), monthNamed(href))
 	}
-	slices.SortStableFunc(found, func(a, b string) int { return cmp.Compare(monthNamed(b), monthNamed(a)) })
+	slices.SortStableFunc(found, func(a, b string) int { return cmp.Compare(months[b], months[a]) })
 	if n > 0 && len(found) > n {
 		found = found[:n]
 	}
@@ -93,4 +98,20 @@ func monthNamed(address string) string {
 		return ""
 	}
 	return meeting.DateOf(time.Date(number(year), month, 1, 0, 0, 0, 0, time.UTC)).Month()
+}
+
+// LinksOnly reads nothing from a page that matters for the documents it links
+// to alone.
+func LinksOnly(context.Context, meeting.Board, Document) ([]meeting.Observation, error) {
+	return nil, nil
+}
+
+// AtMost lets n readings run at once.
+func AtMost(n int, read Func) Func {
+	places := make(chan struct{}, n)
+	return func(ctx context.Context, board meeting.Board, d Document) ([]meeting.Observation, error) {
+		places <- struct{}{}
+		defer func() { <-places }()
+		return read(ctx, board, d)
+	}
 }

@@ -1,0 +1,31 @@
+{
+  "id": "staten-island-1",
+  "name": "Staten Island Community Board 1",
+  "url": "https://www.nyc.gov/site/statenislandcb1/index.page",
+  "phone": "718-981-6900",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "mary", "name": "St. Mary’s Episcopal Church", "address": "347 Davis Avenue, Staten Island, NY 10310", "at": [-74.108375, 40.635245], "match": ["347 davis"]},
+    {"id": "office", "name": "Staten Island CB1 Office", "address": "1 Edgewater Plaza, Suite 217, Staten Island, NY 10305", "at": [-74.06824, 40.619233], "match": ["1 edgewater"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Full Board Meeting", "match": ["full board"]},
+    {"id": "land", "name": "Land Use Committee", "match": ["land use"]},
+    {"id": "waterfront", "name": "Waterfront Committee", "match": ["waterfront"]},
+    {"id": "mariners", "name": "Mariners Harbor, Port Richmond, Elm Park & Arlington Area Committee", "match": ["port richmond"]},
+    {"id": "silver", "name": "Silver Lake, Sunnyside, Grymes Hill, Westerleigh & Willowbrook Area Committee", "match": ["silver lake"]},
+    {"id": "rosebank", "name": "Rosebank & Shore Acres Area Committee", "match": ["rosebank"]},
+    {"id": "brighton", "name": "New Brighton, St. George & Tompkinsville Area Committee", "match": ["new brighton"]},
+    {"id": "west", "name": "West Brighton & Randall Manor Area Committee", "match": ["west brighton"]},
+    {"id": "stapleton", "name": "Stapleton, Clifton, Concord & Park Hill Area Committee", "match": ["stapleton"]},
+    {"id": "culture", "name": "Cultural Affairs Committee", "match": ["cultural affairs"]},
+    {"id": "youth", "name": "Youth Services Committee", "match": ["youth services"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee", "town hall", "townhall"]}
+  ],
+  "ignore": ["closed", "service cabinet", "precinct", "pct", "psa "],
+  "sources": [
+    {"id": "page", "url": "https://www.nyc.gov/site/statenislandcb1/meetings/meetings.page", "parser": "links"},
+    {"id": "pdf", "from": "page", "link": "(?i)^(?:download the )?\\pL+,? 20\\d\\d(?: calendar)?(?: \\(?(?:revised|updated)\\)?)?$", "latest": 2, "parser": "claude-document"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

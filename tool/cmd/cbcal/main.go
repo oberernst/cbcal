@@ -67,11 +67,12 @@ func run(ctx context.Context, boards, data, site string) error {
 			"nyc-csv":           parse.CSV,
 			"cb8m":              parse.CB8M,
 			"cb6m":              parse.CB6M,
+			"links":             parse.LinksOnly,
 			"html-headings":     parse.Headings,
 			"html-entries":      parse.Entries,
 			"html-dates":        parse.Dates,
 			parse.PatternSource: parse.Pattern,
-			"claude-document":   reader(),
+			"claude-document":   parse.AtMost(6, reader()),
 		},
 		Log: func(format string, args ...any) { fmt.Println(warning(fmt.Sprintf(format, args...))) },
 	}

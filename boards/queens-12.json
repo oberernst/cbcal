@@ -1,0 +1,31 @@
+{
+  "id": "queens-12",
+  "name": "Queens Community Board 12",
+  "url": "https://www.nyc.gov/site/queenscb12/index.page",
+  "email": "qn12@cb.nyc.gov",
+  "phone": "718-658-3308",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Queens CB12 Office", "address": "90-28 161st Street, Jamaica, NY 11432", "at": [-73.799108, 40.704543], "match": ["90-28 161"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "General Board Meeting", "match": ["general board"]},
+    {"id": "executive", "name": "Executive Board Committee", "match": ["executive"]},
+    {"id": "land", "name": "Land Use & Environmental Committee", "match": ["land use"]},
+    {"id": "parks", "name": "Parks, Arts & Culture Committee", "match": ["parks"]},
+    {"id": "economic", "name": "Economic Development Committee", "match": ["economic"]},
+    {"id": "transportation", "name": "Transportation Committee", "match": ["transportation"]},
+    {"id": "youth", "name": "Youth Committee", "match": ["youth"]},
+    {"id": "education", "name": "Education Committee", "match": ["education"]},
+    {"id": "safety", "name": "Public Safety & Quality of Life Committee", "match": ["public safety"]},
+    {"id": "seniors", "name": "Senior Citizen & Health Committee", "match": ["senior"]},
+    {"id": "sanitation", "name": "Sanitation Committee", "match": ["sanitation"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee", "town hall", "townhall"]}
+  ],
+  "ignore": ["closed", "service cabinet", "precinct", "pct", "psa "],
+  "sources": [
+    {"id": "page", "url": "https://www.nyc.gov/site/queenscb12/calendar/calendar.page", "parser": "links"},
+    {"id": "pdf", "from": "page", "link": "(?i)^(?:download the )?\\pL+,? 20\\d\\d(?: calendar)?(?: \\(?(?:revised|updated)\\)?)?$", "latest": 2, "parser": "claude-document"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

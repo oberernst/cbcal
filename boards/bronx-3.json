@@ -1,0 +1,27 @@
+{
+  "id": "bronx-3",
+  "name": "Bronx Community Board 3",
+  "url": "https://www.nyc.gov/site/bronxcb3/index.page",
+  "phone": "718-378-8054",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Bronx CB3 Office", "address": "1426 Boston Road, Bronx, NY 10456", "at": [-73.896765, 40.83311], "match": ["1426 boston"]},
+    {"id": "circle", "name": "Children’s Circle Day Care Center", "address": "1332 Fulton Avenue, Bronx, NY 10456", "at": [-73.902497, 40.832991], "match": ["1332 fulton"]},
+    {"id": "leeds", "name": "Cary Leeds Center", "address": "1720 Crotona Avenue, Bronx, NY 10457", "at": [-73.89561, 40.839186], "match": ["cary leeds", "1720 crotona"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "General Board Meeting", "match": ["general board"]},
+    {"id": "executive", "name": "Executive Committee", "match": ["executive"]},
+    {"id": "housing", "name": "Housing, Land Use & Economic Development Committee", "match": ["hsg", "land-use", "land use"]},
+    {"id": "parks", "name": "Parks & Recreation, Youth Services & Historical Outreach Committee", "match": ["parks"]},
+    {"id": "education", "name": "Education & Consumer Affairs Committee", "match": ["education"]},
+    {"id": "health", "name": "Health & Human Services Committee", "match": ["health"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee", "town hall", "townhall"]}
+  ],
+  "ignore": ["closed", "service cabinet", "precinct", "pct", "psa ", "fair"],
+  "sources": [
+    {"id": "page", "url": "https://www.nyc.gov/site/bronxcb3/calendar/calendar.page", "parser": "links"},
+    {"id": "pdf", "from": "page", "link": "(?i)^(?:download the )?\\pL+,? 20\\d\\d(?: calendar)?(?: \\(?(?:revised|updated)\\)?)?$", "latest": 1, "parser": "claude-document"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

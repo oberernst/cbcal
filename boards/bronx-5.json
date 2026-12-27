@@ -1,0 +1,35 @@
+{
+  "id": "bronx-5",
+  "name": "Bronx Community Board 5",
+  "url": "https://www.nyc.gov/site/bronxcb5/index.page",
+  "email": "bx05@cb.nyc.gov",
+  "phone": "718-364-2030",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "davidson", "name": "Davidson Community Center", "address": "2038 Davidson Avenue, Bronx, NY 10453", "at": [-73.908466, 40.853547], "match": ["davidson"]},
+    {"id": "works", "name": "BronxWorks Morris Senior Center", "address": "80 East 181st Street, Bronx, NY 10453", "at": [-73.904363, 40.854916], "match": ["bronxworks senior", "80 east 181"]},
+    {"id": "harmony", "name": "Harmony Hub", "address": "2001A Creston Avenue, Bronx, NY 10453", "at": [-73.90605, 40.85167], "match": ["harmony hub", "2001a creston"]},
+    {"id": "union", "name": "Union Community Health Center", "address": "260 East 188th Street, Bronx, NY 10458", "at": [-73.895859, 40.860646], "match": ["uchc", "union community", "260 east 188"]},
+    {"id": "school", "name": "PS 279", "address": "2100 Walton Avenue, Bronx, NY 10453", "at": [-73.905042, 40.854703], "match": ["ps 279", "2100 walton"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "General Board Meeting", "match": ["general board"]},
+    {"id": "executive", "name": "Executive Committee", "match": ["executive"]},
+    {"id": "municipal", "name": "Municipal Services Committee", "match": ["municipal"]},
+    {"id": "health", "name": "Health & Human Services Committee", "match": ["health"]},
+    {"id": "housing", "name": "Housing, Land Use & Planning Committee", "match": ["land use", "housing"]},
+    {"id": "parks", "name": "Parks, Recreation & Cultural Affairs Committee", "match": ["parks"]},
+    {"id": "veterans", "name": "Veterans Affairs Committee", "match": ["veteran"]},
+    {"id": "budget", "name": "Budget & Capital Planning Committee", "match": ["budget"]},
+    {"id": "economic", "name": "Economic Development Committee", "match": ["economic"]},
+    {"id": "youth", "name": "Youth Committee", "match": ["youth"]},
+    {"id": "governance", "name": "Governance Committee", "match": ["governance"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee", "town hall", "townhall"]}
+  ],
+  "ignore": ["closed", "service cabinet", "precinct", "pct", "psa ", "veterans day"],
+  "sources": [
+    {"id": "page", "url": "https://www.nyc.gov/site/bronxcb5/calendar/calendar.page", "parser": "links"},
+    {"id": "pdf", "from": "page", "link": "(?i)^(?:download the )?\\pL+,? 20\\d\\d(?: calendar)?(?: \\(?(?:revised|updated)\\)?)?$", "latest": 2, "parser": "claude-document"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

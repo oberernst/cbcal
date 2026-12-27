@@ -7,7 +7,10 @@ import (
 	"net/http"
 	"net/http/httptest"
 	"strings"
+	"sync"
+	"sync/atomic"
 	"testing"
+	"time"
 
 	"cbcal/internal/meeting"
 
@@ -84,5 +87,43 @@ func TestClaudeIsNotAskedAboutAPageThatIsNotADocument(t *testing.T) {
 	d := Document{Body: []byte("<html>Access Denied</html>"), Fetched: fetched}
 	if _, err := Claude(c)(context.Background(), bronx4(t), d); err == nil || *asked != "" {
 		t.Errorf("err %v, asked %q", err, *asked)
+	}
+}
+
+func TestADocumentIsReadByTheRulesOfAnyPosting(t *testing.T) {
+	c, _ := answering(t, "end_turn", `{"entries":[
+{"date":"2026-12-17","weekday":"Thursday","title":"Public Hearing: Aqueduct Walk","start":"17:00","end":"","location":"TBA","note":"","cancelled":false},
+{"date":"2026-12-16","weekday":"Wednesday","title":"Youth Committee","start":"18:00","end":"","location":"St. Mary's Church, 347 Davis Avenue, Staten Island, NY 10310","note":"A guest","cancelled":false},
+{"date":"2026-12-10","weekday":"Thursday","title":"Budget Committee","start":"18:00","end":"","location":"Zoom","note":"","cancelled":false}]}`)
+	got, err := Claude(c)(context.Background(), boardFile(t, "bronx-5"), load(t, "bronx-4-2026-11.pdf"))
+	if err != nil || len(got) != 3 {
+		t.Fatalf("got %+v, %v", got, err)
+	}
+	if got[0].Title != "Public Hearing: Aqueduct Walk" || got[0].Location != "" {
+		t.Errorf("hearing: %+v", got[0])
+	}
+	if got[1].Address != "347 Davis Avenue, Staten Island, NY 10310" || got[1].Location != "St. Mary's Church" || got[1].Note != "A guest" || got[1].Title != "" {
+		t.Errorf("youth: %+v", got[1])
+	}
+	if got[2].Location != online {
+		t.Errorf("budget: %+v", got[2])
+	}
+}
+
+func TestOnlySoManyDocumentsAreReadAtOnce(t *testing.T) {
+	var now, most atomic.Int32
+	read := AtMost(2, func(context.Context, meeting.Board, Document) ([]meeting.Observation, error) {
+		most.Store(max(most.Load(), now.Add(1)))
+		time.Sleep(5 * time.Millisecond)
+		now.Add(-1)
+		return nil, nil
+	})
+	var wg sync.WaitGroup
+	for range 8 {
+		wg.Go(func() { read(context.Background(), meeting.Board{}, Document{}) })
+	}
+	wg.Wait()
+	if most.Load() != 2 {
+		t.Errorf("%d at once", most.Load())
 	}
 }

@@ -1,0 +1,26 @@
+{
+  "id": "staten-island-2",
+  "name": "Staten Island Community Board 2",
+  "url": "https://www.nyc.gov/site/statenislandcb2/index.page",
+  "phone": "718-568-3581",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "garden", "name": "Executive Suites at the Garden, First Floor Conference Room", "address": "1110 South Avenue, Staten Island, NY 10314", "at": [-74.176912, 40.613974], "match": ["1110 south"]},
+    {"id": "hilton", "name": "Hilton Garden Inn, Fountain Room", "address": "1100 South Avenue, Staten Island, NY 10314", "at": [-74.176504, 40.614954], "match": ["1100 south"]},
+    {"id": "park", "name": "Executive Suites at the Park, Third Floor Conference Room", "address": "900 South Avenue, Staten Island, NY 10314", "at": [-74.172649, 40.617072], "match": ["900 south"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Full Board Meeting", "match": ["full board"]},
+    {"id": "traffic", "name": "Traffic, Transportation & Public Service Committee", "match": ["traffic"]},
+    {"id": "land", "name": "Land Use Committee", "match": ["land use"]},
+    {"id": "aging", "name": "Aging & Health Services Committee", "match": ["aging"]},
+    {"id": "budget", "name": "Capital & Expense Budget Committee", "match": ["budget"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee", "town hall", "townhall"]}
+  ],
+  "ignore": ["closed", "service cabinet", "precinct", "pct", "psa "],
+  "sources": [
+    {"id": "page", "url": "https://www.nyc.gov/site/statenislandcb2/meetings/calendar.page", "parser": "links"},
+    {"id": "pdf", "from": "page", "link": "(?i)^(?:download the )?\\pL+,? 20\\d\\d(?: calendar)?(?: \\(?(?:revised|updated)\\)?)?$", "latest": 2, "parser": "claude-document"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

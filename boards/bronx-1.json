@@ -1,0 +1,31 @@
+{
+  "id": "bronx-1",
+  "name": "Bronx Community Board 1",
+  "url": "https://www.nyc.gov/site/bronxcb1/index.page",
+  "email": "bx01@cb.nyc.gov",
+  "phone": "718-585-7117",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Bronx CB1 Office", "address": "3024 Third Avenue, Bronx, NY 10455", "at": [-73.913054, 40.819378], "match": ["cb1 office", "3024 third"]},
+    {"id": "lincoln", "name": "Lincoln Hospital", "address": "234 East 149th Street, Bronx, NY 10451", "at": [-73.92437, 40.817045], "match": ["lincoln hosp", "licoln hosp", "234 east 149"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "General Board Meeting", "match": ["general board"]},
+    {"id": "executive", "name": "Executive Committee", "match": ["executive"]},
+    {"id": "economic", "name": "Economic Development, Land Use, Housing & Zoning Committee", "match": ["economic dev", "land use"]},
+    {"id": "housing", "name": "Public & Transitional Housing Committee", "match": ["transitional housing"]},
+    {"id": "municipal", "name": "Municipal Services & Environmental Justice Committee", "match": ["municipal"]},
+    {"id": "licenses", "name": "License & Permits Committee", "match": ["license"]},
+    {"id": "seniors", "name": "Seniors & Aging Committee", "match": ["seniors"]},
+    {"id": "education", "name": "Education, Youth & Young Adult Committee", "match": ["education"]},
+    {"id": "health", "name": "Health, Human & LGBTQIA+ Committee", "match": ["health, human"]},
+    {"id": "policy", "name": "Policy, Legislation & Immigration Committee", "match": ["policy"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee", "town hall", "townhall"]}
+  ],
+  "ignore": ["closed", "service cabinet", "precinct", "pct", "psa ", "food pantry", "book exchange"],
+  "sources": [
+    {"id": "page", "url": "https://www.nyc.gov/site/bronxcb1/calendar/calendar.page", "parser": "links"},
+    {"id": "pdf", "from": "page", "link": "(?i)^(?:download the )?\\pL+,? 20\\d\\d(?: calendar)?(?: \\(?(?:revised|updated)\\)?)?$", "latest": 2, "parser": "claude-document"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

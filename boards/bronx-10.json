@@ -1,0 +1,31 @@
+{
+  "id": "bronx-10",
+  "name": "Bronx Community Board 10",
+  "url": "https://www.nyc.gov/site/bronxcb10/index.page",
+  "email": "bx10@cb.nyc.gov",
+  "phone": "718-892-1161",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Bronx CB10 Office", "address": "3165 East Tremont Avenue, Bronx, NY 10461", "at": [-73.83406, 40.837468], "match": ["3165 east tremont", "3165 e. tremont"]},
+    {"id": "bartow", "name": "2049 Bartow Avenue", "address": "2049 Bartow Avenue, Bronx, NY 10475", "at": [-73.828209, 40.870254], "match": ["2049 bartow"]},
+    {"id": "grace", "name": "Grace Episcopal Church", "address": "116 City Island Avenue, Bronx, NY 10464", "at": [-73.783835, 40.841045], "match": ["116 city island"]},
+    {"id": "greek", "name": "Greek American Institute", "address": "3573 Bruckner Boulevard, Bronx, NY 10461", "at": [-73.82809, 40.849878], "match": ["3573 bruckner"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Full Board Meeting & Public Hearing", "match": ["full board"]},
+    {"id": "executive", "name": "Executive Board Meeting", "match": ["executive"], "place": "office"},
+    {"id": "economic", "name": "Economic Development Committee", "match": ["economic"], "place": "office"},
+    {"id": "health", "name": "Health & Human Services Committee", "match": ["health"], "place": "office"},
+    {"id": "housing", "name": "Housing & Zoning Committee", "match": ["housing"], "place": "office"},
+    {"id": "municipal", "name": "Municipal Services Committee", "match": ["municipal"], "place": "office"},
+    {"id": "parks", "name": "Parks & Recreation Committee", "match": ["parks"], "place": "office"},
+    {"id": "youth", "name": "Youth & Education Committee", "match": ["youth"], "place": "office"},
+    {"id": "other", "match": ["meeting", "hearing", "committee", "town hall", "townhall"]}
+  ],
+  "ignore": ["closed", "service cabinet", "precinct", "pct", "psa "],
+  "sources": [
+    {"id": "page", "url": "https://www.nyc.gov/site/bronxcb10/calendar/calendar.page", "parser": "links"},
+    {"id": "pdf", "from": "page", "link": "(?i)^(?:download the )?\\pL+,? 20\\d\\d(?: calendar)?(?: \\(?(?:revised|updated)\\)?)?$", "latest": 2, "parser": "claude-document"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}
