@@ -18,5 +18,15 @@ cd tool && gofmt -w .
 - Google deletes an event whose status is `cancelled`. The title carries it.
 - A meeting's ID is what subscribers' calendars know it by. Changing how IDs
   are made gives every subscriber every meeting twice.
+- `tool/internal/publish/citymap` is the map. `make.py` makes `city.json`,
+  `boards.json` and `streets/` from public files its docstring names; do not
+  edit those by hand. `found.json` is kept by hand: how each board posts its
+  calendar and where, as seen in December 2026.
+- `core.js` is the map's logic and has tests:
+  `node --test tool/internal/publish/citymap/core_test.mjs`. `map.js` draws.
+- The lettering font's license reserves its name, so the cut-down copy has
+  another one.
+- `data/site.sum` is what lets a change of design deploy. Nothing on a page may
+  depend on the hour, or every run would deploy.
 - The release of the program is named by the git hash of `tool/`. Nothing it
   needs to run can live outside that folder but `boards/` and `data/`.

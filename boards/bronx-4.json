@@ -6,8 +6,8 @@
   "phone": "718-299-0800",
   "timezone": "America/New_York",
   "places": [
-    {"id": "bronxcare", "name": "BronxCare, Murray Cohen Auditorium", "address": "1650 Grand Concourse, Bronx, NY 10457", "match": ["murray cohen", "1650 grand concourse"]},
-    {"id": "museum", "name": "The Bronx Museum", "address": "1040 Grand Concourse, Bronx, NY 10456", "match": ["bronx museum", "1040 grand concourse & e. 165 street"]}
+    {"id": "bronxcare", "name": "BronxCare, Murray Cohen Auditorium", "address": "1650 Grand Concourse, Bronx, NY 10457", "at": [-73.911003, 40.843511], "match": ["murray cohen", "1650 grand concourse"]},
+    {"id": "museum", "name": "The Bronx Museum", "address": "1040 Grand Concourse, Bronx, NY 10456", "at": [-73.919785, 40.83106], "match": ["bronx museum", "1040 grand concourse & e. 165 street"]}
   ],
   "bodies": [
     {"id": "housing", "name": "Housing & Land Use Committee", "match": ["housing"], "rule": "1 monday", "start": "18:30", "end": "20:00", "place": "bronxcare"},

@@ -4,11 +4,14 @@ package main
 import (
 	"bytes"
 	"context"
+	"crypto/sha256"
+	"encoding/hex"
 	"encoding/json"
 	"errors"
 	"flag"
 	"fmt"
 	"io/fs"
+	"maps"
 	"os"
 	"path/filepath"
 	"slices"
@@ -76,6 +79,7 @@ func run(ctx context.Context, boards, data, site string) error {
 	var messages []string
 	failed := false
 	files := map[string][]byte{}
+	var covered []publish.Covered
 	for _, o := range outcomes {
 		if o.err != nil {
 			return o.err
@@ -94,15 +98,17 @@ func run(ctx context.Context, boards, data, site string) error {
 			files[o.board.ID+".json"] = publish.JSON(o.board, o.state.Meetings)
 		}
 		if slices.Contains(o.board.Publish, "site") {
-			page := publish.Site(o.board, o.state.Meetings, o.state.Failing, o.state.Checked)
-			files[o.board.ID+".html"] = page
-			if len(outcomes) == 1 {
-				files["index.html"] = page
-			}
+			files[o.board.ID+".html"] = publish.Site(o.board, o.state.Meetings, o.state.Failing, o.state.Checked)
+			covered = append(covered, publish.Covered{Board: o.board, Meetings: o.state.Meetings, Checked: o.state.Checked})
 		}
 	}
-	if len(outcomes) > 1 {
-		files["index.html"] = index(outcomes)
+	files["index.html"] = publish.Index(covered)
+	anew, err := redrawn(data, files)
+	if err != nil {
+		return err
+	}
+	if anew && len(messages) == 0 {
+		messages = append(messages, "Redraw the site")
 	}
 	if err := os.MkdirAll(site, 0o755); err != nil {
 		return err
@@ -113,6 +119,25 @@ func run(ctx context.Context, boards, data, site string) error {
 		}
 	}
 	return output(len(messages) > 0, failed, strings.Join(messages, "\n\n"))
+}
+
+// redrawn tells whether the site differs from the one last published, and
+// records it as published.
+func redrawn(data string, files map[string][]byte) (bool, error) {
+	sum := sha256.New()
+	for _, name := range slices.Sorted(maps.Keys(files)) {
+		fmt.Fprintf(sum, "%s %d\n", name, len(files[name]))
+		sum.Write(files[name])
+	}
+	now := []byte(hex.EncodeToString(sum.Sum(nil)) + "\n")
+	file := filepath.Join(data, "site.sum")
+	if was, err := os.ReadFile(file); err == nil && bytes.Equal(was, now) {
+		return false, nil
+	}
+	if err := os.MkdirAll(data, 0o755); err != nil {
+		return false, err
+	}
+	return true, os.WriteFile(file, now, 0o644)
 }
 
 // one brings a board up to date. It reports a failure only on a run that
@@ -189,14 +214,6 @@ func message(id string, held, now sync.State) string {
 		return fmt.Sprintf("Check %s on %s", id, now.Checked)
 	}
 	return fmt.Sprintf("Update %s: %d meetings\n\n%s", id, len(changes), strings.Join(changes, "\n"))
-}
-
-func index(outcomes []outcome) []byte {
-	var boards []meeting.Board
-	for _, o := range outcomes {
-		boards = append(boards, o.board)
-	}
-	return publish.Index(boards)
 }
 
 // warning is a line GitHub shows as an annotation. It ends at a newline.

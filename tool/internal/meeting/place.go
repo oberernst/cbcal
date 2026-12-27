@@ -7,12 +7,13 @@ import (
 )
 
 // Place is somewhere a board meets. Match lists what names it in a source,
-// in lower case.
+// in lower case. At is its longitude and latitude.
 type Place struct {
-	ID      string   `json:"id"`
-	Name    string   `json:"name"`
-	Address string   `json:"address"`
-	Match   []string `json:"match"`
+	ID      string     `json:"id"`
+	Name    string     `json:"name"`
+	Address string     `json:"address"`
+	At      [2]float64 `json:"at"`
+	Match   []string   `json:"match"`
 }
 
 var (

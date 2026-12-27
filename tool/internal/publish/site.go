@@ -45,17 +45,10 @@ func Site(board meeting.Board, ms []meeting.Meeting, failing []string, checked m
 		}
 		e := event{
 			Date: string(m.Date), Month: day.Format("January 2006"), Day: day.Format("Mon, Jan 2"), Time: "Time not posted",
-			Title: m.Title, Location: m.Location, Address: m.Address, Status: string(m.Status), Sources: m.Sources,
+			Title: m.Title, Location: m.Location, Address: m.Address, Status: string(m.Status), Sources: m.Sources, Notes: notes(m),
 		}
 		if m.Address != "" {
 			e.Map = "https://www.google.com/maps/search/?api=1&query=" + url.QueryEscape(m.Address)
-		}
-		if m.Projected {
-			e.Notes = append(e.Notes, "Not posted yet. "+guess(m))
-		}
-		e.Notes = append(e.Notes, m.Problems...)
-		if m.Note != "" {
-			e.Notes = append(e.Notes, m.Note)
 		}
 		from, to, timed := Hours(board, m)
 		if timed {
@@ -97,23 +90,15 @@ func Site(board meeting.Board, ms []meeting.Meeting, failing []string, checked m
 	return out.Bytes()
 }
 
-var indexTemplate = template.Must(template.New("index").Parse(`<!doctype html>
-<html lang="en">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Community board meetings</title>
-<style>:root{color-scheme:light dark}body{font:16px/1.6 system-ui,sans-serif;max-width:44rem;margin:0 auto;padding:2rem 1rem}</style>
-<h1>Community board meetings</h1>
-<ul>
-{{range .}}<li><a href="{{.ID}}.html">{{.Name}}</a></li>
-{{end}}</ul>
-`))
-
-// Index lists the boards that have a page.
-func Index(boards []meeting.Board) []byte {
-	var out bytes.Buffer
-	if err := indexTemplate.Execute(&out, boards); err != nil {
-		panic(err)
+// notes is what a reader should know before relying on a meeting.
+func notes(m meeting.Meeting) []string {
+	var out []string
+	if m.Projected {
+		out = append(out, "Not posted yet. "+guess(m))
 	}
-	return out.Bytes()
+	out = append(out, m.Problems...)
+	if m.Note != "" {
+		out = append(out, m.Note)
+	}
+	return out
 }

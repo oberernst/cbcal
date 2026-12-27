@@ -31,6 +31,10 @@ boards/<id>.json   what to read, how to read it, where to publish
 | `atom` | `<id>.atom`, an entry for each meeting posted, moved or cancelled |
 | `json` | `<id>.json` |
 
+`index.html` is a map of all 59 boards. The ones with a file in `boards/` and
+`site` among their publishers are filled in with their streets and meetings;
+the rest are sketched, with a link to the board's own site.
+
 What the reconciler holds to:
 
 - Sources are trusted in the order the board file lists them. The first to
@@ -132,13 +136,18 @@ board file as `google_calendar`. Set the repository variables
 
 ## Adding a board
 
-Copy `boards/bronx-4.json`. `bodies` are its committees, each with the
-lower-case words that name it in a source and, if it has one, its usual day
-(`"2 monday"`, `"last friday"`). `places` are where it meets, each with its
-full address and the lower-case words that name it in a source; a body's
-`place` is its usual one. A printed place that says more than the file knows
-keeps its own words, and one with another street number gets no address. A source is an address, or with `from` and
-`link` the newest documents another source links to.
+Copy `boards/bronx-4.json`. The board's `id` has to be the one the map has for
+it, such as `queens-7` or `staten-island-2`.
+
+- `bodies` are its committees, each with the lower-case words that name it in a
+  source and, if it has one, its usual day (`"2 monday"`, `"last friday"`) and
+  usual `place`.
+- `places` are where it meets, each with its full address, the lower-case words
+  that name it in a source, and `at`, its longitude and latitude. A printed
+  place that says more than the file knows keeps its own words, and one with
+  another street number gets no address.
+- `sources` are what to read: an address, or with `from` and `link` the newest
+  documents another source links to.
 
 nyc.gov refuses the names HTTP libraries go by and answers a program that says
 what it is. Leave out a board whose site refuses this one, and ask the board.

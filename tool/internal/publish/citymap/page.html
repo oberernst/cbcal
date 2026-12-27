@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>New York City community board meetings</title>
+<meta name="description" content="A map of New York City's {{.Total}} community boards and when they meet.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%231f55ad' d='M4 1 14 3 12 11 7 15 2 12z'/%3E%3Ccircle cx='8' cy='7' r='2.6' fill='%23ffc72c'/%3E%3C/svg%3E">
+<style>{{.Style}}</style>
+<body>
+<canvas id="map" tabindex="0" role="img" aria-label="Map of New York City's community districts. Arrow keys move between boards. The list of boards has the same controls."></canvas>
+<div id="pins"></div>
+<div id="tip" hidden></div>
+
+<header>
+  <h1>New York City <br>community boards</h1>
+  <p id="count"></p>
+  <form id="find">
+    <label for="address">Find your board by address</label>
+    <div><input id="address" name="address" autocomplete="street-address" placeholder="120 Broadway, Manhattan"><button>Find</button></div>
+    <p id="answer" role="status">Looked up by the city’s own address service.</p>
+  </form>
+  <nav id="boards" aria-label="Community boards"></nav>
+  <p id="credit">Unofficial. Districts and neighborhoods: NYC Department of City Planning. Streets: NYC Open Data. Shoreline: US Census Bureau.</p>
+</header>
+
+<aside id="board" aria-live="polite" hidden></aside>
+
+<div id="view" role="group" aria-label="Map view">
+  <button data-zoom="1.6" aria-label="Zoom in">+</button><button data-zoom="0.625" aria-label="Zoom out">−</button><button id="whole">Whole city</button>
+</div>
+
+<section id="ahead" aria-label="Meetings ahead">
+  <div id="play">
+    <button id="tour" aria-pressed="false">Play</button>
+    <p id="now"></p>
+  </div>
+  <div id="days"></div>
+</section>
+
+<noscript>
+  <p>The map needs JavaScript. Boards covered so far:</p>
+  <ul>{{range .Covered}}<li><a href="{{.Board.ID}}.html">{{.Board.Name}}</a></li>{{end}}</ul>
+</noscript>
+<script id="data" type="application/json">{{.Data}}</script>
+<script>{{.Script}}</script>

@@ -1,0 +1,88 @@
+// core is the map's arithmetic: no drawing, no page. Points are on the flat
+// grid make.py lays, x east and y south.
+const core = (() => {
+  const unpack = steps => {
+    const out = [];
+    let x = 0, y = 0;
+    for (let i = 0; i < steps.length; i += 2) out.push([x += steps[i], y += steps[i + 1]]);
+    return out;
+  };
+
+  const box = points => {
+    let a = Infinity, b = Infinity, c = -Infinity, d = -Infinity;
+    for (const [x, y] of points) { a = Math.min(a, x); b = Math.min(b, y); c = Math.max(c, x); d = Math.max(d, y); }
+    return [a, b, c, d];
+  };
+
+  // open lays out the districts from the arcs they share. An arc of one
+  // district is shore; an arc of two is a boundary between them.
+  const open = raw => {
+    const arcs = raw.arcs.map(steps => ({ points: unpack(steps), of: [] }));
+    const districts = new Map();
+    for (const { cd, arcs: polygons, at } of raw.districts) {
+      const rings = polygons.flat().map(ids => ids.flatMap((id, n) => {
+        const arc = arcs[id < 0 ? ~id : id];
+        if (!arc.of.includes(cd)) arc.of.push(cd);
+        return (id < 0 ? arc.points.toReversed() : arc.points).slice(n ? 1 : 0);
+      }));
+      districts.set(cd, { cd, at, rings, box: box(rings.flat()) });
+    }
+    return { ...raw, arcs, districts, around: raw.around.map(unpack), rings: raw.rings.map(lines => lines.map(unpack)) };
+  };
+
+  const project = (city, lon, lat) => [(lon - city.west) * city.across, (city.north - lat) * city.down];
+
+  const locate = (city, x, y) => {
+    for (const { cd, rings, box: [a, b, c, d] } of city.districts.values()) {
+      if (x < a || x > c || y < b || y > d) continue;
+      let inside = false;
+      for (const ring of rings)
+        for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+          const [x1, y1] = ring[i], [x2, y2] = ring[j];
+          if (y1 > y !== y2 > y && x < (x2 - x1) * (y - y1) / (y2 - y1) + x1) inside = !inside;
+        }
+      if (inside) return cd;
+    }
+  };
+
+  const ways = { left: [-1, 0], right: [1, 0], up: [0, -1], down: [0, 1] };
+
+  // step is the board nearest one way from another, straight ahead preferred.
+  const step = (boards, from, way) => {
+    const [ux, uy] = ways[way];
+    let best, least = Infinity;
+    for (const b of boards) {
+      const dx = b.at[0] - from.at[0], dy = b.at[1] - from.at[1];
+      const ahead = dx * ux + dy * uy, aside = Math.abs(dx * uy) + Math.abs(dy * ux);
+      if (ahead <= 0 || aside > ahead * 1.6) continue;
+      const cost = ahead + aside * 1.5;
+      if (cost < least) { best = b; least = cost; }
+    }
+    return best;
+  };
+
+  // A view is the canvas's size and how much of each side the panels cover.
+  const middle = v => [(v.left + v.width - v.right) / 2, (v.top + v.height - v.bottom) / 2];
+  const fit = ([a, b, c, d], v) => ({
+    x: (a + c) / 2, y: (b + d) / 2,
+    k: Math.min((v.width - v.left - v.right) / (c - a), (v.height - v.top - v.bottom) / (d - b)),
+  });
+  const screen = (cam, v, x, y) => { const [mx, my] = middle(v); return [(x - cam.x) * cam.k + mx, (y - cam.y) * cam.k + my]; };
+  const world = (cam, v, x, y) => { const [mx, my] = middle(v); return [(x - mx) / cam.k + cam.x, (y - my) / cam.k + cam.y]; };
+
+  const zone = "America/New_York";
+  const calendar = new Intl.DateTimeFormat("en-CA", { timeZone: zone, year: "numeric", month: "2-digit", day: "2-digit" });
+  const today = now => calendar.format(now);
+  const apart = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
+  const until = (date, now) => {
+    const n = apart(today(now), date);
+    return n < 0 ? "Over" : n === 0 ? "Today" : n === 1 ? "Tomorrow" : `In ${n} days`;
+  };
+
+  const ahead = (boards, now) => boards
+    .flatMap(board => (board.covered?.meetings ?? []).map(meeting => ({ board, meeting })))
+    .filter(({ meeting: m }) => m.to ? Date.parse(m.to) > now : m.date >= today(now))
+    .sort((a, b) => a.meeting.date.localeCompare(b.meeting.date) || (a.meeting.from ?? "").localeCompare(b.meeting.from ?? ""));
+
+  return { open, unpack, box, project, locate, step, middle, fit, screen, world, zone, today, apart, until, ahead };
+})();

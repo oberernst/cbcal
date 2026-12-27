@@ -37,6 +37,7 @@ jobs:
       - run: test -z "$(gofmt -l . | tee /dev/stderr)"
       - run: go vet ./...
       - run: go test -race ./...
+      - run: node --test internal/publish/citymap/core_test.mjs
 
   workflows:
     runs-on: ubuntu-24.04

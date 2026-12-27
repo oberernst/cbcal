@@ -1,0 +1,59 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import test from "node:test";
+
+const read = name => readFileSync(new URL(name, import.meta.url), "utf8");
+const core = new Function(read("core.js") + "\nreturn core")();
+const city = core.open(JSON.parse(read("city.json")));
+const boards = JSON.parse(read("boards.json")).map(b => ({ ...b, at: city.districts.get(b.cd).at }));
+const board = id => boards.find(b => b.id === id);
+
+test("a street address falls in its own district", () => {
+  for (const [cd, lon, lat] of [[204, -73.911003, 40.843511], [204, -73.919785, 40.83106], [105, -73.9857, 40.7484], [164, -73.9654, 40.7829], [501, -74.0765, 40.6431]])
+    assert.equal(core.locate(city, ...core.project(city, lon, lat)), cd);
+  assert.equal(core.locate(city, ...core.project(city, -74.04, 40.66)), undefined);
+});
+
+test("every label sits inside its district", () => {
+  for (const [cd, d] of city.districts) assert.equal(core.locate(city, ...d.at), cd);
+});
+
+test("the arrow keys reach every board from any other", () => {
+  const reached = new Set(["bronx-4"]);
+  for (const id of reached) for (const way of ["left", "right", "up", "down"]) {
+    const next = core.step(boards, board(id), way);
+    if (next) reached.add(next.id);
+  }
+  assert.equal(reached.size, 59);
+});
+
+test("right goes east", () => {
+  assert.ok(core.step(boards, board("bronx-4"), "right").at[0] > board("bronx-4").at[0]);
+  assert.equal(core.step(boards, board("staten-island-3"), "left"), undefined);
+});
+
+test("a box is fitted in the room the panels leave", () => {
+  const view = { width: 1000, height: 600, left: 200, right: 300, top: 0, bottom: 100 };
+  const cam = core.fit([0, 0, 100, 100], view);
+  const at = (x, y) => core.screen(cam, view, x, y);
+  assert.ok(at(0, 0)[0] >= 200 && at(100, 100)[0] <= 700 && at(0, 0)[1] >= 0 && at(100, 100)[1] <= 500);
+  const [x, y] = core.world(cam, view, ...at(30, 70));
+  assert.ok(Math.abs(x - 30) < 1e-9 && Math.abs(y - 70) < 1e-9);
+});
+
+test("days are counted on New York's calendar", () => {
+  const late = new Date("2027-01-04T04:30:00Z");
+  assert.equal(core.today(late), "2027-01-03");
+  assert.equal(core.until("2027-01-03", late), "Today");
+  assert.equal(core.until("2027-01-04", late), "Tomorrow");
+  assert.equal(core.until("2027-03-15", late), "In 71 days");
+});
+
+test("a meeting is ahead until it ends, and a cancelled one still shows", () => {
+  const m = (id, from, to, status = "confirmed") => ({ id, date: from.slice(0, 10), from, to, status });
+  const some = [{ id: "b", covered: { meetings: [
+    m("over", "2027-01-04T18:30:00-05:00", "2027-01-04T20:00:00-05:00"), m("later", "2027-01-06T19:00:00-05:00", "2027-01-06T20:30:00-05:00", "cancelled"),
+    { id: "untimed", date: "2027-01-05", status: "tentative" } ] } }, { id: "c" }];
+  assert.deepEqual(core.ahead(some, new Date("2027-01-04T19:00:00-05:00")).map(x => x.meeting.id), ["over", "untimed", "later"]);
+  assert.deepEqual(core.ahead(some, new Date("2027-01-04T20:01:00-05:00")).map(x => x.meeting.id), ["untimed", "later"]);
+});

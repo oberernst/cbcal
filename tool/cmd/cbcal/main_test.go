@@ -64,3 +64,18 @@ func TestABrokenBoardAlertsOnceADay(t *testing.T) {
 		}
 	}
 }
+
+func TestANewDesignIsPublishedThoughNoMeetingChanged(t *testing.T) {
+	dir := t.TempDir()
+	files := map[string][]byte{"index.html": []byte("one")}
+	for i, c := range []struct {
+		body string
+		want bool
+	}{{"one", true}, {"one", false}, {"two", true}} {
+		files["index.html"] = []byte(c.body)
+		got, err := redrawn(dir, files)
+		if err != nil || got != c.want {
+			t.Errorf("run %d: %t %v, want %t", i, got, err, c.want)
+		}
+	}
+}

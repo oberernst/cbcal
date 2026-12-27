@@ -15,6 +15,7 @@ p{margin:0}.soft{color:var(--soft);font-size:.9rem}.tentative h3::before{content
 footer{margin-top:2.5rem;border-top:1px solid var(--line);padding-top:1rem}[hidden]{display:none}
 @media(max-width:30rem){article{grid-template-columns:1fr}}
 </style>
+<p class="soft"><a href="index.html#{{.Board.ID}}">Map of every board</a></p>
 <h1>{{.Board.Name}} meetings</h1>
 <p class="get">{{with .Google}}<a href="{{.}}">Add to Google Calendar</a>{{end}}<a id="subscribe" href="{{.Board.ID}}.ics">Subscribe in Apple or Outlook</a><a href="{{.Board.ID}}.atom">Follow changes</a></p>
 <main>
