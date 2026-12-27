@@ -1,0 +1,433 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/assets/queenscb5/js/calendar_events.js": {
+   "source": "events",
+   "read": "2026-12-26",
+   "seen": [
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-13",
+     "start": "19:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-02",
+     "date": "2027-02-10",
+     "start": "19:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-03",
+     "date": "2027-03-10",
+     "start": "19:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-04",
+     "date": "2027-04-14",
+     "start": "19:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-05",
+     "date": "2027-05-12",
+     "start": "19:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-06",
+     "date": "2027-06-09",
+     "start": "19:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-07",
+     "date": "2027-07-14",
+     "start": "19:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-09",
+     "date": "2027-09-08",
+     "start": "19:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-10",
+     "date": "2027-10-13",
+     "start": "19:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-11",
+     "date": "2027-11-10",
+     "start": "19:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-12",
+     "date": "2027-12-08",
+     "start": "19:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
+     "body": "sanitation",
+     "month": "2026-11",
+     "date": "2026-11-04",
+     "start": "19:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
+     "body": "homeless",
+     "month": "2026-11",
+     "date": "2026-11-12",
+     "start": "19:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
+     "body": "zoning",
+     "month": "2026-11",
+     "date": "2026-11-16",
+     "start": "19:30",
+     "note": "Posted as “Zoning and Land Use Review and Housing Services Committees”",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
+     "body": "board",
+     "month": "2026-11",
+     "date": "2026-11-18",
+     "start": "19:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
+     "body": "transportation",
+     "month": "2026-11",
+     "date": "2026-11-24",
+     "start": "19:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
+     "body": "safety",
+     "month": "2026-12",
+     "date": "2026-12-01",
+     "start": "19:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
+     "body": "safety",
+     "month": "2026-12",
+     "date": "2026-12-03",
+     "start": "19:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-09",
+     "start": "19:30",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "queens-5-sanitation-2026-11-1",
+   "body": "sanitation",
+   "title": "Sanitation Services Committee",
+   "date": "2026-11-04",
+   "start": "19:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb5/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "queens-5-homeless-2026-11-1",
+   "body": "homeless",
+   "title": "Homeless Services Committee",
+   "date": "2026-11-12",
+   "start": "19:00",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb5/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "queens-5-zoning-2026-11-1",
+   "body": "zoning",
+   "title": "Zoning \u0026 Land Use Review Committee",
+   "date": "2026-11-16",
+   "start": "19:30",
+   "note": "Posted as “Zoning and Land Use Review and Housing Services Committees”",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb5/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "queens-5-board-2026-11-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2026-11-18",
+   "start": "19:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb5/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "queens-5-transportation-2026-11-1",
+   "body": "transportation",
+   "title": "Transportation \u0026 Public Transit Services Committees",
+   "date": "2026-11-24",
+   "start": "19:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb5/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "queens-5-safety-2026-12-1",
+   "body": "safety",
+   "title": "Public Safety Services Committee",
+   "date": "2026-12-01",
+   "start": "19:00",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb5/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "queens-5-safety-2026-12-2",
+   "body": "safety",
+   "title": "Public Safety Services Committee",
+   "date": "2026-12-03",
+   "start": "19:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb5/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "queens-5-board-2026-12-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2026-12-09",
+   "start": "19:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb5/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "queens-5-board-2027-01-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-01-13",
+   "start": "19:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb5/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "queens-5-board-2027-02-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-02-10",
+   "start": "19:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb5/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "queens-5-board-2027-03-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-03-10",
+   "start": "19:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb5/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "queens-5-board-2027-04-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-04-14",
+   "start": "19:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb5/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "queens-5-board-2027-05-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-05-12",
+   "start": "19:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb5/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "queens-5-board-2027-06-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-06-09",
+   "start": "19:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb5/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "queens-5-board-2027-07-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-07-14",
+   "start": "19:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb5/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "queens-5-board-2027-09-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-09-08",
+   "start": "19:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb5/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "queens-5-board-2027-10-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-10-13",
+   "start": "19:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb5/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "queens-5-board-2027-11-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-11-10",
+   "start": "19:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb5/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "queens-5-board-2027-12-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-12-08",
+   "start": "19:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb5/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  }
+ ]
+}

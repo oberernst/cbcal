@@ -1,0 +1,4045 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://cb12m.org/api/calendar": {
+   "source": "calendar",
+   "read": "2026-12-26",
+   "seen": [
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-11-02-traffic",
+     "body": "traffic",
+     "month": "2026-11",
+     "date": "2026-11-02",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-11-04-public-safety",
+     "body": "safety",
+     "month": "2026-11",
+     "date": "2026-11-04",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-11-04-land-use",
+     "body": "land",
+     "month": "2026-11",
+     "date": "2026-11-04",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-11-05-aging",
+     "body": "aging",
+     "month": "2026-11",
+     "date": "2026-11-05",
+     "start": "10:30",
+     "end": "12:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-11-05-health",
+     "body": "health",
+     "month": "2026-11",
+     "date": "2026-11-05",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-11-05-housing",
+     "body": "housing",
+     "month": "2026-11",
+     "date": "2026-11-09",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-11-10-parks",
+     "body": "parks",
+     "month": "2026-11",
+     "date": "2026-11-10",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-11-10-business",
+     "body": "business",
+     "month": "2026-11",
+     "date": "2026-11-10",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-11-12-licensing",
+     "body": "licensing",
+     "month": "2026-11",
+     "date": "2026-11-12",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M Conference Room",
+     "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-11-12-youth",
+     "body": "youth",
+     "month": "2026-11",
+     "date": "2026-11-12",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-11-16-executive-committee",
+     "body": "executive",
+     "month": "2026-11",
+     "date": "2026-11-16",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-11-23-general-board",
+     "body": "general",
+     "month": "2026-11",
+     "date": "2026-11-23",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "P.S. 28 (Wright Brothers School)",
+     "address": "475 West 155th Street, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-12-01-business",
+     "body": "business",
+     "month": "2026-12",
+     "date": "2026-12-01",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-12-02-public-safety",
+     "body": "safety",
+     "month": "2026-12",
+     "date": "2026-12-02",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-12-02-land-use",
+     "body": "land",
+     "month": "2026-12",
+     "date": "2026-12-02",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-12-03-aging",
+     "body": "aging",
+     "month": "2026-12",
+     "date": "2026-12-03",
+     "start": "10:30",
+     "end": "12:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-12-03-housing",
+     "body": "housing",
+     "month": "2026-12",
+     "date": "2026-12-03",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-12-03-health",
+     "body": "health",
+     "month": "2026-12",
+     "date": "2026-12-03",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-12-07-traffic",
+     "body": "traffic",
+     "month": "2026-12",
+     "date": "2026-12-07",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-12-08-parks",
+     "body": "parks",
+     "month": "2026-12",
+     "date": "2026-12-08",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-12-09-licensing",
+     "body": "licensing",
+     "month": "2026-12",
+     "date": "2026-12-09",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M Conference Room",
+     "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-12-10-youth",
+     "body": "youth",
+     "month": "2026-12",
+     "date": "2026-12-10",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-12-14-december-2026-executive-committee",
+     "body": "executive",
+     "month": "2026-12",
+     "date": "2026-12-14",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2026-12-16-december-2026-general-board-meeting",
+     "body": "general",
+     "month": "2026-12",
+     "date": "2026-12-16",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Hammer Health Sciences",
+     "address": "701 W 168th, 3rd Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-01-04-traffic",
+     "body": "traffic",
+     "month": "2027-01",
+     "date": "2027-01-04",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-01-05-business",
+     "body": "business",
+     "month": "2027-01",
+     "date": "2027-01-05",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-01-06-public-safety",
+     "body": "safety",
+     "month": "2027-01",
+     "date": "2027-01-06",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-01-06-land-use",
+     "body": "land",
+     "month": "2027-01",
+     "date": "2027-01-06",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-01-07-aging",
+     "body": "aging",
+     "month": "2027-01",
+     "date": "2027-01-07",
+     "start": "10:30",
+     "end": "12:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-01-07-housing",
+     "body": "housing",
+     "month": "2027-01",
+     "date": "2027-01-07",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-01-07-health",
+     "body": "health",
+     "month": "2027-01",
+     "date": "2027-01-07",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-01-12-parks",
+     "body": "parks",
+     "month": "2027-01",
+     "date": "2027-01-12",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-01-13-licensing",
+     "body": "licensing",
+     "month": "2027-01",
+     "date": "2027-01-13",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M Conference Room",
+     "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-01-14-youth",
+     "body": "youth",
+     "month": "2027-01",
+     "date": "2027-01-14",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-01-19-executive-committee",
+     "body": "executive",
+     "month": "2027-01",
+     "date": "2027-01-19",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-01-26-general-board",
+     "body": "general",
+     "month": "2027-01",
+     "date": "2027-01-26",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-02-01-traffic",
+     "body": "traffic",
+     "month": "2027-02",
+     "date": "2027-02-01",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-02-02-business",
+     "body": "business",
+     "month": "2027-02",
+     "date": "2027-02-02",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-02-03-public-safety",
+     "body": "safety",
+     "month": "2027-02",
+     "date": "2027-02-03",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-02-03-land-use",
+     "body": "land",
+     "month": "2027-02",
+     "date": "2027-02-03",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-02-04-aging",
+     "body": "aging",
+     "month": "2027-02",
+     "date": "2027-02-04",
+     "start": "10:30",
+     "end": "12:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-02-04-housing",
+     "body": "housing",
+     "month": "2027-02",
+     "date": "2027-02-04",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-02-04-health",
+     "body": "health",
+     "month": "2027-02",
+     "date": "2027-02-04",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-02-09-parks",
+     "body": "parks",
+     "month": "2027-02",
+     "date": "2027-02-09",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-02-10-licensing",
+     "body": "licensing",
+     "month": "2027-02",
+     "date": "2027-02-10",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M Conference Room",
+     "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-02-11-youth",
+     "body": "youth",
+     "month": "2027-02",
+     "date": "2027-02-11",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-02-16-executive-committee",
+     "body": "executive",
+     "month": "2027-02",
+     "date": "2027-02-16",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-02-23-general-board",
+     "body": "general",
+     "month": "2027-02",
+     "date": "2027-02-23",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-03-01-traffic",
+     "body": "traffic",
+     "month": "2027-03",
+     "date": "2027-03-01",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-03-02-business",
+     "body": "business",
+     "month": "2027-03",
+     "date": "2027-03-02",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-03-03-public-safety",
+     "body": "safety",
+     "month": "2027-03",
+     "date": "2027-03-03",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-03-03-land-use",
+     "body": "land",
+     "month": "2027-03",
+     "date": "2027-03-03",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-03-04-aging",
+     "body": "aging",
+     "month": "2027-03",
+     "date": "2027-03-04",
+     "start": "10:30",
+     "end": "12:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-03-04-housing",
+     "body": "housing",
+     "month": "2027-03",
+     "date": "2027-03-04",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-03-04-health",
+     "body": "health",
+     "month": "2027-03",
+     "date": "2027-03-04",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-03-09-parks",
+     "body": "parks",
+     "month": "2027-03",
+     "date": "2027-03-09",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-03-10-licensing",
+     "body": "licensing",
+     "month": "2027-03",
+     "date": "2027-03-10",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M Conference Room",
+     "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-03-11-youth",
+     "body": "youth",
+     "month": "2027-03",
+     "date": "2027-03-11",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-03-15-executive-committee",
+     "body": "executive",
+     "month": "2027-03",
+     "date": "2027-03-15",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-03-23-general-board",
+     "body": "general",
+     "month": "2027-03",
+     "date": "2027-03-23",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-04-01-aging",
+     "body": "aging",
+     "month": "2027-04",
+     "date": "2027-04-01",
+     "start": "10:30",
+     "end": "12:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-04-01-housing",
+     "body": "housing",
+     "month": "2027-04",
+     "date": "2027-04-01",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-04-01-health",
+     "body": "health",
+     "month": "2027-04",
+     "date": "2027-04-01",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-04-05-traffic",
+     "body": "traffic",
+     "month": "2027-04",
+     "date": "2027-04-05",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-04-06-business",
+     "body": "business",
+     "month": "2027-04",
+     "date": "2027-04-06",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-04-07-public-safety",
+     "body": "safety",
+     "month": "2027-04",
+     "date": "2027-04-07",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-04-07-land-use",
+     "body": "land",
+     "month": "2027-04",
+     "date": "2027-04-07",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-04-08-youth",
+     "body": "youth",
+     "month": "2027-04",
+     "date": "2027-04-08",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-04-13-parks",
+     "body": "parks",
+     "month": "2027-04",
+     "date": "2027-04-13",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-04-14-licensing",
+     "body": "licensing",
+     "month": "2027-04",
+     "date": "2027-04-14",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M Conference Room",
+     "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-04-19-executive-committee",
+     "body": "executive",
+     "month": "2027-04",
+     "date": "2027-04-19",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-04-27-general-board",
+     "body": "general",
+     "month": "2027-04",
+     "date": "2027-04-27",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-05-03-traffic",
+     "body": "traffic",
+     "month": "2027-05",
+     "date": "2027-05-03",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-05-04-business",
+     "body": "business",
+     "month": "2027-05",
+     "date": "2027-05-04",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-05-05-public-safety",
+     "body": "safety",
+     "month": "2027-05",
+     "date": "2027-05-05",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-05-05-land-use",
+     "body": "land",
+     "month": "2027-05",
+     "date": "2027-05-05",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-05-06-aging",
+     "body": "aging",
+     "month": "2027-05",
+     "date": "2027-05-06",
+     "start": "10:30",
+     "end": "12:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-05-06-housing",
+     "body": "housing",
+     "month": "2027-05",
+     "date": "2027-05-06",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-05-06-health",
+     "body": "health",
+     "month": "2027-05",
+     "date": "2027-05-06",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-05-11-parks",
+     "body": "parks",
+     "month": "2027-05",
+     "date": "2027-05-11",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-05-12-licensing",
+     "body": "licensing",
+     "month": "2027-05",
+     "date": "2027-05-12",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M Conference Room",
+     "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-05-13-youth",
+     "body": "youth",
+     "month": "2027-05",
+     "date": "2027-05-13",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-05-17-executive-committee",
+     "body": "executive",
+     "month": "2027-05",
+     "date": "2027-05-17",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-05-25-general-board",
+     "body": "general",
+     "month": "2027-05",
+     "date": "2027-05-25",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-06-01-business",
+     "body": "business",
+     "month": "2027-06",
+     "date": "2027-06-01",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-06-02-public-safety",
+     "body": "safety",
+     "month": "2027-06",
+     "date": "2027-06-02",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-06-02-land-use",
+     "body": "land",
+     "month": "2027-06",
+     "date": "2027-06-02",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-06-03-aging",
+     "body": "aging",
+     "month": "2027-06",
+     "date": "2027-06-03",
+     "start": "10:30",
+     "end": "12:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-06-03-housing",
+     "body": "housing",
+     "month": "2027-06",
+     "date": "2027-06-03",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-06-03-health",
+     "body": "health",
+     "month": "2027-06",
+     "date": "2027-06-03",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-06-07-traffic",
+     "body": "traffic",
+     "month": "2027-06",
+     "date": "2027-06-07",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-06-08-parks",
+     "body": "parks",
+     "month": "2027-06",
+     "date": "2027-06-08",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-06-09-licensing",
+     "body": "licensing",
+     "month": "2027-06",
+     "date": "2027-06-09",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M Conference Room",
+     "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-06-10-youth",
+     "body": "youth",
+     "month": "2027-06",
+     "date": "2027-06-10",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-06-21-executive-committee",
+     "body": "executive",
+     "month": "2027-06",
+     "date": "2027-06-21",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-06-22-general-board",
+     "body": "general",
+     "month": "2027-06",
+     "date": "2027-06-22",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-09-01-public-safety",
+     "body": "safety",
+     "month": "2027-09",
+     "date": "2027-09-01",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-09-01-land-use",
+     "body": "land",
+     "month": "2027-09",
+     "date": "2027-09-01",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-09-02-aging",
+     "body": "aging",
+     "month": "2027-09",
+     "date": "2027-09-02",
+     "start": "10:30",
+     "end": "12:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-09-02-housing",
+     "body": "housing",
+     "month": "2027-09",
+     "date": "2027-09-02",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-09-02-health",
+     "body": "health",
+     "month": "2027-09",
+     "date": "2027-09-02",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-09-07-business",
+     "body": "business",
+     "month": "2027-09",
+     "date": "2027-09-07",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-09-08-licensing",
+     "body": "licensing",
+     "month": "2027-09",
+     "date": "2027-09-08",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M Conference Room",
+     "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-09-09-youth",
+     "body": "youth",
+     "month": "2027-09",
+     "date": "2027-09-09",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-09-14-parks",
+     "body": "parks",
+     "month": "2027-09",
+     "date": "2027-09-14",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-09-14-traffic",
+     "body": "traffic",
+     "month": "2027-09",
+     "date": "2027-09-14",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-09-20-executive-committee",
+     "body": "executive",
+     "month": "2027-09",
+     "date": "2027-09-20",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-09-28-general-board",
+     "body": "general",
+     "month": "2027-09",
+     "date": "2027-09-28",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-10-04-traffic",
+     "body": "traffic",
+     "month": "2027-10",
+     "date": "2027-10-04",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-10-05-business",
+     "body": "business",
+     "month": "2027-10",
+     "date": "2027-10-05",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-10-06-public-safety",
+     "body": "safety",
+     "month": "2027-10",
+     "date": "2027-10-06",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-10-06-land-use",
+     "body": "land",
+     "month": "2027-10",
+     "date": "2027-10-06",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-10-07-aging",
+     "body": "aging",
+     "month": "2027-10",
+     "date": "2027-10-07",
+     "start": "10:30",
+     "end": "12:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-10-07-housing",
+     "body": "housing",
+     "month": "2027-10",
+     "date": "2027-10-07",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-10-07-health",
+     "body": "health",
+     "month": "2027-10",
+     "date": "2027-10-07",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-10-12-parks",
+     "body": "parks",
+     "month": "2027-10",
+     "date": "2027-10-12",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-10-13-licensing",
+     "body": "licensing",
+     "month": "2027-10",
+     "date": "2027-10-13",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M Conference Room",
+     "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-10-14-youth",
+     "body": "youth",
+     "month": "2027-10",
+     "date": "2027-10-14",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-10-18-executive-committee",
+     "body": "executive",
+     "month": "2027-10",
+     "date": "2027-10-18",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-10-26-general-board",
+     "body": "general",
+     "month": "2027-10",
+     "date": "2027-10-26",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-11-01-traffic",
+     "body": "traffic",
+     "month": "2027-11",
+     "date": "2027-11-01",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-11-02-business",
+     "body": "business",
+     "month": "2027-11",
+     "date": "2027-11-02",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-11-03-public-safety",
+     "body": "safety",
+     "month": "2027-11",
+     "date": "2027-11-03",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-11-03-land-use",
+     "body": "land",
+     "month": "2027-11",
+     "date": "2027-11-03",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-11-04-aging",
+     "body": "aging",
+     "month": "2027-11",
+     "date": "2027-11-04",
+     "start": "10:30",
+     "end": "12:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-11-04-housing",
+     "body": "housing",
+     "month": "2027-11",
+     "date": "2027-11-04",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-11-04-health",
+     "body": "health",
+     "month": "2027-11",
+     "date": "2027-11-04",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-11-09-parks",
+     "body": "parks",
+     "month": "2027-11",
+     "date": "2027-11-09",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-11-10-licensing",
+     "body": "licensing",
+     "month": "2027-11",
+     "date": "2027-11-10",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M Conference Room",
+     "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-11-11-youth",
+     "body": "youth",
+     "month": "2027-11",
+     "date": "2027-11-11",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-11-15-executive-committee",
+     "body": "executive",
+     "month": "2027-11",
+     "date": "2027-11-15",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-11-23-general-board",
+     "body": "general",
+     "month": "2027-11",
+     "date": "2027-11-23",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-12-01-public-safety",
+     "body": "safety",
+     "month": "2027-12",
+     "date": "2027-12-01",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-12-01-land-use",
+     "body": "land",
+     "month": "2027-12",
+     "date": "2027-12-01",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-12-02-aging",
+     "body": "aging",
+     "month": "2027-12",
+     "date": "2027-12-02",
+     "start": "10:30",
+     "end": "12:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-12-02-housing",
+     "body": "housing",
+     "month": "2027-12",
+     "date": "2027-12-02",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-12-02-health",
+     "body": "health",
+     "month": "2027-12",
+     "date": "2027-12-02",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-12-06-traffic",
+     "body": "traffic",
+     "month": "2027-12",
+     "date": "2027-12-06",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-12-07-business",
+     "body": "business",
+     "month": "2027-12",
+     "date": "2027-12-07",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-12-08-licensing",
+     "body": "licensing",
+     "month": "2027-12",
+     "date": "2027-12-08",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M Conference Room",
+     "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-12-09-youth",
+     "body": "youth",
+     "month": "2027-12",
+     "date": "2027-12-09",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-12-14-parks",
+     "body": "parks",
+     "month": "2027-12",
+     "date": "2027-12-14",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-12-20-executive-committee",
+     "body": "executive",
+     "month": "2027-12",
+     "date": "2027-12-20",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://cb12m.org/en/calendar/2027-12-28-general-board",
+     "body": "general",
+     "month": "2027-12",
+     "date": "2027-12-28",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "CB12M District Office",
+     "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "manhattan-12-traffic-2026-11-1",
+   "body": "traffic",
+   "title": "Traffic \u0026 Transportation Committee",
+   "date": "2026-11-02",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-11-02-traffic"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-safety-2026-11-1",
+   "body": "safety",
+   "title": "Public Safety Committee",
+   "date": "2026-11-04",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-11-04-public-safety"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-land-2026-11-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2026-11-04",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-11-04-land-use"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-aging-2026-11-1",
+   "body": "aging",
+   "title": "Concerns of the Aging Committee",
+   "date": "2026-11-05",
+   "start": "10:30",
+   "end": "12:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-11-05-aging"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-health-2026-11-1",
+   "body": "health",
+   "title": "Health \u0026 Environment Committee",
+   "date": "2026-11-05",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-11-05-health"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-housing-2026-11-1",
+   "body": "housing",
+   "title": "Housing \u0026 Human Services Committee",
+   "date": "2026-11-09",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-11-05-housing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-parks-2026-11-1",
+   "body": "parks",
+   "title": "Parks \u0026 Cultural Affairs Committee",
+   "date": "2026-11-10",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-11-10-parks"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-business-2026-11-1",
+   "body": "business",
+   "title": "Business Development Committee",
+   "date": "2026-11-10",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-11-10-business"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-licensing-2026-11-1",
+   "body": "licensing",
+   "title": "Licensing Committee",
+   "date": "2026-11-12",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M Conference Room",
+   "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-11-12-licensing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-youth-2026-11-1",
+   "body": "youth",
+   "title": "Youth \u0026 Education Committee",
+   "date": "2026-11-12",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-11-12-youth"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-executive-2026-11-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2026-11-16",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-11-16-executive-committee"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-general-2026-11-1",
+   "body": "general",
+   "title": "General Board Meeting",
+   "date": "2026-11-23",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "P.S. 28 (Wright Brothers School)",
+   "address": "475 West 155th Street, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-11-23-general-board"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-business-2026-12-1",
+   "body": "business",
+   "title": "Business Development Committee",
+   "date": "2026-12-01",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-12-01-business"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-safety-2026-12-1",
+   "body": "safety",
+   "title": "Public Safety Committee",
+   "date": "2026-12-02",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-12-02-public-safety"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-land-2026-12-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2026-12-02",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-12-02-land-use"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-aging-2026-12-1",
+   "body": "aging",
+   "title": "Concerns of the Aging Committee",
+   "date": "2026-12-03",
+   "start": "10:30",
+   "end": "12:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-12-03-aging"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-housing-2026-12-1",
+   "body": "housing",
+   "title": "Housing \u0026 Human Services Committee",
+   "date": "2026-12-03",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-12-03-housing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-health-2026-12-1",
+   "body": "health",
+   "title": "Health \u0026 Environment Committee",
+   "date": "2026-12-03",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-12-03-health"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-traffic-2026-12-1",
+   "body": "traffic",
+   "title": "Traffic \u0026 Transportation Committee",
+   "date": "2026-12-07",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-12-07-traffic"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-parks-2026-12-1",
+   "body": "parks",
+   "title": "Parks \u0026 Cultural Affairs Committee",
+   "date": "2026-12-08",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-12-08-parks"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-licensing-2026-12-1",
+   "body": "licensing",
+   "title": "Licensing Committee",
+   "date": "2026-12-09",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M Conference Room",
+   "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-12-09-licensing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-youth-2026-12-1",
+   "body": "youth",
+   "title": "Youth \u0026 Education Committee",
+   "date": "2026-12-10",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-12-10-youth"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-executive-2026-12-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2026-12-14",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-12-14-december-2026-executive-committee"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-general-2026-12-1",
+   "body": "general",
+   "title": "General Board Meeting",
+   "date": "2026-12-16",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Hammer Health Sciences",
+   "address": "701 W 168th, 3rd Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2026-12-16-december-2026-general-board-meeting"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-traffic-2027-01-1",
+   "body": "traffic",
+   "title": "Traffic \u0026 Transportation Committee",
+   "date": "2027-01-04",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-01-04-traffic"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-business-2027-01-1",
+   "body": "business",
+   "title": "Business Development Committee",
+   "date": "2027-01-05",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-01-05-business"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-safety-2027-01-1",
+   "body": "safety",
+   "title": "Public Safety Committee",
+   "date": "2027-01-06",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-01-06-public-safety"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-land-2027-01-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2027-01-06",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-01-06-land-use"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-aging-2027-01-1",
+   "body": "aging",
+   "title": "Concerns of the Aging Committee",
+   "date": "2027-01-07",
+   "start": "10:30",
+   "end": "12:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-01-07-aging"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-housing-2027-01-1",
+   "body": "housing",
+   "title": "Housing \u0026 Human Services Committee",
+   "date": "2027-01-07",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-01-07-housing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-health-2027-01-1",
+   "body": "health",
+   "title": "Health \u0026 Environment Committee",
+   "date": "2027-01-07",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-01-07-health"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-parks-2027-01-1",
+   "body": "parks",
+   "title": "Parks \u0026 Cultural Affairs Committee",
+   "date": "2027-01-12",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-01-12-parks"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-licensing-2027-01-1",
+   "body": "licensing",
+   "title": "Licensing Committee",
+   "date": "2027-01-13",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M Conference Room",
+   "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-01-13-licensing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-youth-2027-01-1",
+   "body": "youth",
+   "title": "Youth \u0026 Education Committee",
+   "date": "2027-01-14",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-01-14-youth"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-executive-2027-01-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2027-01-19",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-01-19-executive-committee"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-general-2027-01-1",
+   "body": "general",
+   "title": "General Board Meeting",
+   "date": "2027-01-26",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-01-26-general-board"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-traffic-2027-02-1",
+   "body": "traffic",
+   "title": "Traffic \u0026 Transportation Committee",
+   "date": "2027-02-01",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-02-01-traffic"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-business-2027-02-1",
+   "body": "business",
+   "title": "Business Development Committee",
+   "date": "2027-02-02",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-02-02-business"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-safety-2027-02-1",
+   "body": "safety",
+   "title": "Public Safety Committee",
+   "date": "2027-02-03",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-02-03-public-safety"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-land-2027-02-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2027-02-03",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-02-03-land-use"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-aging-2027-02-1",
+   "body": "aging",
+   "title": "Concerns of the Aging Committee",
+   "date": "2027-02-04",
+   "start": "10:30",
+   "end": "12:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-02-04-aging"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-housing-2027-02-1",
+   "body": "housing",
+   "title": "Housing \u0026 Human Services Committee",
+   "date": "2027-02-04",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-02-04-housing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-health-2027-02-1",
+   "body": "health",
+   "title": "Health \u0026 Environment Committee",
+   "date": "2027-02-04",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-02-04-health"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-parks-2027-02-1",
+   "body": "parks",
+   "title": "Parks \u0026 Cultural Affairs Committee",
+   "date": "2027-02-09",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-02-09-parks"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-licensing-2027-02-1",
+   "body": "licensing",
+   "title": "Licensing Committee",
+   "date": "2027-02-10",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M Conference Room",
+   "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-02-10-licensing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-youth-2027-02-1",
+   "body": "youth",
+   "title": "Youth \u0026 Education Committee",
+   "date": "2027-02-11",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-02-11-youth"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-executive-2027-02-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2027-02-16",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-02-16-executive-committee"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-general-2027-02-1",
+   "body": "general",
+   "title": "General Board Meeting",
+   "date": "2027-02-23",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-02-23-general-board"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-traffic-2027-03-1",
+   "body": "traffic",
+   "title": "Traffic \u0026 Transportation Committee",
+   "date": "2027-03-01",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-03-01-traffic"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-business-2027-03-1",
+   "body": "business",
+   "title": "Business Development Committee",
+   "date": "2027-03-02",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-03-02-business"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-safety-2027-03-1",
+   "body": "safety",
+   "title": "Public Safety Committee",
+   "date": "2027-03-03",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-03-03-public-safety"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-land-2027-03-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2027-03-03",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-03-03-land-use"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-aging-2027-03-1",
+   "body": "aging",
+   "title": "Concerns of the Aging Committee",
+   "date": "2027-03-04",
+   "start": "10:30",
+   "end": "12:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-03-04-aging"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-housing-2027-03-1",
+   "body": "housing",
+   "title": "Housing \u0026 Human Services Committee",
+   "date": "2027-03-04",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-03-04-housing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-health-2027-03-1",
+   "body": "health",
+   "title": "Health \u0026 Environment Committee",
+   "date": "2027-03-04",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-03-04-health"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-parks-2027-03-1",
+   "body": "parks",
+   "title": "Parks \u0026 Cultural Affairs Committee",
+   "date": "2027-03-09",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-03-09-parks"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-licensing-2027-03-1",
+   "body": "licensing",
+   "title": "Licensing Committee",
+   "date": "2027-03-10",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M Conference Room",
+   "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-03-10-licensing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-youth-2027-03-1",
+   "body": "youth",
+   "title": "Youth \u0026 Education Committee",
+   "date": "2027-03-11",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-03-11-youth"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-executive-2027-03-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2027-03-15",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-03-15-executive-committee"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-general-2027-03-1",
+   "body": "general",
+   "title": "General Board Meeting",
+   "date": "2027-03-23",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-03-23-general-board"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-aging-2027-04-1",
+   "body": "aging",
+   "title": "Concerns of the Aging Committee",
+   "date": "2027-04-01",
+   "start": "10:30",
+   "end": "12:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-04-01-aging"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-housing-2027-04-1",
+   "body": "housing",
+   "title": "Housing \u0026 Human Services Committee",
+   "date": "2027-04-01",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-04-01-housing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-health-2027-04-1",
+   "body": "health",
+   "title": "Health \u0026 Environment Committee",
+   "date": "2027-04-01",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-04-01-health"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-traffic-2027-04-1",
+   "body": "traffic",
+   "title": "Traffic \u0026 Transportation Committee",
+   "date": "2027-04-05",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-04-05-traffic"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-business-2027-04-1",
+   "body": "business",
+   "title": "Business Development Committee",
+   "date": "2027-04-06",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-04-06-business"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-safety-2027-04-1",
+   "body": "safety",
+   "title": "Public Safety Committee",
+   "date": "2027-04-07",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-04-07-public-safety"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-land-2027-04-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2027-04-07",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-04-07-land-use"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-youth-2027-04-1",
+   "body": "youth",
+   "title": "Youth \u0026 Education Committee",
+   "date": "2027-04-08",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-04-08-youth"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-parks-2027-04-1",
+   "body": "parks",
+   "title": "Parks \u0026 Cultural Affairs Committee",
+   "date": "2027-04-13",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-04-13-parks"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-licensing-2027-04-1",
+   "body": "licensing",
+   "title": "Licensing Committee",
+   "date": "2027-04-14",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M Conference Room",
+   "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-04-14-licensing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-executive-2027-04-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2027-04-19",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-04-19-executive-committee"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-general-2027-04-1",
+   "body": "general",
+   "title": "General Board Meeting",
+   "date": "2027-04-27",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-04-27-general-board"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-traffic-2027-05-1",
+   "body": "traffic",
+   "title": "Traffic \u0026 Transportation Committee",
+   "date": "2027-05-03",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-05-03-traffic"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-business-2027-05-1",
+   "body": "business",
+   "title": "Business Development Committee",
+   "date": "2027-05-04",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-05-04-business"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-safety-2027-05-1",
+   "body": "safety",
+   "title": "Public Safety Committee",
+   "date": "2027-05-05",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-05-05-public-safety"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-land-2027-05-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2027-05-05",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-05-05-land-use"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-aging-2027-05-1",
+   "body": "aging",
+   "title": "Concerns of the Aging Committee",
+   "date": "2027-05-06",
+   "start": "10:30",
+   "end": "12:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-05-06-aging"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-housing-2027-05-1",
+   "body": "housing",
+   "title": "Housing \u0026 Human Services Committee",
+   "date": "2027-05-06",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-05-06-housing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-health-2027-05-1",
+   "body": "health",
+   "title": "Health \u0026 Environment Committee",
+   "date": "2027-05-06",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-05-06-health"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-parks-2027-05-1",
+   "body": "parks",
+   "title": "Parks \u0026 Cultural Affairs Committee",
+   "date": "2027-05-11",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-05-11-parks"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-licensing-2027-05-1",
+   "body": "licensing",
+   "title": "Licensing Committee",
+   "date": "2027-05-12",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M Conference Room",
+   "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-05-12-licensing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-youth-2027-05-1",
+   "body": "youth",
+   "title": "Youth \u0026 Education Committee",
+   "date": "2027-05-13",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-05-13-youth"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-executive-2027-05-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2027-05-17",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-05-17-executive-committee"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-general-2027-05-1",
+   "body": "general",
+   "title": "General Board Meeting",
+   "date": "2027-05-25",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-05-25-general-board"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-business-2027-06-1",
+   "body": "business",
+   "title": "Business Development Committee",
+   "date": "2027-06-01",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-06-01-business"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-safety-2027-06-1",
+   "body": "safety",
+   "title": "Public Safety Committee",
+   "date": "2027-06-02",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-06-02-public-safety"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-land-2027-06-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2027-06-02",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-06-02-land-use"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-aging-2027-06-1",
+   "body": "aging",
+   "title": "Concerns of the Aging Committee",
+   "date": "2027-06-03",
+   "start": "10:30",
+   "end": "12:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-06-03-aging"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-housing-2027-06-1",
+   "body": "housing",
+   "title": "Housing \u0026 Human Services Committee",
+   "date": "2027-06-03",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-06-03-housing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-health-2027-06-1",
+   "body": "health",
+   "title": "Health \u0026 Environment Committee",
+   "date": "2027-06-03",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-06-03-health"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-traffic-2027-06-1",
+   "body": "traffic",
+   "title": "Traffic \u0026 Transportation Committee",
+   "date": "2027-06-07",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-06-07-traffic"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-parks-2027-06-1",
+   "body": "parks",
+   "title": "Parks \u0026 Cultural Affairs Committee",
+   "date": "2027-06-08",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-06-08-parks"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-licensing-2027-06-1",
+   "body": "licensing",
+   "title": "Licensing Committee",
+   "date": "2027-06-09",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M Conference Room",
+   "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-06-09-licensing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-youth-2027-06-1",
+   "body": "youth",
+   "title": "Youth \u0026 Education Committee",
+   "date": "2027-06-10",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-06-10-youth"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-executive-2027-06-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2027-06-21",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-06-21-executive-committee"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-general-2027-06-1",
+   "body": "general",
+   "title": "General Board Meeting",
+   "date": "2027-06-22",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-06-22-general-board"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-safety-2027-09-1",
+   "body": "safety",
+   "title": "Public Safety Committee",
+   "date": "2027-09-01",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-09-01-public-safety"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-land-2027-09-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2027-09-01",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-09-01-land-use"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-aging-2027-09-1",
+   "body": "aging",
+   "title": "Concerns of the Aging Committee",
+   "date": "2027-09-02",
+   "start": "10:30",
+   "end": "12:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-09-02-aging"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-housing-2027-09-1",
+   "body": "housing",
+   "title": "Housing \u0026 Human Services Committee",
+   "date": "2027-09-02",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-09-02-housing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-health-2027-09-1",
+   "body": "health",
+   "title": "Health \u0026 Environment Committee",
+   "date": "2027-09-02",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-09-02-health"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-business-2027-09-1",
+   "body": "business",
+   "title": "Business Development Committee",
+   "date": "2027-09-07",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-09-07-business"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-licensing-2027-09-1",
+   "body": "licensing",
+   "title": "Licensing Committee",
+   "date": "2027-09-08",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M Conference Room",
+   "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-09-08-licensing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-youth-2027-09-1",
+   "body": "youth",
+   "title": "Youth \u0026 Education Committee",
+   "date": "2027-09-09",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-09-09-youth"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-parks-2027-09-1",
+   "body": "parks",
+   "title": "Parks \u0026 Cultural Affairs Committee",
+   "date": "2027-09-14",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-09-14-parks"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-traffic-2027-09-1",
+   "body": "traffic",
+   "title": "Traffic \u0026 Transportation Committee",
+   "date": "2027-09-14",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-09-14-traffic"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-executive-2027-09-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2027-09-20",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-09-20-executive-committee"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-general-2027-09-1",
+   "body": "general",
+   "title": "General Board Meeting",
+   "date": "2027-09-28",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-09-28-general-board"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-traffic-2027-10-1",
+   "body": "traffic",
+   "title": "Traffic \u0026 Transportation Committee",
+   "date": "2027-10-04",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-10-04-traffic"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-business-2027-10-1",
+   "body": "business",
+   "title": "Business Development Committee",
+   "date": "2027-10-05",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-10-05-business"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-safety-2027-10-1",
+   "body": "safety",
+   "title": "Public Safety Committee",
+   "date": "2027-10-06",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-10-06-public-safety"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-land-2027-10-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2027-10-06",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-10-06-land-use"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-aging-2027-10-1",
+   "body": "aging",
+   "title": "Concerns of the Aging Committee",
+   "date": "2027-10-07",
+   "start": "10:30",
+   "end": "12:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-10-07-aging"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-housing-2027-10-1",
+   "body": "housing",
+   "title": "Housing \u0026 Human Services Committee",
+   "date": "2027-10-07",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-10-07-housing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-health-2027-10-1",
+   "body": "health",
+   "title": "Health \u0026 Environment Committee",
+   "date": "2027-10-07",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-10-07-health"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-parks-2027-10-1",
+   "body": "parks",
+   "title": "Parks \u0026 Cultural Affairs Committee",
+   "date": "2027-10-12",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-10-12-parks"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-licensing-2027-10-1",
+   "body": "licensing",
+   "title": "Licensing Committee",
+   "date": "2027-10-13",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M Conference Room",
+   "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-10-13-licensing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-youth-2027-10-1",
+   "body": "youth",
+   "title": "Youth \u0026 Education Committee",
+   "date": "2027-10-14",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-10-14-youth"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-executive-2027-10-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2027-10-18",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-10-18-executive-committee"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-general-2027-10-1",
+   "body": "general",
+   "title": "General Board Meeting",
+   "date": "2027-10-26",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-10-26-general-board"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-traffic-2027-11-1",
+   "body": "traffic",
+   "title": "Traffic \u0026 Transportation Committee",
+   "date": "2027-11-01",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-11-01-traffic"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-business-2027-11-1",
+   "body": "business",
+   "title": "Business Development Committee",
+   "date": "2027-11-02",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-11-02-business"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-safety-2027-11-1",
+   "body": "safety",
+   "title": "Public Safety Committee",
+   "date": "2027-11-03",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-11-03-public-safety"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-land-2027-11-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2027-11-03",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-11-03-land-use"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-aging-2027-11-1",
+   "body": "aging",
+   "title": "Concerns of the Aging Committee",
+   "date": "2027-11-04",
+   "start": "10:30",
+   "end": "12:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-11-04-aging"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-housing-2027-11-1",
+   "body": "housing",
+   "title": "Housing \u0026 Human Services Committee",
+   "date": "2027-11-04",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-11-04-housing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-health-2027-11-1",
+   "body": "health",
+   "title": "Health \u0026 Environment Committee",
+   "date": "2027-11-04",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-11-04-health"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-parks-2027-11-1",
+   "body": "parks",
+   "title": "Parks \u0026 Cultural Affairs Committee",
+   "date": "2027-11-09",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-11-09-parks"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-licensing-2027-11-1",
+   "body": "licensing",
+   "title": "Licensing Committee",
+   "date": "2027-11-10",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M Conference Room",
+   "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-11-10-licensing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-youth-2027-11-1",
+   "body": "youth",
+   "title": "Youth \u0026 Education Committee",
+   "date": "2027-11-11",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-11-11-youth"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-executive-2027-11-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2027-11-15",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-11-15-executive-committee"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-general-2027-11-1",
+   "body": "general",
+   "title": "General Board Meeting",
+   "date": "2027-11-23",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-11-23-general-board"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-safety-2027-12-1",
+   "body": "safety",
+   "title": "Public Safety Committee",
+   "date": "2027-12-01",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-12-01-public-safety"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-land-2027-12-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2027-12-01",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-12-01-land-use"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-aging-2027-12-1",
+   "body": "aging",
+   "title": "Concerns of the Aging Committee",
+   "date": "2027-12-02",
+   "start": "10:30",
+   "end": "12:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-12-02-aging"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-housing-2027-12-1",
+   "body": "housing",
+   "title": "Housing \u0026 Human Services Committee",
+   "date": "2027-12-02",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-12-02-housing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-health-2027-12-1",
+   "body": "health",
+   "title": "Health \u0026 Environment Committee",
+   "date": "2027-12-02",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-12-02-health"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-traffic-2027-12-1",
+   "body": "traffic",
+   "title": "Traffic \u0026 Transportation Committee",
+   "date": "2027-12-06",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-12-06-traffic"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-business-2027-12-1",
+   "body": "business",
+   "title": "Business Development Committee",
+   "date": "2027-12-07",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-12-07-business"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-licensing-2027-12-1",
+   "body": "licensing",
+   "title": "Licensing Committee",
+   "date": "2027-12-08",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M Conference Room",
+   "address": "530 West 166th Street, Suite 6B, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-12-08-licensing"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-youth-2027-12-1",
+   "body": "youth",
+   "title": "Youth \u0026 Education Committee",
+   "date": "2027-12-09",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-12-09-youth"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-parks-2027-12-1",
+   "body": "parks",
+   "title": "Parks \u0026 Cultural Affairs Committee",
+   "date": "2027-12-14",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-12-14-parks"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-executive-2027-12-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2027-12-20",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-12-20-executive-committee"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-12-general-2027-12-1",
+   "body": "general",
+   "title": "General Board Meeting",
+   "date": "2027-12-28",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "CB12M District Office",
+   "address": "530 West 166th Street, 6th Floor, New York, NY 10032",
+   "status": "confirmed",
+   "sources": [
+    "https://cb12m.org/en/calendar/2027-12-28-general-board"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  }
+ ]
+}

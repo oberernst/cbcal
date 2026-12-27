@@ -1,0 +1,377 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/assets/brooklyncb18/js/calendar-events.js": {
+   "source": "events",
+   "read": "2026-12-26",
+   "seen": [
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page",
+     "body": "board",
+     "month": "2027-06",
+     "date": "2027-06-16",
+     "start": "19:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page",
+     "body": "board",
+     "month": "2027-05",
+     "date": "2027-05-19",
+     "start": "19:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page",
+     "body": "board",
+     "month": "2027-04",
+     "date": "2027-04-14",
+     "start": "19:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page",
+     "body": "board",
+     "month": "2027-03",
+     "date": "2027-03-17",
+     "start": "19:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page",
+     "body": "board",
+     "month": "2027-02",
+     "date": "2027-02-24",
+     "start": "19:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-20",
+     "start": "19:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page",
+     "body": "sla",
+     "month": "2026-12",
+     "date": "2026-12-14",
+     "start": "18:30",
+     "location": "Brooklyn CB18 Office",
+     "address": "1097 Bergen Avenue, Brooklyn, NY 11234",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page",
+     "body": "planning",
+     "month": "2026-12",
+     "date": "2026-12-14",
+     "start": "18:45",
+     "location": "Brooklyn CB18 Office",
+     "address": "1097 Bergen Avenue, Brooklyn, NY 11234",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-16",
+     "start": "19:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page",
+     "body": "bylaws",
+     "month": "2026-11",
+     "date": "2026-11-10",
+     "start": "18:15",
+     "location": "Brooklyn CB18 Office",
+     "address": "1097 Bergen Avenue, Brooklyn, NY 11234",
+     "note": "Posted as “AD HOC Bylaws \u0026 Policies Committee Meeting (Members Only)”",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page",
+     "body": "sla",
+     "month": "2026-11",
+     "date": "2026-11-16",
+     "start": "18:30",
+     "location": "Brooklyn CB18 Office",
+     "address": "1097 Bergen Avenue, Brooklyn, NY 11234",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page",
+     "body": "parks",
+     "month": "2026-11",
+     "date": "2026-11-16",
+     "start": "16:00",
+     "location": "Aviator/Floyd Bennett Field, Brooklyn, NY 11234",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page",
+     "body": "landmarks",
+     "month": "2026-11",
+     "date": "2026-11-16",
+     "start": "19:00",
+     "location": "Brooklyn CB18 Office",
+     "address": "1097 Bergen Avenue, Brooklyn, NY 11234",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page",
+     "body": "board",
+     "month": "2026-11",
+     "date": "2026-11-18",
+     "start": "19:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "brooklyn-18-bylaws-2026-11-1",
+   "body": "bylaws",
+   "title": "Bylaws \u0026 Policies Committee",
+   "date": "2026-11-10",
+   "start": "18:15",
+   "location": "Brooklyn CB18 Office",
+   "address": "1097 Bergen Avenue, Brooklyn, NY 11234",
+   "note": "Posted as “AD HOC Bylaws \u0026 Policies Committee Meeting (Members Only)”",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-18-parks-2026-11-1",
+   "body": "parks",
+   "title": "Parks Committee",
+   "date": "2026-11-16",
+   "start": "16:00",
+   "location": "Aviator/Floyd Bennett Field, Brooklyn, NY 11234",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-18-sla-2026-11-1",
+   "body": "sla",
+   "title": "SLA \u0026 Cannabis Committee",
+   "date": "2026-11-16",
+   "start": "18:30",
+   "location": "Brooklyn CB18 Office",
+   "address": "1097 Bergen Avenue, Brooklyn, NY 11234",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-18-landmarks-2026-11-1",
+   "body": "landmarks",
+   "title": "Landmarks \u0026 Street Co-Naming Committee",
+   "date": "2026-11-16",
+   "start": "19:00",
+   "location": "Brooklyn CB18 Office",
+   "address": "1097 Bergen Avenue, Brooklyn, NY 11234",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-18-board-2026-11-1",
+   "body": "board",
+   "title": "Monthly Board Meeting",
+   "date": "2026-11-18",
+   "start": "19:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-18-sla-2026-12-1",
+   "body": "sla",
+   "title": "SLA \u0026 Cannabis Committee",
+   "date": "2026-12-14",
+   "start": "18:30",
+   "location": "Brooklyn CB18 Office",
+   "address": "1097 Bergen Avenue, Brooklyn, NY 11234",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-18-planning-2026-12-1",
+   "body": "planning",
+   "title": "Planning \u0026 Zoning Committee",
+   "date": "2026-12-14",
+   "start": "18:45",
+   "location": "Brooklyn CB18 Office",
+   "address": "1097 Bergen Avenue, Brooklyn, NY 11234",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-18-board-2026-12-1",
+   "body": "board",
+   "title": "Monthly Board Meeting",
+   "date": "2026-12-16",
+   "start": "19:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-18-board-2027-01-1",
+   "body": "board",
+   "title": "Monthly Board Meeting",
+   "date": "2027-01-20",
+   "start": "19:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-18-board-2027-02-1",
+   "body": "board",
+   "title": "Monthly Board Meeting",
+   "date": "2027-02-24",
+   "start": "19:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-18-board-2027-03-1",
+   "body": "board",
+   "title": "Monthly Board Meeting",
+   "date": "2027-03-17",
+   "start": "19:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-18-board-2027-04-1",
+   "body": "board",
+   "title": "Monthly Board Meeting",
+   "date": "2027-04-14",
+   "start": "19:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-18-board-2027-05-1",
+   "body": "board",
+   "title": "Monthly Board Meeting",
+   "date": "2027-05-19",
+   "start": "19:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-18-board-2027-06-1",
+   "body": "board",
+   "title": "Monthly Board Meeting",
+   "date": "2027-06-16",
+   "start": "19:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  }
+ ]
+}

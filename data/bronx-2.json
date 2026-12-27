@@ -1,0 +1,351 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/assets/bronxcb2/js/calendar-events.js": {
+   "source": "events",
+   "read": "2026-12-26",
+   "seen": [
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page",
+     "body": "health",
+     "month": "2027-01",
+     "date": "2027-01-05",
+     "start": "18:00",
+     "location": "Bronx CB2 Office",
+     "address": "1029 East 163rd Street, Suite 202, Bronx, NY 10459",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page",
+     "body": "events",
+     "month": "2027-01",
+     "date": "2027-01-06",
+     "start": "12:00",
+     "location": "Bronx CB2 Office",
+     "address": "1029 East 163rd Street, Suite 202, Bronx, NY 10459",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page",
+     "body": "housing",
+     "month": "2027-01",
+     "date": "2027-01-06",
+     "start": "18:00",
+     "location": "Bronx CB2 Office",
+     "address": "1029 East 163rd Street, Suite 202, Bronx, NY 10459",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page",
+     "body": "licensing",
+     "month": "2027-01",
+     "date": "2027-01-12",
+     "start": "18:00",
+     "location": "Bronx CB2 Office",
+     "address": "1029 East 163rd Street, Suite 202, Bronx, NY 10459",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page",
+     "body": "economic",
+     "month": "2027-01",
+     "date": "2027-01-13",
+     "start": "18:00",
+     "location": "Bronx CB2 Office",
+     "address": "1029 East 163rd Street, Suite 202, Bronx, NY 10459",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page",
+     "body": "youth",
+     "month": "2027-01",
+     "date": "2027-01-13",
+     "start": "18:00",
+     "location": "PS 333",
+     "address": "888 Rev. James A. Polite Avenue, Bronx, NY 10459",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-27",
+     "start": "18:00",
+     "location": "Open Arms",
+     "address": "858 Westchester Avenue, Bronx, NY 10459",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page",
+     "body": "events",
+     "month": "2026-12",
+     "date": "2026-12-02",
+     "start": "12:00",
+     "location": "Bronx CB2 Office",
+     "address": "1029 East 163rd Street, Suite 202, Bronx, NY 10459",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page",
+     "body": "housing",
+     "month": "2026-12",
+     "date": "2026-12-02",
+     "start": "18:00",
+     "location": "Bronx CB2 Office",
+     "address": "1029 East 163rd Street, Suite 202, Bronx, NY 10459",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page",
+     "body": "licensing",
+     "month": "2026-12",
+     "date": "2026-12-08",
+     "start": "18:00",
+     "location": "Bronx CB2 Office",
+     "address": "1029 East 163rd Street, Suite 202, Bronx, NY 10459",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page",
+     "body": "economic",
+     "month": "2026-12",
+     "date": "2026-12-09",
+     "start": "18:00",
+     "location": "Bronx CB2 Office",
+     "address": "1029 East 163rd Street, Suite 202, Bronx, NY 10459",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page",
+     "body": "youth",
+     "month": "2026-12",
+     "date": "2026-12-10",
+     "start": "18:00",
+     "location": "Bronx CB2 Office",
+     "address": "1029 East 163rd Street, Suite 202, Bronx, NY 10459",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-16",
+     "start": "18:00",
+     "location": "Casita Maria",
+     "address": "928 Simpson Street, Bronx, NY 10459",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "bronx-2-events-2026-12-1",
+   "body": "events",
+   "title": "Special Events \u0026 Public Relations Committee",
+   "date": "2026-12-02",
+   "start": "12:00",
+   "location": "Bronx CB2 Office",
+   "address": "1029 East 163rd Street, Suite 202, Bronx, NY 10459",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "bronx-2-housing-2026-12-1",
+   "body": "housing",
+   "title": "Housing \u0026 Land Use Committee",
+   "date": "2026-12-02",
+   "start": "18:00",
+   "location": "Bronx CB2 Office",
+   "address": "1029 East 163rd Street, Suite 202, Bronx, NY 10459",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "bronx-2-licensing-2026-12-1",
+   "body": "licensing",
+   "title": "Franchise, Licensing \u0026 Permits Committee",
+   "date": "2026-12-08",
+   "start": "18:00",
+   "location": "Bronx CB2 Office",
+   "address": "1029 East 163rd Street, Suite 202, Bronx, NY 10459",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "bronx-2-economic-2026-12-1",
+   "body": "economic",
+   "title": "Economic Development \u0026 Municipal Services Committee",
+   "date": "2026-12-09",
+   "start": "18:00",
+   "location": "Bronx CB2 Office",
+   "address": "1029 East 163rd Street, Suite 202, Bronx, NY 10459",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "bronx-2-youth-2026-12-1",
+   "body": "youth",
+   "title": "Youth \u0026 Education Committee",
+   "date": "2026-12-10",
+   "start": "18:00",
+   "location": "Bronx CB2 Office",
+   "address": "1029 East 163rd Street, Suite 202, Bronx, NY 10459",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "bronx-2-board-2026-12-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2026-12-16",
+   "start": "18:00",
+   "location": "Casita Maria",
+   "address": "928 Simpson Street, Bronx, NY 10459",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "bronx-2-health-2027-01-1",
+   "body": "health",
+   "title": "Health \u0026 Human Services Committee",
+   "date": "2027-01-05",
+   "start": "18:00",
+   "location": "Bronx CB2 Office",
+   "address": "1029 East 163rd Street, Suite 202, Bronx, NY 10459",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "bronx-2-events-2027-01-1",
+   "body": "events",
+   "title": "Special Events \u0026 Public Relations Committee",
+   "date": "2027-01-06",
+   "start": "12:00",
+   "location": "Bronx CB2 Office",
+   "address": "1029 East 163rd Street, Suite 202, Bronx, NY 10459",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "bronx-2-housing-2027-01-1",
+   "body": "housing",
+   "title": "Housing \u0026 Land Use Committee",
+   "date": "2027-01-06",
+   "start": "18:00",
+   "location": "Bronx CB2 Office",
+   "address": "1029 East 163rd Street, Suite 202, Bronx, NY 10459",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "bronx-2-licensing-2027-01-1",
+   "body": "licensing",
+   "title": "Franchise, Licensing \u0026 Permits Committee",
+   "date": "2027-01-12",
+   "start": "18:00",
+   "location": "Bronx CB2 Office",
+   "address": "1029 East 163rd Street, Suite 202, Bronx, NY 10459",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "bronx-2-economic-2027-01-1",
+   "body": "economic",
+   "title": "Economic Development \u0026 Municipal Services Committee",
+   "date": "2027-01-13",
+   "start": "18:00",
+   "location": "Bronx CB2 Office",
+   "address": "1029 East 163rd Street, Suite 202, Bronx, NY 10459",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "bronx-2-youth-2027-01-1",
+   "body": "youth",
+   "title": "Youth \u0026 Education Committee",
+   "date": "2027-01-13",
+   "start": "18:00",
+   "location": "PS 333",
+   "address": "888 Rev. James A. Polite Avenue, Bronx, NY 10459",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "bronx-2-board-2027-01-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-01-27",
+   "start": "18:00",
+   "location": "Open Arms",
+   "address": "858 Westchester Avenue, Bronx, NY 10459",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  }
+ ]
+}

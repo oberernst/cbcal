@@ -1,0 +1,3506 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://cb8m.com/data/meetings.json": {
+   "source": "meetings",
+   "read": "2026-12-26",
+   "seen": [
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E129",
+     "body": "roosevelt",
+     "month": "2026-11",
+     "date": "2026-11-02",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E131",
+     "body": "transportation",
+     "month": "2026-11",
+     "date": "2026-11-04",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E132",
+     "body": "land",
+     "month": "2026-11",
+     "date": "2026-11-09",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "The Mezzanine, Northeastern University",
+     "address": "221 East 71st Street, New York, NY 10021",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E133",
+     "body": "street",
+     "month": "2026-11",
+     "date": "2026-11-10",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E135",
+     "body": "parks",
+     "month": "2026-11",
+     "date": "2026-11-12",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E136",
+     "body": "landmarks",
+     "month": "2026-11",
+     "date": "2026-11-16",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E335",
+     "body": "other",
+     "month": "2026-11",
+     "date": "2026-11-17",
+     "start": "16:00",
+     "end": "18:00",
+     "title": "Executive Committee",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E138",
+     "body": "board",
+     "month": "2026-11",
+     "date": "2026-11-18",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "The Mezzanine, Northeastern University",
+     "address": "221 East 71st Street, New York, NY 10021",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E140",
+     "body": "justice",
+     "month": "2026-11",
+     "date": "2026-11-23",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E142",
+     "body": "zoning",
+     "month": "2026-11",
+     "date": "2026-11-24",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E334",
+     "body": "other",
+     "month": "2026-11",
+     "date": "2026-11-30",
+     "start": "18:30",
+     "end": "19:00",
+     "title": "Rules \u0026 By-Laws Committee",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E144",
+     "body": "street",
+     "month": "2026-12",
+     "date": "2026-12-01",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E145",
+     "body": "transportation",
+     "month": "2026-12",
+     "date": "2026-12-02",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E332",
+     "body": "veterans",
+     "month": "2026-12",
+     "date": "2026-12-08",
+     "start": "18:00",
+     "end": "20:30",
+     "location": "The Mezzanine, Northeastern University",
+     "address": "221 East 71st Street, New York, NY 10021",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E148",
+     "body": "land",
+     "month": "2026-12",
+     "date": "2026-12-09",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "The Mezzanine, Northeastern University",
+     "address": "221 East 71st Street, New York, NY 10021",
+     "status": "cancelled"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E150",
+     "body": "landmarks",
+     "month": "2026-12",
+     "date": "2026-12-14",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "cancelled"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E151",
+     "body": "zoning",
+     "month": "2026-12",
+     "date": "2026-12-15",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E152",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-16",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "The Mezzanine, Northeastern University",
+     "address": "221 East 71st Street, New York, NY 10021",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E153",
+     "body": "sanitation",
+     "month": "2026-12",
+     "date": "2026-12-17",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E156",
+     "body": "roosevelt",
+     "month": "2027-01",
+     "date": "2027-01-06",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "cancelled"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E157",
+     "body": "street",
+     "month": "2027-01",
+     "date": "2027-01-05",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E158",
+     "body": "transportation",
+     "month": "2027-01",
+     "date": "2027-01-04",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E159",
+     "body": "landmarks",
+     "month": "2027-01",
+     "date": "2027-01-11",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E160",
+     "body": "land",
+     "month": "2027-01",
+     "date": "2027-01-13",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "The Mezzanine, Northeastern University",
+     "address": "221 East 71st Street, New York, NY 10021",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E161",
+     "body": "parks",
+     "month": "2027-01",
+     "date": "2027-01-14",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E162",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-20",
+     "start": "18:30",
+     "end": "21:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E163",
+     "body": "health",
+     "month": "2027-01",
+     "date": "2027-01-21",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "The Mezzanine, Northeastern University",
+     "address": "221 East 71st Street, New York, NY 10021",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E164",
+     "body": "justice",
+     "month": "2027-01",
+     "date": "2027-01-25",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E165",
+     "body": "zoning",
+     "month": "2027-01",
+     "date": "2027-01-26",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E166",
+     "body": "budget",
+     "month": "2027-01",
+     "date": "2027-01-28",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E167",
+     "body": "roosevelt",
+     "month": "2027-02",
+     "date": "2027-02-01",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E168",
+     "body": "street",
+     "month": "2027-02",
+     "date": "2027-02-02",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E169",
+     "body": "transportation",
+     "month": "2027-02",
+     "date": "2027-02-03",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E184",
+     "body": "youth",
+     "month": "2027-02",
+     "date": "2027-02-04",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E170",
+     "body": "landmarks",
+     "month": "2027-02",
+     "date": "2027-02-08",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E171",
+     "body": "land",
+     "month": "2027-02",
+     "date": "2027-02-10",
+     "start": "18:30",
+     "end": "20:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E172",
+     "body": "parks",
+     "month": "2027-02",
+     "date": "2027-02-11",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E173",
+     "body": "board",
+     "month": "2027-02",
+     "date": "2027-02-17",
+     "start": "18:30",
+     "end": "21:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E174",
+     "body": "sanitation",
+     "month": "2027-02",
+     "date": "2027-02-18",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E175",
+     "body": "zoning",
+     "month": "2027-02",
+     "date": "2027-02-23",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E176",
+     "body": "business",
+     "month": "2027-02",
+     "date": "2027-02-24",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E177",
+     "body": "roosevelt",
+     "month": "2027-03",
+     "date": "2027-03-01",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E178",
+     "body": "street",
+     "month": "2027-03",
+     "date": "2027-03-02",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E179",
+     "body": "transportation",
+     "month": "2027-03",
+     "date": "2027-03-03",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E180",
+     "body": "women",
+     "month": "2027-03",
+     "date": "2027-03-04",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E181",
+     "body": "landmarks",
+     "month": "2027-03",
+     "date": "2027-03-08",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E182",
+     "body": "parks",
+     "month": "2027-03",
+     "date": "2027-03-11",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E183",
+     "body": "board",
+     "month": "2027-03",
+     "date": "2027-03-17",
+     "start": "18:30",
+     "end": "21:30",
+     "note": "Posted as “Full Board and Land Use Committee”",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E185",
+     "body": "zoning",
+     "month": "2027-03",
+     "date": "2027-03-24",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E186",
+     "body": "roosevelt",
+     "month": "2027-04",
+     "date": "2027-04-05",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E187",
+     "body": "street",
+     "month": "2027-04",
+     "date": "2027-04-06",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E188",
+     "body": "transportation",
+     "month": "2027-04",
+     "date": "2027-04-07",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E189",
+     "body": "parks",
+     "month": "2027-04",
+     "date": "2027-04-08",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E190",
+     "body": "landmarks",
+     "month": "2027-04",
+     "date": "2027-04-12",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E191",
+     "body": "board",
+     "month": "2027-04",
+     "date": "2027-04-14",
+     "start": "18:30",
+     "end": "21:30",
+     "note": "Posted as “Full Board and Land Use Committee”",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E192",
+     "body": "health",
+     "month": "2027-04",
+     "date": "2027-04-15",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E193",
+     "body": "justice",
+     "month": "2027-04",
+     "date": "2027-04-19",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E215",
+     "body": "youth",
+     "month": "2027-04",
+     "date": "2027-04-20",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E194",
+     "body": "zoning",
+     "month": "2027-04",
+     "date": "2027-04-26",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E195",
+     "body": "roosevelt",
+     "month": "2027-05",
+     "date": "2027-05-03",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E196",
+     "body": "street",
+     "month": "2027-05",
+     "date": "2027-05-04",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E197",
+     "body": "transportation",
+     "month": "2027-05",
+     "date": "2027-05-05",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E198",
+     "body": "landmarks",
+     "month": "2027-05",
+     "date": "2027-05-10",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E199",
+     "body": "land",
+     "month": "2027-05",
+     "date": "2027-05-12",
+     "start": "18:30",
+     "end": "20:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E200",
+     "body": "parks",
+     "month": "2027-05",
+     "date": "2027-05-13",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E201",
+     "body": "board",
+     "month": "2027-05",
+     "date": "2027-05-19",
+     "start": "18:30",
+     "end": "21:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E202",
+     "body": "sanitation",
+     "month": "2027-05",
+     "date": "2027-05-20",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E203",
+     "body": "budget",
+     "month": "2027-05",
+     "date": "2027-05-24",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E204",
+     "body": "zoning",
+     "month": "2027-05",
+     "date": "2027-05-25",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E205",
+     "body": "business",
+     "month": "2027-05",
+     "date": "2027-05-27",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E206",
+     "body": "street",
+     "month": "2027-06",
+     "date": "2027-06-01",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E207",
+     "body": "transportation",
+     "month": "2027-06",
+     "date": "2027-06-02",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E208",
+     "body": "roosevelt",
+     "month": "2027-06",
+     "date": "2027-06-07",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E209",
+     "body": "parks",
+     "month": "2027-06",
+     "date": "2027-06-08",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E210",
+     "body": "land",
+     "month": "2027-06",
+     "date": "2027-06-09",
+     "start": "18:30",
+     "end": "20:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E211",
+     "body": "landmarks",
+     "month": "2027-06",
+     "date": "2027-06-14",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E212",
+     "body": "board",
+     "month": "2027-06",
+     "date": "2027-06-16",
+     "start": "18:30",
+     "end": "21:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E213",
+     "body": "women",
+     "month": "2027-06",
+     "date": "2027-06-17",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E214",
+     "body": "zoning",
+     "month": "2027-06",
+     "date": "2027-06-22",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E216",
+     "body": "roosevelt",
+     "month": "2027-07",
+     "date": "2027-07-01",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E217",
+     "body": "street",
+     "month": "2027-07",
+     "date": "2027-07-06",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E218",
+     "body": "transportation",
+     "month": "2027-07",
+     "date": "2027-07-07",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E219",
+     "body": "parks",
+     "month": "2027-07",
+     "date": "2027-07-08",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E220",
+     "body": "landmarks",
+     "month": "2027-07",
+     "date": "2027-07-12",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E221",
+     "body": "land",
+     "month": "2027-07",
+     "date": "2027-07-14",
+     "start": "18:30",
+     "end": "20:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E222",
+     "body": "health",
+     "month": "2027-07",
+     "date": "2027-07-15",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E223",
+     "body": "justice",
+     "month": "2027-07",
+     "date": "2027-07-19",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E224",
+     "body": "board",
+     "month": "2027-07",
+     "date": "2027-07-21",
+     "start": "18:30",
+     "end": "21:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E225",
+     "body": "sanitation",
+     "month": "2027-07",
+     "date": "2027-07-22",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E226",
+     "body": "zoning",
+     "month": "2027-07",
+     "date": "2027-07-27",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E227",
+     "body": "business",
+     "month": "2027-07",
+     "date": "2027-07-29",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E228",
+     "body": "street",
+     "month": "2027-08",
+     "date": "2027-08-03",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E229",
+     "body": "transportation",
+     "month": "2027-09",
+     "date": "2027-09-01",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E230",
+     "body": "roosevelt",
+     "month": "2027-09",
+     "date": "2027-09-02",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E231",
+     "body": "street",
+     "month": "2027-09",
+     "date": "2027-09-07",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E232",
+     "body": "land",
+     "month": "2027-09",
+     "date": "2027-09-08",
+     "start": "18:30",
+     "end": "20:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E233",
+     "body": "parks",
+     "month": "2027-09",
+     "date": "2027-09-09",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E234",
+     "body": "landmarks",
+     "month": "2027-09",
+     "date": "2027-09-13",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E235",
+     "body": "board",
+     "month": "2027-09",
+     "date": "2027-09-15",
+     "start": "18:30",
+     "end": "21:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E236",
+     "body": "women",
+     "month": "2027-09",
+     "date": "2027-09-16",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E237",
+     "body": "budget",
+     "month": "2027-09",
+     "date": "2027-09-21",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E238",
+     "body": "youth",
+     "month": "2027-09",
+     "date": "2027-09-23",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E239",
+     "body": "zoning",
+     "month": "2027-09",
+     "date": "2027-09-28",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E240",
+     "body": "roosevelt",
+     "month": "2027-10",
+     "date": "2027-10-04",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E241",
+     "body": "street",
+     "month": "2027-10",
+     "date": "2027-10-05",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E242",
+     "body": "transportation",
+     "month": "2027-10",
+     "date": "2027-10-06",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E243",
+     "body": "budget",
+     "month": "2027-10",
+     "date": "2027-10-07",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E244",
+     "body": "landmarks",
+     "month": "2027-10",
+     "date": "2027-10-12",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E245",
+     "body": "land",
+     "month": "2027-10",
+     "date": "2027-10-13",
+     "start": "18:30",
+     "end": "20:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E246",
+     "body": "parks",
+     "month": "2027-10",
+     "date": "2027-10-14",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E247",
+     "body": "board",
+     "month": "2027-10",
+     "date": "2027-10-20",
+     "start": "18:30",
+     "end": "21:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E248",
+     "body": "health",
+     "month": "2027-10",
+     "date": "2027-10-21",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E249",
+     "body": "justice",
+     "month": "2027-10",
+     "date": "2027-10-25",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E250",
+     "body": "zoning",
+     "month": "2027-10",
+     "date": "2027-10-26",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E251",
+     "body": "business",
+     "month": "2027-10",
+     "date": "2027-10-28",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E252",
+     "body": "roosevelt",
+     "month": "2027-11",
+     "date": "2027-11-01",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E253",
+     "body": "transportation",
+     "month": "2027-11",
+     "date": "2027-11-03",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E254",
+     "body": "sanitation",
+     "month": "2027-11",
+     "date": "2027-11-04",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E255",
+     "body": "landmarks",
+     "month": "2027-11",
+     "date": "2027-11-08",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E256",
+     "body": "street",
+     "month": "2027-11",
+     "date": "2027-11-09",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E257",
+     "body": "land",
+     "month": "2027-11",
+     "date": "2027-11-10",
+     "start": "18:30",
+     "end": "20:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E258",
+     "body": "board",
+     "month": "2027-11",
+     "date": "2027-11-17",
+     "start": "18:30",
+     "end": "21:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E259",
+     "body": "parks",
+     "month": "2027-11",
+     "date": "2027-11-18",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E260",
+     "body": "zoning",
+     "month": "2027-11",
+     "date": "2027-11-23",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E261",
+     "body": "transportation",
+     "month": "2027-12",
+     "date": "2027-12-01",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E262",
+     "body": "women",
+     "month": "2027-12",
+     "date": "2027-12-02",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E263",
+     "body": "roosevelt",
+     "month": "2027-12",
+     "date": "2027-12-06",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E264",
+     "body": "street",
+     "month": "2027-12",
+     "date": "2027-12-07",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E265",
+     "body": "land",
+     "month": "2027-12",
+     "date": "2027-12-08",
+     "start": "18:30",
+     "end": "20:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E266",
+     "body": "parks",
+     "month": "2027-12",
+     "date": "2027-12-09",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E267",
+     "body": "landmarks",
+     "month": "2027-12",
+     "date": "2027-12-13",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E268",
+     "body": "board",
+     "month": "2027-12",
+     "date": "2027-12-15",
+     "start": "18:30",
+     "end": "21:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E269",
+     "body": "youth",
+     "month": "2027-12",
+     "date": "2027-12-16",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E270",
+     "body": "zoning",
+     "month": "2027-12",
+     "date": "2027-12-14",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "meetings",
+     "url": "https://cb8m.com/mtg/E336",
+     "body": "other",
+     "month": "2027-01",
+     "date": "2027-01-12",
+     "start": "18:30",
+     "end": "20:30",
+     "title": "Voting Reform and Charter Revision Task Force",
+     "location": "Online",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "manhattan-8-roosevelt-2026-11-1",
+   "body": "roosevelt",
+   "title": "Roosevelt Island Committee",
+   "date": "2026-11-02",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E129"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-transportation-2026-11-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2026-11-04",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E131"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-land-2026-11-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2026-11-09",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "The Mezzanine, Northeastern University",
+   "address": "221 East 71st Street, New York, NY 10021",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E132"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-street-2026-11-1",
+   "body": "street",
+   "title": "Street Life Committee",
+   "date": "2026-11-10",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E133"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-parks-2026-11-1",
+   "body": "parks",
+   "title": "Parks \u0026 Waterfront Committee",
+   "date": "2026-11-12",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E135"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-landmarks-2026-11-1",
+   "body": "landmarks",
+   "title": "Landmarks Committee",
+   "date": "2026-11-16",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E136"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-other-2026-11-1",
+   "body": "other",
+   "title": "Executive Committee",
+   "date": "2026-11-17",
+   "start": "16:00",
+   "end": "18:00",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E335"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-board-2026-11-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2026-11-18",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "The Mezzanine, Northeastern University",
+   "address": "221 East 71st Street, New York, NY 10021",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E138"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-justice-2026-11-1",
+   "body": "justice",
+   "title": "Social Justice Committee",
+   "date": "2026-11-23",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E140"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-zoning-2026-11-1",
+   "body": "zoning",
+   "title": "Zoning, Development \u0026 Housing Committee",
+   "date": "2026-11-24",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E142"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-other-2026-11-2",
+   "body": "other",
+   "title": "Rules \u0026 By-Laws Committee",
+   "date": "2026-11-30",
+   "start": "18:30",
+   "end": "19:00",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E334"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-street-2026-12-1",
+   "body": "street",
+   "title": "Street Life Committee",
+   "date": "2026-12-01",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E144"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-transportation-2026-12-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2026-12-02",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E145"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-veterans-2026-12-1",
+   "body": "veterans",
+   "title": "Veterans Committee",
+   "date": "2026-12-08",
+   "start": "18:00",
+   "end": "20:30",
+   "location": "The Mezzanine, Northeastern University",
+   "address": "221 East 71st Street, New York, NY 10021",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E332"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-land-2026-12-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2026-12-09",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "The Mezzanine, Northeastern University",
+   "address": "221 East 71st Street, New York, NY 10021",
+   "status": "cancelled",
+   "sources": [
+    "https://cb8m.com/mtg/E148"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-landmarks-2026-12-1",
+   "body": "landmarks",
+   "title": "Landmarks Committee",
+   "date": "2026-12-14",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "cancelled",
+   "sources": [
+    "https://cb8m.com/mtg/E150"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-zoning-2026-12-1",
+   "body": "zoning",
+   "title": "Zoning, Development \u0026 Housing Committee",
+   "date": "2026-12-15",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E151"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-board-2026-12-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2026-12-16",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "The Mezzanine, Northeastern University",
+   "address": "221 East 71st Street, New York, NY 10021",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E152"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-sanitation-2026-12-1",
+   "body": "sanitation",
+   "title": "Sanitation \u0026 Environment Committee",
+   "date": "2026-12-17",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E153"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-transportation-2027-01-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2027-01-04",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E158"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-street-2027-01-1",
+   "body": "street",
+   "title": "Street Life Committee",
+   "date": "2027-01-05",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E157"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-roosevelt-2027-01-1",
+   "body": "roosevelt",
+   "title": "Roosevelt Island Committee",
+   "date": "2027-01-06",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "cancelled",
+   "sources": [
+    "https://cb8m.com/mtg/E156"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-landmarks-2027-01-1",
+   "body": "landmarks",
+   "title": "Landmarks Committee",
+   "date": "2027-01-11",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E159"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-other-2027-01-1",
+   "body": "other",
+   "title": "Voting Reform and Charter Revision Task Force",
+   "date": "2027-01-12",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E336"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-land-2027-01-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2027-01-13",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "The Mezzanine, Northeastern University",
+   "address": "221 East 71st Street, New York, NY 10021",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E160"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-parks-2027-01-1",
+   "body": "parks",
+   "title": "Parks \u0026 Waterfront Committee",
+   "date": "2027-01-14",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E161"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-board-2027-01-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-01-20",
+   "start": "18:30",
+   "end": "21:30",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E162"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-health-2027-01-1",
+   "body": "health",
+   "title": "Health, Seniors \u0026 Social Services Committee",
+   "date": "2027-01-21",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "The Mezzanine, Northeastern University",
+   "address": "221 East 71st Street, New York, NY 10021",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E163"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-justice-2027-01-1",
+   "body": "justice",
+   "title": "Social Justice Committee",
+   "date": "2027-01-25",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E164"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-zoning-2027-01-1",
+   "body": "zoning",
+   "title": "Zoning, Development \u0026 Housing Committee",
+   "date": "2027-01-26",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E165"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-budget-2027-01-1",
+   "body": "budget",
+   "title": "Budget Committee",
+   "date": "2027-01-28",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E166"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-roosevelt-2027-02-1",
+   "body": "roosevelt",
+   "title": "Roosevelt Island Committee",
+   "date": "2027-02-01",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E167"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-street-2027-02-1",
+   "body": "street",
+   "title": "Street Life Committee",
+   "date": "2027-02-02",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E168"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-transportation-2027-02-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2027-02-03",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E169"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-youth-2027-02-1",
+   "body": "youth",
+   "title": "Youth, Education \u0026 Libraries Committee",
+   "date": "2027-02-04",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E184"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-landmarks-2027-02-1",
+   "body": "landmarks",
+   "title": "Landmarks Committee",
+   "date": "2027-02-08",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E170"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-land-2027-02-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2027-02-10",
+   "start": "18:30",
+   "end": "20:30",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E171"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-parks-2027-02-1",
+   "body": "parks",
+   "title": "Parks \u0026 Waterfront Committee",
+   "date": "2027-02-11",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E172"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-board-2027-02-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-02-17",
+   "start": "18:30",
+   "end": "21:30",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E173"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-sanitation-2027-02-1",
+   "body": "sanitation",
+   "title": "Sanitation \u0026 Environment Committee",
+   "date": "2027-02-18",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E174"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-zoning-2027-02-1",
+   "body": "zoning",
+   "title": "Zoning, Development \u0026 Housing Committee",
+   "date": "2027-02-23",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E175"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-business-2027-02-1",
+   "body": "business",
+   "title": "Small Business Committee",
+   "date": "2027-02-24",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E176"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-roosevelt-2027-03-1",
+   "body": "roosevelt",
+   "title": "Roosevelt Island Committee",
+   "date": "2027-03-01",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E177"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-street-2027-03-1",
+   "body": "street",
+   "title": "Street Life Committee",
+   "date": "2027-03-02",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E178"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-transportation-2027-03-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2027-03-03",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E179"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-women-2027-03-1",
+   "body": "women",
+   "title": "Women \u0026 Families Committee",
+   "date": "2027-03-04",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E180"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-landmarks-2027-03-1",
+   "body": "landmarks",
+   "title": "Landmarks Committee",
+   "date": "2027-03-08",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E181"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-parks-2027-03-1",
+   "body": "parks",
+   "title": "Parks \u0026 Waterfront Committee",
+   "date": "2027-03-11",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E182"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-board-2027-03-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-03-17",
+   "start": "18:30",
+   "end": "21:30",
+   "note": "Posted as “Full Board and Land Use Committee”",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E183"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-zoning-2027-03-1",
+   "body": "zoning",
+   "title": "Zoning, Development \u0026 Housing Committee",
+   "date": "2027-03-24",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E185"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-roosevelt-2027-04-1",
+   "body": "roosevelt",
+   "title": "Roosevelt Island Committee",
+   "date": "2027-04-05",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E186"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-street-2027-04-1",
+   "body": "street",
+   "title": "Street Life Committee",
+   "date": "2027-04-06",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E187"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-transportation-2027-04-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2027-04-07",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E188"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-parks-2027-04-1",
+   "body": "parks",
+   "title": "Parks \u0026 Waterfront Committee",
+   "date": "2027-04-08",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E189"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-landmarks-2027-04-1",
+   "body": "landmarks",
+   "title": "Landmarks Committee",
+   "date": "2027-04-12",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E190"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-board-2027-04-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-04-14",
+   "start": "18:30",
+   "end": "21:30",
+   "note": "Posted as “Full Board and Land Use Committee”",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E191"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-health-2027-04-1",
+   "body": "health",
+   "title": "Health, Seniors \u0026 Social Services Committee",
+   "date": "2027-04-15",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E192"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-justice-2027-04-1",
+   "body": "justice",
+   "title": "Social Justice Committee",
+   "date": "2027-04-19",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E193"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-youth-2027-04-1",
+   "body": "youth",
+   "title": "Youth, Education \u0026 Libraries Committee",
+   "date": "2027-04-20",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E215"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-zoning-2027-04-1",
+   "body": "zoning",
+   "title": "Zoning, Development \u0026 Housing Committee",
+   "date": "2027-04-26",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E194"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-roosevelt-2027-05-1",
+   "body": "roosevelt",
+   "title": "Roosevelt Island Committee",
+   "date": "2027-05-03",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E195"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-street-2027-05-1",
+   "body": "street",
+   "title": "Street Life Committee",
+   "date": "2027-05-04",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E196"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-transportation-2027-05-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2027-05-05",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E197"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-landmarks-2027-05-1",
+   "body": "landmarks",
+   "title": "Landmarks Committee",
+   "date": "2027-05-10",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E198"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-land-2027-05-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2027-05-12",
+   "start": "18:30",
+   "end": "20:30",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E199"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-parks-2027-05-1",
+   "body": "parks",
+   "title": "Parks \u0026 Waterfront Committee",
+   "date": "2027-05-13",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E200"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-board-2027-05-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-05-19",
+   "start": "18:30",
+   "end": "21:30",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E201"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-sanitation-2027-05-1",
+   "body": "sanitation",
+   "title": "Sanitation \u0026 Environment Committee",
+   "date": "2027-05-20",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E202"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-budget-2027-05-1",
+   "body": "budget",
+   "title": "Budget Committee",
+   "date": "2027-05-24",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E203"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-zoning-2027-05-1",
+   "body": "zoning",
+   "title": "Zoning, Development \u0026 Housing Committee",
+   "date": "2027-05-25",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E204"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-business-2027-05-1",
+   "body": "business",
+   "title": "Small Business Committee",
+   "date": "2027-05-27",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E205"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-street-2027-06-1",
+   "body": "street",
+   "title": "Street Life Committee",
+   "date": "2027-06-01",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E206"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-transportation-2027-06-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2027-06-02",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E207"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-roosevelt-2027-06-1",
+   "body": "roosevelt",
+   "title": "Roosevelt Island Committee",
+   "date": "2027-06-07",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E208"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-parks-2027-06-1",
+   "body": "parks",
+   "title": "Parks \u0026 Waterfront Committee",
+   "date": "2027-06-08",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E209"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-land-2027-06-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2027-06-09",
+   "start": "18:30",
+   "end": "20:30",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E210"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-landmarks-2027-06-1",
+   "body": "landmarks",
+   "title": "Landmarks Committee",
+   "date": "2027-06-14",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E211"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-board-2027-06-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-06-16",
+   "start": "18:30",
+   "end": "21:30",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E212"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-women-2027-06-1",
+   "body": "women",
+   "title": "Women \u0026 Families Committee",
+   "date": "2027-06-17",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E213"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-zoning-2027-06-1",
+   "body": "zoning",
+   "title": "Zoning, Development \u0026 Housing Committee",
+   "date": "2027-06-22",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E214"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-roosevelt-2027-07-1",
+   "body": "roosevelt",
+   "title": "Roosevelt Island Committee",
+   "date": "2027-07-01",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E216"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-street-2027-07-1",
+   "body": "street",
+   "title": "Street Life Committee",
+   "date": "2027-07-06",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E217"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-transportation-2027-07-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2027-07-07",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E218"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-parks-2027-07-1",
+   "body": "parks",
+   "title": "Parks \u0026 Waterfront Committee",
+   "date": "2027-07-08",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E219"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-landmarks-2027-07-1",
+   "body": "landmarks",
+   "title": "Landmarks Committee",
+   "date": "2027-07-12",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E220"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-land-2027-07-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2027-07-14",
+   "start": "18:30",
+   "end": "20:30",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E221"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-health-2027-07-1",
+   "body": "health",
+   "title": "Health, Seniors \u0026 Social Services Committee",
+   "date": "2027-07-15",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E222"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-justice-2027-07-1",
+   "body": "justice",
+   "title": "Social Justice Committee",
+   "date": "2027-07-19",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E223"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-board-2027-07-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-07-21",
+   "start": "18:30",
+   "end": "21:30",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E224"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-sanitation-2027-07-1",
+   "body": "sanitation",
+   "title": "Sanitation \u0026 Environment Committee",
+   "date": "2027-07-22",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E225"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-zoning-2027-07-1",
+   "body": "zoning",
+   "title": "Zoning, Development \u0026 Housing Committee",
+   "date": "2027-07-27",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E226"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-business-2027-07-1",
+   "body": "business",
+   "title": "Small Business Committee",
+   "date": "2027-07-29",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E227"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-street-2027-08-1",
+   "body": "street",
+   "title": "Street Life Committee",
+   "date": "2027-08-03",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E228"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-transportation-2027-09-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2027-09-01",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E229"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-roosevelt-2027-09-1",
+   "body": "roosevelt",
+   "title": "Roosevelt Island Committee",
+   "date": "2027-09-02",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E230"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-street-2027-09-1",
+   "body": "street",
+   "title": "Street Life Committee",
+   "date": "2027-09-07",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E231"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-land-2027-09-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2027-09-08",
+   "start": "18:30",
+   "end": "20:30",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E232"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-parks-2027-09-1",
+   "body": "parks",
+   "title": "Parks \u0026 Waterfront Committee",
+   "date": "2027-09-09",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E233"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-landmarks-2027-09-1",
+   "body": "landmarks",
+   "title": "Landmarks Committee",
+   "date": "2027-09-13",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E234"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-board-2027-09-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-09-15",
+   "start": "18:30",
+   "end": "21:30",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E235"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-women-2027-09-1",
+   "body": "women",
+   "title": "Women \u0026 Families Committee",
+   "date": "2027-09-16",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E236"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-budget-2027-09-1",
+   "body": "budget",
+   "title": "Budget Committee",
+   "date": "2027-09-21",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E237"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-youth-2027-09-1",
+   "body": "youth",
+   "title": "Youth, Education \u0026 Libraries Committee",
+   "date": "2027-09-23",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E238"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-zoning-2027-09-1",
+   "body": "zoning",
+   "title": "Zoning, Development \u0026 Housing Committee",
+   "date": "2027-09-28",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E239"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-roosevelt-2027-10-1",
+   "body": "roosevelt",
+   "title": "Roosevelt Island Committee",
+   "date": "2027-10-04",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E240"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-street-2027-10-1",
+   "body": "street",
+   "title": "Street Life Committee",
+   "date": "2027-10-05",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E241"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-transportation-2027-10-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2027-10-06",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E242"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-budget-2027-10-1",
+   "body": "budget",
+   "title": "Budget Committee",
+   "date": "2027-10-07",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E243"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-landmarks-2027-10-1",
+   "body": "landmarks",
+   "title": "Landmarks Committee",
+   "date": "2027-10-12",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E244"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-land-2027-10-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2027-10-13",
+   "start": "18:30",
+   "end": "20:30",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E245"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-parks-2027-10-1",
+   "body": "parks",
+   "title": "Parks \u0026 Waterfront Committee",
+   "date": "2027-10-14",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E246"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-board-2027-10-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-10-20",
+   "start": "18:30",
+   "end": "21:30",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E247"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-health-2027-10-1",
+   "body": "health",
+   "title": "Health, Seniors \u0026 Social Services Committee",
+   "date": "2027-10-21",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E248"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-justice-2027-10-1",
+   "body": "justice",
+   "title": "Social Justice Committee",
+   "date": "2027-10-25",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E249"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-zoning-2027-10-1",
+   "body": "zoning",
+   "title": "Zoning, Development \u0026 Housing Committee",
+   "date": "2027-10-26",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E250"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-business-2027-10-1",
+   "body": "business",
+   "title": "Small Business Committee",
+   "date": "2027-10-28",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E251"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-roosevelt-2027-11-1",
+   "body": "roosevelt",
+   "title": "Roosevelt Island Committee",
+   "date": "2027-11-01",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E252"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-transportation-2027-11-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2027-11-03",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E253"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-sanitation-2027-11-1",
+   "body": "sanitation",
+   "title": "Sanitation \u0026 Environment Committee",
+   "date": "2027-11-04",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E254"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-landmarks-2027-11-1",
+   "body": "landmarks",
+   "title": "Landmarks Committee",
+   "date": "2027-11-08",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E255"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-street-2027-11-1",
+   "body": "street",
+   "title": "Street Life Committee",
+   "date": "2027-11-09",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E256"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-land-2027-11-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2027-11-10",
+   "start": "18:30",
+   "end": "20:30",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E257"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-board-2027-11-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-11-17",
+   "start": "18:30",
+   "end": "21:30",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E258"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-parks-2027-11-1",
+   "body": "parks",
+   "title": "Parks \u0026 Waterfront Committee",
+   "date": "2027-11-18",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E259"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-zoning-2027-11-1",
+   "body": "zoning",
+   "title": "Zoning, Development \u0026 Housing Committee",
+   "date": "2027-11-23",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E260"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-transportation-2027-12-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2027-12-01",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E261"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-women-2027-12-1",
+   "body": "women",
+   "title": "Women \u0026 Families Committee",
+   "date": "2027-12-02",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E262"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-roosevelt-2027-12-1",
+   "body": "roosevelt",
+   "title": "Roosevelt Island Committee",
+   "date": "2027-12-06",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E263"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-street-2027-12-1",
+   "body": "street",
+   "title": "Street Life Committee",
+   "date": "2027-12-07",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E264"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-land-2027-12-1",
+   "body": "land",
+   "title": "Land Use Committee",
+   "date": "2027-12-08",
+   "start": "18:30",
+   "end": "20:30",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E265"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-parks-2027-12-1",
+   "body": "parks",
+   "title": "Parks \u0026 Waterfront Committee",
+   "date": "2027-12-09",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E266"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-landmarks-2027-12-1",
+   "body": "landmarks",
+   "title": "Landmarks Committee",
+   "date": "2027-12-13",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E267"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-zoning-2027-12-1",
+   "body": "zoning",
+   "title": "Zoning, Development \u0026 Housing Committee",
+   "date": "2027-12-14",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E270"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-board-2027-12-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-12-15",
+   "start": "18:30",
+   "end": "21:30",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E268"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "manhattan-8-youth-2027-12-1",
+   "body": "youth",
+   "title": "Youth, Education \u0026 Libraries Committee",
+   "date": "2027-12-16",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://cb8m.com/mtg/E269"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  }
+ ]
+}

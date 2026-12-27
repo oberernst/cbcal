@@ -1,0 +1,840 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/assets/brooklyncb1/js/calendar-events.js": {
+   "source": "events",
+   "read": "2026-12-26",
+   "seen": [
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "board",
+     "month": "2028-03",
+     "date": "2028-03-14",
+     "start": "18:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "board",
+     "month": "2028-02",
+     "date": "2028-02-08",
+     "start": "18:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "board",
+     "month": "2028-01",
+     "date": "2028-01-11",
+     "start": "18:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-12",
+     "date": "2027-12-14",
+     "start": "18:00",
+     "location": "Borinquen Plaza Senior Center",
+     "address": "80 Seigel Street, Brooklyn, NY 11206",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-11",
+     "date": "2027-11-09",
+     "start": "18:00",
+     "location": "Borinquen Plaza Senior Center",
+     "address": "80 Seigel Street, Brooklyn, NY 11206",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-10",
+     "date": "2027-10-05",
+     "start": "18:00",
+     "location": "Borinquen Plaza Senior Center",
+     "address": "80 Seigel Street, Brooklyn, NY 11206",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-09",
+     "date": "2027-09-14",
+     "start": "18:00",
+     "location": "Borinquen Plaza Senior Center",
+     "address": "80 Seigel Street, Brooklyn, NY 11206",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-06",
+     "date": "2027-06-08",
+     "start": "18:00",
+     "location": "Borinquen Plaza Senior Center",
+     "address": "80 Seigel Street, Brooklyn, NY 11206",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-05",
+     "date": "2027-05-11",
+     "start": "18:00",
+     "location": "Borinquen Plaza Senior Center",
+     "address": "80 Seigel Street, Brooklyn, NY 11206",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-04",
+     "date": "2027-04-13",
+     "start": "18:00",
+     "location": "Borinquen Plaza Senior Center",
+     "address": "80 Seigel Street, Brooklyn, NY 11206",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-03",
+     "date": "2027-03-09",
+     "start": "18:00",
+     "location": "Borinquen Plaza Senior Center",
+     "address": "80 Seigel Street, Brooklyn, NY 11206",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-02",
+     "date": "2027-02-09",
+     "start": "18:00",
+     "location": "Borinquen Plaza Senior Center",
+     "address": "80 Seigel Street, Brooklyn, NY 11206",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-12",
+     "start": "18:00",
+     "location": "Borinquen Plaza Senior Center",
+     "address": "80 Seigel Street, Brooklyn, NY 11206",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "environment",
+     "month": "2027-01",
+     "date": "2027-01-04",
+     "start": "18:15",
+     "location": "Brooklyn CB1 District Office",
+     "address": "435 Graham Avenue, Brooklyn, NY 11211",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "land",
+     "month": "2026-12",
+     "date": "2026-12-01",
+     "start": "18:00",
+     "location": "Polish \u0026 Slavic Center",
+     "address": "176 Java Street, Brooklyn, NY 11222",
+     "note": "Posted as “Joint Land Use, ULURP, \u0026 Landmarks [Subcommittee] and Economic Development Committees Meeting”",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "parks",
+     "month": "2026-12",
+     "date": "2026-12-02",
+     "start": "18:00",
+     "location": "Bushwick Inlet Park Office",
+     "address": "86 Kent Avenue, Brooklyn, NY 11249",
+     "note": "Posted as “Parks \u0026 Waterfront Committee Held Public Hearing and Meeting”",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "safety",
+     "month": "2026-12",
+     "date": "2026-12-02",
+     "start": "18:00",
+     "location": "Brooklyn CB1 District Office",
+     "address": "435 Graham Avenue, Brooklyn, NY 11211",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "environment",
+     "month": "2026-12",
+     "date": "2026-12-03",
+     "start": "17:15",
+     "location": "Brooklyn CB1 District Office",
+     "address": "435 Graham Avenue, Brooklyn, NY 11211",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-15",
+     "start": "18:00",
+     "location": "Borinquen Plaza Senior Center",
+     "address": "80 Seigel Street, Brooklyn, NY 11206",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "executive",
+     "month": "2026-12",
+     "date": "2026-12-16",
+     "start": "17:30",
+     "location": "Brooklyn CB1 District Office",
+     "address": "435 Graham Avenue, Brooklyn, NY 11211",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "sla",
+     "month": "2026-12",
+     "date": "2026-12-17",
+     "start": "18:30",
+     "location": "Polish \u0026 Slavic Center",
+     "address": "176 Java Street, Brooklyn, NY 11222",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "cannabis",
+     "month": "2026-12",
+     "date": "2026-12-28",
+     "start": "18:00",
+     "location": "Brooklyn CB1 District Office",
+     "address": "435 Graham Avenue, Brooklyn, NY 11211",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "land",
+     "month": "2026-11",
+     "date": "2026-11-02",
+     "start": "18:00",
+     "location": "Brooklyn CB1 District Office",
+     "address": "435 Graham Avenue, Brooklyn, NY 11211",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "other",
+     "month": "2026-11",
+     "date": "2026-11-04",
+     "start": "18:00",
+     "title": "Attendance Committee Meeting",
+     "location": "Brooklyn CB1 District Office",
+     "address": "435 Graham Avenue, Brooklyn, NY 11211",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "youth",
+     "month": "2026-11",
+     "date": "2026-11-05",
+     "start": "17:30",
+     "location": "Brooklyn CB1 District Office",
+     "address": "435 Graham Avenue, Brooklyn, NY 11211",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "board",
+     "month": "2026-11",
+     "date": "2026-11-10",
+     "start": "18:00",
+     "location": "Borinquen Plaza Senior Center",
+     "address": "80 Seigel Street, Brooklyn, NY 11206",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "parks",
+     "month": "2026-11",
+     "date": "2026-11-12",
+     "start": "18:00",
+     "location": "Bushwick Inlet Park Office",
+     "address": "86 Kent Avenue, Brooklyn, NY 11249",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "transportation",
+     "month": "2026-11",
+     "date": "2026-11-17",
+     "start": "18:30",
+     "location": "Polish \u0026 Slavic Center",
+     "address": "176 Java Street, Brooklyn, NY 11222",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "executive",
+     "month": "2026-11",
+     "date": "2026-11-18",
+     "start": "17:30",
+     "location": "Brooklyn CB1 District Office",
+     "address": "435 Graham Avenue, Brooklyn, NY 11211",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "sla",
+     "month": "2026-11",
+     "date": "2026-11-19",
+     "start": "18:30",
+     "location": "Polish \u0026 Slavic Center",
+     "address": "176 Java Street, Brooklyn, NY 11222",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "other",
+     "month": "2026-11",
+     "date": "2026-11-23",
+     "start": "18:00",
+     "title": "AD HOC Social Media Committee Meeting",
+     "location": "Brooklyn CB1 District Office",
+     "address": "435 Graham Avenue, Brooklyn, NY 11211",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "other",
+     "month": "2026-11",
+     "date": "2026-11-30",
+     "start": "18:00",
+     "title": "By-Laws Committee Meeting",
+     "location": "Brooklyn CB1 District Office",
+     "address": "435 Graham Avenue, Brooklyn, NY 11211",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "brooklyn-1-land-2026-11-1",
+   "body": "land",
+   "title": "Land Use, ULURP \u0026 Landmarks Committee",
+   "date": "2026-11-02",
+   "start": "18:00",
+   "location": "Brooklyn CB1 District Office",
+   "address": "435 Graham Avenue, Brooklyn, NY 11211",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-other-2026-11-1",
+   "body": "other",
+   "title": "Attendance Committee Meeting",
+   "date": "2026-11-04",
+   "start": "18:00",
+   "location": "Brooklyn CB1 District Office",
+   "address": "435 Graham Avenue, Brooklyn, NY 11211",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-youth-2026-11-1",
+   "body": "youth",
+   "title": "Education \u0026 Youth Committee",
+   "date": "2026-11-05",
+   "start": "17:30",
+   "location": "Brooklyn CB1 District Office",
+   "address": "435 Graham Avenue, Brooklyn, NY 11211",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-board-2026-11-1",
+   "body": "board",
+   "title": "Combined Public Hearing and Board Meeting",
+   "date": "2026-11-10",
+   "start": "18:00",
+   "location": "Borinquen Plaza Senior Center",
+   "address": "80 Seigel Street, Brooklyn, NY 11206",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-parks-2026-11-1",
+   "body": "parks",
+   "title": "Parks \u0026 Waterfront Committee",
+   "date": "2026-11-12",
+   "start": "18:00",
+   "location": "Bushwick Inlet Park Office",
+   "address": "86 Kent Avenue, Brooklyn, NY 11249",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-transportation-2026-11-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2026-11-17",
+   "start": "18:30",
+   "location": "Polish \u0026 Slavic Center",
+   "address": "176 Java Street, Brooklyn, NY 11222",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-executive-2026-11-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2026-11-18",
+   "start": "17:30",
+   "location": "Brooklyn CB1 District Office",
+   "address": "435 Graham Avenue, Brooklyn, NY 11211",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-sla-2026-11-1",
+   "body": "sla",
+   "title": "SLA Review \u0026 DCA Committee",
+   "date": "2026-11-19",
+   "start": "18:30",
+   "location": "Polish \u0026 Slavic Center",
+   "address": "176 Java Street, Brooklyn, NY 11222",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-other-2026-11-2",
+   "body": "other",
+   "title": "AD HOC Social Media Committee Meeting",
+   "date": "2026-11-23",
+   "start": "18:00",
+   "location": "Brooklyn CB1 District Office",
+   "address": "435 Graham Avenue, Brooklyn, NY 11211",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-other-2026-11-3",
+   "body": "other",
+   "title": "By-Laws Committee Meeting",
+   "date": "2026-11-30",
+   "start": "18:00",
+   "location": "Brooklyn CB1 District Office",
+   "address": "435 Graham Avenue, Brooklyn, NY 11211",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-land-2026-12-1",
+   "body": "land",
+   "title": "Land Use, ULURP \u0026 Landmarks Committee",
+   "date": "2026-12-01",
+   "start": "18:00",
+   "location": "Polish \u0026 Slavic Center",
+   "address": "176 Java Street, Brooklyn, NY 11222",
+   "note": "Posted as “Joint Land Use, ULURP, \u0026 Landmarks [Subcommittee] and Economic Development Committees Meeting”",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-parks-2026-12-1",
+   "body": "parks",
+   "title": "Parks \u0026 Waterfront Committee",
+   "date": "2026-12-02",
+   "start": "18:00",
+   "location": "Bushwick Inlet Park Office",
+   "address": "86 Kent Avenue, Brooklyn, NY 11249",
+   "note": "Posted as “Parks \u0026 Waterfront Committee Held Public Hearing and Meeting”",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-safety-2026-12-1",
+   "body": "safety",
+   "title": "Public Safety \u0026 Human Services Committee",
+   "date": "2026-12-02",
+   "start": "18:00",
+   "location": "Brooklyn CB1 District Office",
+   "address": "435 Graham Avenue, Brooklyn, NY 11211",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-environment-2026-12-1",
+   "body": "environment",
+   "title": "Environmental Protection Committee",
+   "date": "2026-12-03",
+   "start": "17:15",
+   "location": "Brooklyn CB1 District Office",
+   "address": "435 Graham Avenue, Brooklyn, NY 11211",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-board-2026-12-1",
+   "body": "board",
+   "title": "Combined Public Hearing and Board Meeting",
+   "date": "2026-12-15",
+   "start": "18:00",
+   "location": "Borinquen Plaza Senior Center",
+   "address": "80 Seigel Street, Brooklyn, NY 11206",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-executive-2026-12-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2026-12-16",
+   "start": "17:30",
+   "location": "Brooklyn CB1 District Office",
+   "address": "435 Graham Avenue, Brooklyn, NY 11211",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-sla-2026-12-1",
+   "body": "sla",
+   "title": "SLA Review \u0026 DCA Committee",
+   "date": "2026-12-17",
+   "start": "18:30",
+   "location": "Polish \u0026 Slavic Center",
+   "address": "176 Java Street, Brooklyn, NY 11222",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-cannabis-2026-12-1",
+   "body": "cannabis",
+   "title": "Cannabis Committee",
+   "date": "2026-12-28",
+   "start": "18:00",
+   "location": "Brooklyn CB1 District Office",
+   "address": "435 Graham Avenue, Brooklyn, NY 11211",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-environment-2027-01-1",
+   "body": "environment",
+   "title": "Environmental Protection Committee",
+   "date": "2027-01-04",
+   "start": "18:15",
+   "location": "Brooklyn CB1 District Office",
+   "address": "435 Graham Avenue, Brooklyn, NY 11211",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-board-2027-01-1",
+   "body": "board",
+   "title": "Combined Public Hearing and Board Meeting",
+   "date": "2027-01-12",
+   "start": "18:00",
+   "location": "Borinquen Plaza Senior Center",
+   "address": "80 Seigel Street, Brooklyn, NY 11206",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-board-2027-02-1",
+   "body": "board",
+   "title": "Combined Public Hearing and Board Meeting",
+   "date": "2027-02-09",
+   "start": "18:00",
+   "location": "Borinquen Plaza Senior Center",
+   "address": "80 Seigel Street, Brooklyn, NY 11206",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-board-2027-03-1",
+   "body": "board",
+   "title": "Combined Public Hearing and Board Meeting",
+   "date": "2027-03-09",
+   "start": "18:00",
+   "location": "Borinquen Plaza Senior Center",
+   "address": "80 Seigel Street, Brooklyn, NY 11206",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-board-2027-04-1",
+   "body": "board",
+   "title": "Combined Public Hearing and Board Meeting",
+   "date": "2027-04-13",
+   "start": "18:00",
+   "location": "Borinquen Plaza Senior Center",
+   "address": "80 Seigel Street, Brooklyn, NY 11206",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-board-2027-05-1",
+   "body": "board",
+   "title": "Combined Public Hearing and Board Meeting",
+   "date": "2027-05-11",
+   "start": "18:00",
+   "location": "Borinquen Plaza Senior Center",
+   "address": "80 Seigel Street, Brooklyn, NY 11206",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-board-2027-06-1",
+   "body": "board",
+   "title": "Combined Public Hearing and Board Meeting",
+   "date": "2027-06-08",
+   "start": "18:00",
+   "location": "Borinquen Plaza Senior Center",
+   "address": "80 Seigel Street, Brooklyn, NY 11206",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-board-2027-09-1",
+   "body": "board",
+   "title": "Combined Public Hearing and Board Meeting",
+   "date": "2027-09-14",
+   "start": "18:00",
+   "location": "Borinquen Plaza Senior Center",
+   "address": "80 Seigel Street, Brooklyn, NY 11206",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-board-2027-10-1",
+   "body": "board",
+   "title": "Combined Public Hearing and Board Meeting",
+   "date": "2027-10-05",
+   "start": "18:00",
+   "location": "Borinquen Plaza Senior Center",
+   "address": "80 Seigel Street, Brooklyn, NY 11206",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-board-2027-11-1",
+   "body": "board",
+   "title": "Combined Public Hearing and Board Meeting",
+   "date": "2027-11-09",
+   "start": "18:00",
+   "location": "Borinquen Plaza Senior Center",
+   "address": "80 Seigel Street, Brooklyn, NY 11206",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-board-2027-12-1",
+   "body": "board",
+   "title": "Combined Public Hearing and Board Meeting",
+   "date": "2027-12-14",
+   "start": "18:00",
+   "location": "Borinquen Plaza Senior Center",
+   "address": "80 Seigel Street, Brooklyn, NY 11206",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-board-2028-01-1",
+   "body": "board",
+   "title": "Combined Public Hearing and Board Meeting",
+   "date": "2028-01-11",
+   "start": "18:00",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-board-2028-02-1",
+   "body": "board",
+   "title": "Combined Public Hearing and Board Meeting",
+   "date": "2028-02-08",
+   "start": "18:00",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-board-2028-03-1",
+   "body": "board",
+   "title": "Combined Public Hearing and Board Meeting",
+   "date": "2028-03-14",
+   "start": "18:00",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:54:41Z"
+  }
+ ]
+}
