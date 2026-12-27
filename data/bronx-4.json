@@ -1,10 +1,195 @@
 {
  "checked": "2026-12-26",
- "failing": [
-  "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf",
-  "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf"
- ],
  "documents": {
+  "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf": {
+   "source": "pdf",
+   "hash": "a5a16f9198b6ca892fc4a025349e6662",
+   "seen": [
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf",
+     "body": "housing",
+     "month": "2026-11",
+     "date": "2026-11-02",
+     "start": "18:30",
+     "end": "20:00",
+     "location": "BronxCare- 1650 Grand Concourse Murray Cohen Auditorium",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf",
+     "body": "municipal",
+     "month": "2026-11",
+     "date": "2026-11-04",
+     "start": "19:00",
+     "end": "20:30",
+     "location": "BronxCare- 1650 Grand Concourse Murray Cohen Auditorium",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf",
+     "body": "health",
+     "month": "2026-11",
+     "date": "2026-11-09",
+     "start": "18:30",
+     "end": "20:00",
+     "location": "BronxCare- 1650 Grand Concourse Murray Cohen Auditorium",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf",
+     "body": "parks",
+     "month": "2026-11",
+     "date": "2026-11-11",
+     "start": "19:00",
+     "end": "20:30",
+     "location": "BronxCare- 1650 Grand Concourse Murray Cohen Auditorium",
+     "status": "cancelled"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf",
+     "body": "executive",
+     "month": "2026-11",
+     "date": "2026-11-12",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "BronxCare- 1650 Grand Concourse Murray Cohen Auditorium",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf",
+     "body": "economic",
+     "month": "2026-11",
+     "date": "2026-11-17",
+     "start": "18:00",
+     "end": "19:30",
+     "location": "BronxCare- 1650 Grand Concourse Murray Cohen Auditorium",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf",
+     "body": "youth",
+     "month": "2026-11",
+     "date": "2026-11-19",
+     "start": "18:30",
+     "end": "20:00",
+     "location": "BronxCare- 1650 Grand Concourse Murray Cohen Auditorium",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf",
+     "body": "general",
+     "month": "2026-11",
+     "date": "2026-11-24",
+     "start": "18:00",
+     "end": "21:00",
+     "location": "The Bronx Museum –1040 Grand Concourse \u0026 E. 165 Street",
+     "status": "confirmed"
+    }
+   ]
+  },
+  "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf": {
+   "source": "pdf",
+   "hash": "8a604c9719803eec2bb365f9e020bf21",
+   "seen": [
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf",
+     "body": "housing",
+     "month": "2026-10",
+     "date": "2026-10-05",
+     "start": "18:30",
+     "end": "20:00",
+     "location": "BronxCare- 1650 Grand Concourse, Murray Cohen Auditorium",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf",
+     "body": "municipal",
+     "month": "2026-10",
+     "date": "2026-10-07",
+     "start": "19:00",
+     "end": "20:30",
+     "location": "BronxCare- 1650 Grand Concourse, Murray Cohen Auditorium",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf",
+     "body": "executive",
+     "month": "2026-10",
+     "date": "2026-10-08",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "BronxCare- 1650 Grand Concourse, Murray Cohen Auditorium",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf",
+     "body": "parks",
+     "month": "2026-10",
+     "date": "2026-10-14",
+     "start": "19:00",
+     "end": "20:30",
+     "location": "BronxCare- 1650 Grand Concourse, Murray Cohen Auditorium",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf",
+     "body": "youth",
+     "month": "2026-10",
+     "date": "2026-10-15",
+     "start": "18:30",
+     "end": "20:00",
+     "location": "BronxCare- 1650 Grand Concourse, Murray Cohen Auditorium",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf",
+     "body": "health",
+     "month": "2026-10",
+     "date": "2026-10-19",
+     "start": "18:30",
+     "end": "20:00",
+     "location": "BronxCare- 1650 Grand Concourse, Murray Cohen Auditorium",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf",
+     "body": "economic",
+     "month": "2026-10",
+     "date": "2026-10-20",
+     "start": "18:00",
+     "end": "19:30",
+     "location": "BronxCare- 1650 Grand Concourse, Murray Cohen Auditorium",
+     "status": "confirmed"
+    },
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf",
+     "body": "general",
+     "month": "2026-10",
+     "date": "2026-10-27",
+     "start": "18:00",
+     "end": "21:00",
+     "location": "The Bronx Museum – 1040 Grand Concourse \u0026 E. 165 Street",
+     "note": "Public Hearing on FY2028 Budget Priorities",
+     "status": "confirmed"
+    }
+   ]
+  },
   "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page": {
    "source": "page",
    "seen": [
@@ -76,21 +261,141 @@
  },
  "meetings": [
   {
+   "id": "bronx-4-housing-2026-10-1",
+   "body": "housing",
+   "title": "Housing \u0026 Land Use Committee",
+   "date": "2026-10-05",
+   "start": "18:30",
+   "end": "20:00",
+   "location": "BronxCare- 1650 Grand Concourse, Murray Cohen Auditorium",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T02:35:26Z"
+  },
+  {
+   "id": "bronx-4-municipal-2026-10-1",
+   "body": "municipal",
+   "title": "Municipal Services Committee",
+   "date": "2026-10-07",
+   "start": "19:00",
+   "end": "20:30",
+   "location": "BronxCare- 1650 Grand Concourse, Murray Cohen Auditorium",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T02:35:26Z"
+  },
+  {
+   "id": "bronx-4-executive-2026-10-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2026-10-08",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "BronxCare- 1650 Grand Concourse, Murray Cohen Auditorium",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T02:35:26Z"
+  },
+  {
+   "id": "bronx-4-parks-2026-10-1",
+   "body": "parks",
+   "title": "Parks \u0026 Recreation Committee",
+   "date": "2026-10-14",
+   "start": "19:00",
+   "end": "20:30",
+   "location": "BronxCare- 1650 Grand Concourse, Murray Cohen Auditorium",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T02:35:26Z"
+  },
+  {
+   "id": "bronx-4-youth-2026-10-1",
+   "body": "youth",
+   "title": "Youth Services \u0026 Education Committee",
+   "date": "2026-10-15",
+   "start": "18:30",
+   "end": "20:00",
+   "location": "BronxCare- 1650 Grand Concourse, Murray Cohen Auditorium",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T02:35:26Z"
+  },
+  {
+   "id": "bronx-4-health-2026-10-1",
+   "body": "health",
+   "title": "Health \u0026 Human Services Committee",
+   "date": "2026-10-19",
+   "start": "18:30",
+   "end": "20:00",
+   "location": "BronxCare- 1650 Grand Concourse, Murray Cohen Auditorium",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T02:35:26Z"
+  },
+  {
+   "id": "bronx-4-economic-2026-10-1",
+   "body": "economic",
+   "title": "Economic Development Committee",
+   "date": "2026-10-20",
+   "start": "18:00",
+   "end": "19:30",
+   "location": "BronxCare- 1650 Grand Concourse, Murray Cohen Auditorium",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T02:35:26Z"
+  },
+  {
+   "id": "bronx-4-general-2026-10-1",
+   "body": "general",
+   "title": "General Board Meeting",
+   "date": "2026-10-27",
+   "start": "18:00",
+   "end": "21:00",
+   "location": "The Bronx Museum – 1040 Grand Concourse \u0026 E. 165 Street",
+   "note": "Public Hearing on FY2028 Budget Priorities",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T02:35:26Z"
+  },
+  {
    "id": "bronx-4-housing-2026-11-1",
    "body": "housing",
    "title": "Housing \u0026 Land Use Committee",
    "date": "2026-11-02",
    "start": "18:30",
    "end": "20:00",
+   "location": "BronxCare- 1650 Grand Concourse Murray Cohen Auditorium",
    "status": "confirmed",
-   "problems": [
-    "The board has not posted a time, so this is its usual one"
-   ],
    "sources": [
-    "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page"
+    "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page",
+    "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T02:24:25Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:35:26Z"
   },
   {
    "id": "bronx-4-municipal-2026-11-1",
@@ -99,15 +404,14 @@
    "date": "2026-11-04",
    "start": "19:00",
    "end": "20:30",
+   "location": "BronxCare- 1650 Grand Concourse Murray Cohen Auditorium",
    "status": "confirmed",
-   "problems": [
-    "The board has not posted a time, so this is its usual one"
-   ],
    "sources": [
-    "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page"
+    "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page",
+    "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T02:24:25Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:35:26Z"
   },
   {
    "id": "bronx-4-health-2026-11-1",
@@ -116,15 +420,14 @@
    "date": "2026-11-09",
    "start": "18:30",
    "end": "20:00",
+   "location": "BronxCare- 1650 Grand Concourse Murray Cohen Auditorium",
    "status": "confirmed",
-   "problems": [
-    "The board has not posted a time, so this is its usual one"
-   ],
    "sources": [
-    "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page"
+    "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page",
+    "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T02:24:25Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:35:26Z"
   },
   {
    "id": "bronx-4-parks-2026-11-1",
@@ -133,24 +436,30 @@
    "date": "2026-11-11",
    "start": "19:00",
    "end": "20:30",
+   "location": "BronxCare- 1650 Grand Concourse Murray Cohen Auditorium",
    "status": "cancelled",
    "sources": [
+    "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf",
     "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page"
    ],
-   "sequence": 1,
-   "updated": "2026-12-27T02:29:39Z"
+   "sequence": 2,
+   "updated": "2026-12-27T02:35:26Z"
   },
   {
    "id": "bronx-4-executive-2026-11-1",
    "body": "executive",
    "title": "Executive Committee",
    "date": "2026-11-12",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "BronxCare- 1650 Grand Concourse Murray Cohen Auditorium",
    "status": "confirmed",
    "sources": [
-    "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page"
+    "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page",
+    "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T02:24:25Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:35:26Z"
   },
   {
    "id": "bronx-4-economic-2026-11-1",
@@ -159,15 +468,14 @@
    "date": "2026-11-17",
    "start": "18:00",
    "end": "19:30",
+   "location": "BronxCare- 1650 Grand Concourse Murray Cohen Auditorium",
    "status": "confirmed",
-   "problems": [
-    "The board has not posted a time, so this is its usual one"
-   ],
    "sources": [
-    "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page"
+    "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page",
+    "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T02:24:25Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:35:26Z"
   },
   {
    "id": "bronx-4-youth-2026-11-1",
@@ -176,15 +484,14 @@
    "date": "2026-11-19",
    "start": "18:30",
    "end": "20:00",
+   "location": "BronxCare- 1650 Grand Concourse Murray Cohen Auditorium",
    "status": "confirmed",
-   "problems": [
-    "The board has not posted a time, so this is its usual one"
-   ],
    "sources": [
-    "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page"
+    "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page",
+    "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T02:24:25Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:35:26Z"
   },
   {
    "id": "bronx-4-general-2026-11-1",
@@ -193,15 +500,14 @@
    "date": "2026-11-24",
    "start": "18:00",
    "end": "21:00",
+   "location": "The Bronx Museum –1040 Grand Concourse \u0026 E. 165 Street",
    "status": "confirmed",
-   "problems": [
-    "The board has not posted a time, so this is its usual one"
-   ],
    "sources": [
-    "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page"
+    "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page",
+    "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T02:24:25Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:35:26Z"
   },
   {
    "id": "bronx-4-housing-2027-01-1",
