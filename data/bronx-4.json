@@ -1,0 +1,378 @@
+{
+ "checked": "2026-12-26",
+ "failing": [
+  "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf",
+  "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf"
+ ],
+ "documents": {
+  "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page": {
+   "source": "page",
+   "seen": [
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page",
+     "body": "municipal",
+     "month": "2026-11",
+     "date": "2026-11-04",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page",
+     "body": "housing",
+     "month": "2026-11",
+     "date": "2026-11-02",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page",
+     "body": "health",
+     "month": "2026-11",
+     "date": "2026-11-09",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page",
+     "body": "parks",
+     "month": "2026-11",
+     "status": "cancelled"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page",
+     "body": "youth",
+     "month": "2026-11",
+     "date": "2026-11-19",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page",
+     "body": "economic",
+     "month": "2026-11",
+     "date": "2026-11-17",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page",
+     "body": "executive",
+     "month": "2026-11",
+     "date": "2026-11-12",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page",
+     "body": "general",
+     "month": "2026-11",
+     "date": "2026-11-24",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "bronx-4-housing-2026-11-1",
+   "body": "housing",
+   "title": "Housing \u0026 Land Use Committee",
+   "date": "2026-11-02",
+   "start": "18:30",
+   "end": "20:00",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a time, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T02:24:25Z"
+  },
+  {
+   "id": "bronx-4-municipal-2026-11-1",
+   "body": "municipal",
+   "title": "Municipal Services Committee",
+   "date": "2026-11-04",
+   "start": "19:00",
+   "end": "20:30",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a time, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T02:24:25Z"
+  },
+  {
+   "id": "bronx-4-health-2026-11-1",
+   "body": "health",
+   "title": "Health \u0026 Human Services Committee",
+   "date": "2026-11-09",
+   "start": "18:30",
+   "end": "20:00",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a time, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T02:24:25Z"
+  },
+  {
+   "id": "bronx-4-parks-2026-11-1",
+   "body": "parks",
+   "title": "Parks \u0026 Recreation Committee",
+   "date": "2026-11-11",
+   "start": "19:00",
+   "end": "20:30",
+   "status": "cancelled",
+   "problems": [
+    "The board has not posted a time, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T02:24:25Z"
+  },
+  {
+   "id": "bronx-4-executive-2026-11-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2026-11-12",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T02:24:25Z"
+  },
+  {
+   "id": "bronx-4-economic-2026-11-1",
+   "body": "economic",
+   "title": "Economic Development Committee",
+   "date": "2026-11-17",
+   "start": "18:00",
+   "end": "19:30",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a time, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T02:24:25Z"
+  },
+  {
+   "id": "bronx-4-youth-2026-11-1",
+   "body": "youth",
+   "title": "Youth Services \u0026 Education Committee",
+   "date": "2026-11-19",
+   "start": "18:30",
+   "end": "20:00",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a time, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T02:24:25Z"
+  },
+  {
+   "id": "bronx-4-general-2026-11-1",
+   "body": "general",
+   "title": "General Board Meeting",
+   "date": "2026-11-24",
+   "start": "18:00",
+   "end": "21:00",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a time, so this is its usual one"
+   ],
+   "sources": [
+    "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T02:24:25Z"
+  },
+  {
+   "id": "bronx-4-housing-2027-01-1",
+   "body": "housing",
+   "title": "Housing \u0026 Land Use Committee",
+   "date": "2027-01-04",
+   "start": "18:30",
+   "end": "20:00",
+   "status": "tentative",
+   "projected": true,
+   "sequence": 0,
+   "updated": "2026-12-27T02:24:25Z"
+  },
+  {
+   "id": "bronx-4-municipal-2027-01-1",
+   "body": "municipal",
+   "title": "Municipal Services Committee",
+   "date": "2027-01-06",
+   "start": "19:00",
+   "end": "20:30",
+   "status": "tentative",
+   "projected": true,
+   "sequence": 0,
+   "updated": "2026-12-27T02:24:25Z"
+  },
+  {
+   "id": "bronx-4-health-2027-01-1",
+   "body": "health",
+   "title": "Health \u0026 Human Services Committee",
+   "date": "2027-01-11",
+   "start": "18:30",
+   "end": "20:00",
+   "status": "tentative",
+   "projected": true,
+   "sequence": 0,
+   "updated": "2026-12-27T02:24:25Z"
+  },
+  {
+   "id": "bronx-4-parks-2027-01-1",
+   "body": "parks",
+   "title": "Parks \u0026 Recreation Committee",
+   "date": "2027-01-13",
+   "start": "19:00",
+   "end": "20:30",
+   "status": "tentative",
+   "projected": true,
+   "sequence": 0,
+   "updated": "2026-12-27T02:24:25Z"
+  },
+  {
+   "id": "bronx-4-economic-2027-01-1",
+   "body": "economic",
+   "title": "Economic Development Committee",
+   "date": "2027-01-19",
+   "start": "18:00",
+   "end": "19:30",
+   "status": "tentative",
+   "projected": true,
+   "sequence": 0,
+   "updated": "2026-12-27T02:24:25Z"
+  },
+  {
+   "id": "bronx-4-youth-2027-01-1",
+   "body": "youth",
+   "title": "Youth Services \u0026 Education Committee",
+   "date": "2027-01-21",
+   "start": "18:30",
+   "end": "20:00",
+   "status": "tentative",
+   "projected": true,
+   "sequence": 0,
+   "updated": "2026-12-27T02:24:25Z"
+  },
+  {
+   "id": "bronx-4-general-2027-01-1",
+   "body": "general",
+   "title": "General Board Meeting",
+   "date": "2027-01-26",
+   "start": "18:00",
+   "end": "21:00",
+   "status": "tentative",
+   "projected": true,
+   "sequence": 0,
+   "updated": "2026-12-27T02:24:25Z"
+  },
+  {
+   "id": "bronx-4-housing-2027-02-1",
+   "body": "housing",
+   "title": "Housing \u0026 Land Use Committee",
+   "date": "2027-02-01",
+   "start": "18:30",
+   "end": "20:00",
+   "status": "tentative",
+   "projected": true,
+   "sequence": 0,
+   "updated": "2026-12-27T02:24:25Z"
+  },
+  {
+   "id": "bronx-4-municipal-2027-02-1",
+   "body": "municipal",
+   "title": "Municipal Services Committee",
+   "date": "2027-02-03",
+   "start": "19:00",
+   "end": "20:30",
+   "status": "tentative",
+   "projected": true,
+   "sequence": 0,
+   "updated": "2026-12-27T02:24:25Z"
+  },
+  {
+   "id": "bronx-4-health-2027-02-1",
+   "body": "health",
+   "title": "Health \u0026 Human Services Committee",
+   "date": "2027-02-08",
+   "start": "18:30",
+   "end": "20:00",
+   "status": "tentative",
+   "projected": true,
+   "sequence": 0,
+   "updated": "2026-12-27T02:24:25Z"
+  },
+  {
+   "id": "bronx-4-parks-2027-02-1",
+   "body": "parks",
+   "title": "Parks \u0026 Recreation Committee",
+   "date": "2027-02-10",
+   "start": "19:00",
+   "end": "20:30",
+   "status": "tentative",
+   "projected": true,
+   "sequence": 0,
+   "updated": "2026-12-27T02:24:25Z"
+  },
+  {
+   "id": "bronx-4-economic-2027-02-1",
+   "body": "economic",
+   "title": "Economic Development Committee",
+   "date": "2027-02-16",
+   "start": "18:00",
+   "end": "19:30",
+   "status": "tentative",
+   "projected": true,
+   "sequence": 0,
+   "updated": "2026-12-27T02:24:25Z"
+  },
+  {
+   "id": "bronx-4-youth-2027-02-1",
+   "body": "youth",
+   "title": "Youth Services \u0026 Education Committee",
+   "date": "2027-02-18",
+   "start": "18:30",
+   "end": "20:00",
+   "status": "tentative",
+   "projected": true,
+   "sequence": 0,
+   "updated": "2026-12-27T02:24:25Z"
+  },
+  {
+   "id": "bronx-4-general-2027-02-1",
+   "body": "general",
+   "title": "General Board Meeting",
+   "date": "2027-02-23",
+   "start": "18:00",
+   "end": "21:00",
+   "status": "tentative",
+   "projected": true,
+   "sequence": 0,
+   "updated": "2026-12-27T02:24:25Z"
+  }
+ ]
+}
