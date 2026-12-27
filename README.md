@@ -4,7 +4,8 @@ Reads community boards' meeting calendars, in whatever form each board posts
 them, and publishes them as feeds people can subscribe to. GitHub Actions runs
 it; nothing else has to stay up.
 
-Bronx Community Board 4 is the first board (`boards/bronx-4.json`).
+Twelve of the city's 59 boards are covered: Bronx 4, 6 and 8, Brooklyn 6, 7, 10,
+14 and 17, and Manhattan 1, 2, 4 and 10.
 
 ## How it works
 
@@ -19,7 +20,7 @@ boards/<id>.json   what to read, how to read it, where to publish
 | `html-datelist` | a page that names a meeting a line, its date first |
 | `claude-document` | a PDF or a picture, looked at by a model |
 | `ics` | an iCalendar feed |
-| `tribe` | The Events Calendar for WordPress: `/wp-json/tribe/events/v1/events?per_page=50` |
+| `tribe` | The Events Calendar for WordPress: `/wp-json/tribe/events/v1/events?per_page=50&start_date=first+day+of+this+month` |
 | `nyc-calevents` | the `calendar-events.js` script behind some nyc.gov calendars |
 | `pattern` | nothing: projects each body's usual day, as tentative |
 
@@ -149,5 +150,30 @@ it, such as `queens-7` or `staten-island-2`.
 - `sources` are what to read: an address, or with `from` and `link` the newest
   documents another source links to.
 
+For a board on The Events Calendar, copy `boards/manhattan-4.json` instead.
+There a body with no `name`, listed last, takes in what no other body matches
+and shows it under the title it was posted with; `ignore` lists what to leave
+out, such as days the office is closed. A meeting several bodies hold goes under
+the first one listed, with the posted title beside it.
+
 nyc.gov refuses the names HTTP libraries go by and answers a program that says
-what it is. Leave out a board whose site refuses this one, and ask the board.
+what it is. The program keeps to each site's `robots.txt`, the wait it asks for
+between requests included. Leave out a board whose site refuses programs, and
+ask the board.
+
+## Boards still to add
+
+As seen in December 2026, the easiest first. `found.json`, beside the map, has
+the address for each.
+
+| Boards | They post | What it takes |
+|---|---|---|
+| Bronx 2, Brooklyn 1 and 18, Queens 5 | the script behind an nyc.gov calendar | a board file each: `nyc-calevents` reads it |
+| Bronx 1, 3, 5, 7, 9 and 10, Queens 8 and 12, Staten Island 3 | PDFs | a board file each, and Claude for every new PDF |
+| Staten Island 1 and 2 | scans | the same, less legible |
+| Brooklyn 2, 3, 5 and 8, Manhattan 7, 8 and 9, Queens 2, 6 and 13 | a Google Calendar | a new parser and a Google API key |
+| Brooklyn 13, 15 and 16, Manhattan 3, 6 and 12, Queens 1, 7, 9, 11 and 14 | a web page | a look at each page: no two are laid out alike |
+| Manhattan 11 | an Airtable | a parser for one board |
+| Bronx 11, Brooklyn 9, Queens 10 | agendas only | reading dates out of agendas |
+| Bronx 12, Brooklyn 4 and 12, Queens 4 | nothing current | asking the board |
+| Brooklyn 11, Manhattan 5, Queens 3 | a calendar closed to programs | asking the board |

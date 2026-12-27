@@ -1,0 +1,31 @@
+{
+  "id": "bronx-6",
+  "name": "Bronx Community Board 6",
+  "url": "https://cbbronx.cityofnewyork.us/cb6/",
+  "email": "bx06@cb.nyc.gov",
+  "phone": "718-579-6990",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Bronx CB6 District Office", "address": "1932 Arthur Avenue, Room 403A, Bronx, NY 10457", "at": [-73.89284, 40.84579], "match": ["1932 arthur"]},
+    {"id": "river", "name": "Bronx River Art Center", "address": "1087 East Tremont Avenue, Bronx, NY 10460", "at": [-73.878311, 40.84036], "match": ["1087 east tremont"]},
+    {"id": "fordham", "name": "Fordham University", "address": "441 East Fordham Road, Bronx, NY 10458", "at": [-73.887405, 40.861273], "match": ["441 east fordham"]},
+    {"id": "sbh", "name": "SBH Wellness Center", "address": "4507 3rd Avenue, Bronx, NY 10457", "at": [-73.891854, 40.853852], "match": ["4507 3rd", "4507 third"]},
+    {"id": "abraham", "name": "Abraham Plaza", "address": "1870 Crotona Avenue, Bronx, NY 10457", "at": [-73.892125, 40.843856], "match": ["1870 crotona"]},
+    {"id": "westfarms", "name": "West Farms Library", "address": "2085 Honeywell Avenue, Bronx, NY 10460", "at": [-73.883006, 40.844682], "match": ["2085 honeywell"]}
+  ],
+  "bodies": [
+    {"id": "general", "name": "General Board Meeting", "match": ["general board"]},
+    {"id": "housing", "name": "Housing & Land Use, Youth & Education Committees", "match": ["housing"], "place": "office"},
+    {"id": "economic", "name": "Economic Development, Environment & Parks, Sanitation Committees", "match": ["economic development"], "place": "office"},
+    {"id": "transportation", "name": "Transportation & Health Committees", "match": ["transportation"], "place": "office"},
+    {"id": "safety", "name": "Public Safety & Licensing Committee", "match": ["public safety"]},
+    {"id": "executive", "name": "Executive Committee", "match": ["executive"], "place": "office"},
+    {"id": "disciplinary", "name": "Disciplinary Committee", "match": ["disciplinary"]},
+    {"id": "other", "match": [""]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "events", "url": "https://cbbronx.cityofnewyork.us/cb6/wp-json/tribe/events/v1/events?per_page=50&start_date=first+day+of+this+month", "parser": "tribe"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

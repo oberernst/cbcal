@@ -13,6 +13,9 @@ cd tool && gofmt -w .
   extraction alone would publish that meeting.
 - nyc.gov pages differ on every request (an analytics script), so a page is
   compared by what is read from it, and only a linked document by its bytes.
+- A list of events cut at fifty is read to the end of its last whole month, and
+  starts on the first of this one. The reconciler doubts a held meeting that a
+  posted month lacks, so a month read in part would put real meetings in doubt.
 - State must come out byte for byte the same when nothing changed: anything
   volatile in it, such as an error's text, makes every run commit and deploy.
 - Google deletes an event whose status is `cancelled`. The title carries it.

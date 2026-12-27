@@ -1,0 +1,32 @@
+{
+  "id": "manhattan-4",
+  "name": "Manhattan Community Board 4",
+  "url": "https://cbmanhattan.cityofnewyork.us/cb4/",
+  "phone": "212-736-4536",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Manhattan CB4 Office", "address": "630 9th Avenue, Suite 208, New York, NY 10036", "at": [-73.991157, 40.759921], "match": ["630 9th", "630 ninth"]},
+    {"id": "pier57", "name": "Pier 57", "address": "25 11th Avenue, New York, NY 10011", "at": [-74.009904, 40.74344], "match": ["25 11th"]},
+    {"id": "trades", "name": "Hotel Trades Council", "address": "305 West 44th Street, New York, NY 10036", "at": [-73.989021, 40.758866], "match": ["305 west 44th"]},
+    {"id": "sinai", "name": "Mount Sinai West, 2nd Floor, Conference Room B", "address": "1000 10th Avenue, New York, NY 10019", "at": [-73.986792, 40.769668], "match": ["1000 10th", "1000 tenth"]},
+    {"id": "thirtieth", "name": "353 West 30th Street", "address": "353 West 30th Street, New York, NY 10001", "at": [-73.997312, 40.750721], "match": ["353 west 30th"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Full Board Meeting", "match": ["full board"]},
+    {"id": "executive", "name": "Executive Committee", "match": ["executive"], "place": "office"},
+    {"id": "arts", "name": "Arts, Culture, Education & Schools Committee", "match": ["arts, culture"], "place": "office"},
+    {"id": "business", "name": "Business License & Permits Committee", "match": ["business license"], "place": "office"},
+    {"id": "chelsea", "name": "Chelsea Land Use Committee", "match": ["chelsea land use"], "place": "office"},
+    {"id": "clinton", "name": "Clinton/Hell's Kitchen Land Use Committee", "match": ["clinton"], "place": "office"},
+    {"id": "economic", "name": "Economic Development & Public Safety Committee", "match": ["economic development"], "place": "office"},
+    {"id": "housing", "name": "Housing, Health & Human Services Committee", "match": ["housing, health"], "place": "office"},
+    {"id": "transportation", "name": "Transportation Planning Committee", "match": ["transportation"], "place": "office"},
+    {"id": "waterfront", "name": "Waterfront, Parks & Environment Committee", "match": ["waterfront"], "place": "office"},
+    {"id": "other", "match": [""]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "events", "url": "https://cbmanhattan.cityofnewyork.us/cb4/wp-json/tribe/events/v1/events?per_page=50&start_date=first+day+of+this+month", "parser": "tribe"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

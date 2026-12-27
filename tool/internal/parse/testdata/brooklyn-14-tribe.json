@@ -1,0 +1,32 @@
+{
+ "events": [
+  {
+   "title": "Public Hearing on the East 14th and Locust Avenue ULURP Application",
+   "url": "https://cb14brooklyn.com/meeting/public-hearings-october-2026/",
+   "start_date": "2026-10-07 18:30:00",
+   "end_date": "2026-10-07 20:30:00",
+   "all_day": false,
+   "description": "<div class=\"inherit-container-width wp-block-group is-layout-constrained wp-container-core-group-is-layout-9f87eab1 wp-block-group-is-layout-constrained\" style=\"padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50);padding-left:0\">\n<h3 id=\"0-date-and-location\" class=\"wp-block-heading\">Date and Location</h3>\n\n\n\n<div class=\"inherit-container-width wp-block-group is-layout-constrained wp-block-group-is-layout-constrained\"><div  class=\"tribe-events-schedule tribe-clearfix\" >\n\t<p class=\"tribe-events-schedule__datetime\">\n\t\t<span class=\"tribe-events-schedule__date tribe-events-schedule__date--start\">\n\t\t\t\t\t</span>\n\n\t\t\t\t\t<span class=\"tribe-events-schedule__separator tribe-events-schedule__separator--date\">\n\t\t\t\t at \t\t\t</span>\n\t\t\t<span class=\"tribe-events-schedule__time tribe-events-schedule__time--start\">\n\t\t\t\t\t\t\t</span>\n\t\t\n\t\t\t</p>\n</div>\n\n\n\n<p class=\"wp-block-paragraph\" style=\"margin-top:0px;font-size:1.2em\"><strong>CB14 District Office</strong> &#8211; 810 East 16th Street <sub><sup> <a href=\"https://goo.gl/maps/x5QY1kBJ5LfS7C8A6\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">(directions)</a>.</sup></sub>  </p>\n</div>\n\n\n</div>\n\n\n\n<div class=\"inherit-container-width wp-block-group is-layout-constrained wp-container-core-group-is-layout-f9f5cf8d wp-block-group-is-layout-constrained\" style=\"padding-top:var",
+   "venue": {
+    "venue": "Brooklyn CB14 District Office",
+    "address": "810 East 16th Street",
+    "city": "Brooklyn",
+    "zip": "11230"
+   }
+  },
+  {
+   "title": "January 2027 Board Meeting and Public Hearing on the Citywide Statement of Needs",
+   "url": "https://cb14brooklyn.com/meeting/january-2027-board-meeting/",
+   "start_date": "2027-01-11 18:45:00",
+   "end_date": "2027-01-11 20:30:00",
+   "all_day": false,
+   "description": "<div class=\"inherit-container-width wp-block-group is-layout-constrained wp-container-core-group-is-layout-9f87eab1 wp-block-group-is-layout-constrained\" style=\"padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50);padding-left:0\">\n<h4 id=\"0-date-and-location\" class=\"wp-block-heading\">Date and Location</h4>\n\n\n<div  class=\"tribe-events-schedule tribe-clearfix\" >\n\t<p class=\"tribe-events-schedule__datetime\">\n\t\t<span class=\"tribe-events-schedule__date tribe-events-schedule__date--start\">\n\t\t\t\t\t</span>\n\n\t\t\t\t\t<span class=\"tribe-events-schedule__separator tribe-events-schedule__separator--date\">\n\t\t\t\t at \t\t\t</span>\n\t\t\t<span class=\"tribe-events-schedule__time tribe-events-schedule__time--start\">\n\t\t\t\t\t\t\t</span>\n\t\t\n\t\t\t</p>\n</div>\n\n\n\n<p class=\"wp-block-paragraph\" style=\"margin-top:0px;font-size:1.2em;font-style:normal;font-weight:300\"><strong>East Midwood Jewish Center</strong> &#8211; 1625 Ocean Avenue <sub><sup> <a href=\"https://goo.gl/maps/XsRjFNAKBZpjCrzk6\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">(directions)</a></sup></sub></p>\n\n\n</div>\n\n\n\n<div class=\"wp-block-group is-layout-constrained wp-block-group-is-layout-constrained\">\n<h3 class=\"wp-block-heading\" style=\"padding-bottom:var(--wp--preset--spacing--20)\"><strong>Schedule</strong></h3>\n\n\n\n<ul class=\"wp-block-list has-custom-css wp-custom-css-81",
+   "venue": {
+    "venue": "East Midwood Jewish Center",
+    "address": "1625 Ocean Avenue",
+    "city": "Brooklyn",
+    "zip": "11230"
+   }
+  }
+ ]
+}

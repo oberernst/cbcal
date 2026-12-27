@@ -1,0 +1,50 @@
+{
+ "events": [
+  {
+   "title": "VIRTUAL ONLY: Executive Committee (EXEC)",
+   "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/executive-committee-exec-54/",
+   "start_date": "2026-02-23 18:30:00",
+   "end_date": "2026-02-23 21:00:00",
+   "all_day": false,
+   "description": "<p><span style=\"text-decoration: underline;\"><strong>Due to the Snow Storm, tonight&#8217;s meeting will be fully remote.</strong></span></p>\n<p><a href=\"https://www.zoomgov.com/webinar/register/WN_AtXb6X-KSf2f26BMp0icsw#/registration\">Zoom Registration Link</a><br />\n<strong>Webinar ID:</strong> 161 740 6891<br />\n<strong>Conference Call-In Number:</strong> 646 828 7666</p>\n<p><a href=\"https://www.youtube.com/channel/UCVuHwITcFASNggyVX847NNg\">View Live Stream</a></p>",
+   "venue": []
+  },
+  {
+   "title": "Chelsea Land Use Committee (CLU)",
+   "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/chelsea-land-use-committee-clu-56/",
+   "start_date": "2026-03-16 18:30:00",
+   "end_date": "2026-03-16 21:00:00",
+   "all_day": false,
+   "description": "<p><strong>This will be a hybrid meeting – held virtually and in person. Virtual participation is highly recommended.</strong></p>\n<p><strong>In Person Location: TBD</strong></p>\n<p><a href=\"https://www.zoomgov.com/webinar/register/WN_wLFnrFsjTYS6NA4CyJHA7w\">Zoom Registration Link</a><br />\nWebinar ID: 161 647 0667<br />\n<strong>Conference Call-In Number:</strong>646-828-7666</p>\n<p><a href=\"https://www.youtube.com/channel/UCVuHwITcFASNggyVX847NNg\">View Live Stream</a></p>",
+   "venue": []
+  },
+  {
+   "title": "Full Board",
+   "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/full-board-70/",
+   "start_date": "2027-01-06 18:30:00",
+   "end_date": "2027-01-06 21:00:00",
+   "all_day": false,
+   "description": "<p><strong>This will be a hybrid meeting – held virtually and in person.</strong></p>\n<p><a href=\"https://www.zoomgov.com/webinar/register/WN_aeC0lEZgQbeFtYAn3ytCUQ\">Zoom Registration Link</a><br />\n<strong>Webinar ID: 161 368 0437</strong></p>\n<div class=\"zm-form-item__content\"><span id=\"group_label_1\" class=\"sr-only\" data-v-819256bc=\"\">Webinar 161 368 043</span><strong>Conference Call-In Number: 646-828-7666</strong></div>\n<p><a href=\"https://www.youtube.com/channel/UCVuHwITcFASNggyVX847NNg\">View Live Stream</a></p>\n<p><strong>In Person Location: Pier 57 Classrooms &#8211; 25 11th Avenue (West 15th Street)</strong></p>\n<p>Signing up to Speak During the Public Session (General Topics) and Public Hearing (Specific topic listed on the agenda) can now be found via the Zoom Registration Link:<br />\n<a href=\"https://www.zoomgov.com/webinar/register/WN_aeC0lEZgQbeFtYAn3ytCUQ\">https://www.zoomgov.com/webinar/register/WN_aeC0lEZgQbeFtYAn3ytCUQ</a><br />\n<strong>Early sign ups end at 4pm the day of the meeting.</strong></p>\n<p>There will also be a sign up sheet at the location for those attending in person.</p>\n<p>View Agenda &#8211; TBD</p>",
+   "venue": {
+    "venue": "Pier 57",
+    "address": "25 11th Avenue",
+    "city": "New York",
+    "zip": "10011"
+   }
+  },
+  {
+   "title": "Arts, Culture, Education &#038; Schools Committee (ACES)",
+   "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/arts-culture-education-schools-committee-aces-28/",
+   "start_date": "2027-01-11 18:30:00",
+   "end_date": "2027-01-11 21:00:00",
+   "all_day": false,
+   "description": "<p><strong>This will be a hybrid meeting – held virtually and in person.</strong></p>\n<p><strong>In Person Location: MCB4 Office – 630 9th Avenue, Suite 208 (44/45)</strong></p>\n<p><a href=\"https://www.zoomgov.com/webinar/register/WN_DoCyOQyXSbatrIlIQyheKw\">Zoom Registration Link</a><br />\n<strong>Webinar ID:</strong> 160 524 7923<br />\n<strong>Conference Call-In Number: </strong>646-828-7666</p>\n<p><a href=\"https://www.youtube.com/channel/UCVuHwITcFASNggyVX847NNg\">View Live Stream</a></p>\n<p>View Agenda &#8211; TBD</p>",
+   "venue": {
+    "venue": "MCB4 Office &#8211; 630 9th Avenue, Suite 208",
+    "address": "630 9th Avenue, Ste. 208",
+    "city": "New York",
+    "zip": "10036"
+   }
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "brooklyn-10",
+  "name": "Brooklyn Community Board 10",
+  "url": "https://cbbrooklyn.cityofnewyork.us/cb10/",
+  "email": "bk10@cb.nyc.gov",
+  "phone": "718-745-6827",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Brooklyn CB10 District Office", "address": "8119 5th Avenue, Brooklyn, NY 11209", "at": [-74.024407, 40.624474], "match": ["8119 5th"]},
+    {"id": "hybrid", "name": "Brooklyn CB10 District Office, limited room, or by Zoom", "address": "8119 5th Avenue, Brooklyn, NY 11209", "at": [-74.024407, 40.624474], "match": ["via zoom and live streamed"]},
+    {"id": "senior", "name": "Fort Hamilton Senior Center", "address": "9941 Fort Hamilton Parkway, Brooklyn, NY 11209", "at": [-74.031663, 40.611836], "match": ["9941 f"]},
+    {"id": "knights", "name": "Knights of Columbus", "address": "1305 86th Street, Brooklyn, NY 11228", "at": [-74.013364, 40.614148], "match": ["1305 86th"]},
+    {"id": "bayridge", "name": "Bay Ridge Center", "address": "15 Bay Ridge Avenue, Brooklyn, NY 11220", "at": [-74.035022, 40.638738], "match": ["15 bay ridge"]},
+    {"id": "norwegian", "name": "Norwegian Christian Home", "address": "1250 67th Street, Brooklyn, NY 11219", "at": [-74.004241, 40.62496], "match": ["1250 67th"]},
+    {"id": "dyker", "name": "Dyker Beach Golf Course", "address": "1030 86th Street, Brooklyn, NY 11228", "at": [-74.020345, 40.616938], "match": ["1030 86th"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Monthly Board Meeting", "match": ["board meeting"]},
+    {"id": "executive", "name": "Executive Committee", "match": ["executive"]},
+    {"id": "environment", "name": "Environmental Committee", "match": ["environmental"]},
+    {"id": "older", "name": "Older Adult Issues, Housing, Health & Welfare Committee", "match": ["older adult"], "place": "office"},
+    {"id": "parks", "name": "Parks Committee", "match": ["parks"]},
+    {"id": "safety", "name": "Police & Public Safety Committee", "match": ["public safety"], "place": "office"},
+    {"id": "transportation", "name": "Traffic & Transportation Committee", "match": ["traffic"]},
+    {"id": "youth", "name": "Youth Services, Education & Libraries Committee", "match": ["youth"]},
+    {"id": "zoning", "name": "Zoning & Land Use Committee", "match": ["zoning"]},
+    {"id": "other", "match": [""]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "events", "url": "https://cbbrooklyn.cityofnewyork.us/cb10/wp-json/tribe/events/v1/events?per_page=50&start_date=first+day+of+this+month", "parser": "tribe"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

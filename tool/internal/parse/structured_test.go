@@ -17,13 +17,14 @@ func TestTribeReadsAWordPressCalendar(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
+	// The site cut this list in December.
 	var general []meeting.Observation
 	for _, o := range got {
 		if o.Body == "general" {
 			general = append(general, o)
 		}
 	}
-	if len(general) != 2 || general[0].Date != "2026-11-18" || general[0].Start != "18:30" || general[0].End != "20:00" || general[0].Location == "" || general[0].URL == "" {
+	if len(general) != 1 || general[0].Date != "2026-11-18" || general[0].Start != "18:30" || general[0].End != "20:00" || general[0].Location == "" || general[0].URL == "" {
 		t.Errorf("got %+v", general)
 	}
 

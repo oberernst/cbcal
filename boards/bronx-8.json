@@ -1,0 +1,23 @@
+{
+  "id": "bronx-8",
+  "name": "Bronx Community Board 8",
+  "url": "https://cbbronx.cityofnewyork.us/cb8/",
+  "email": "bx08@cb.nyc.gov",
+  "phone": "718-884-3959",
+  "timezone": "America/New_York",
+  "bodies": [
+    {"id": "board", "name": "Full Board Meeting", "match": ["full board"]},
+    {"id": "executive", "name": "Executive Committee", "match": ["executive"]},
+    {"id": "aging", "name": "Aging Committee", "match": ["aging"]},
+    {"id": "education", "name": "Education, Libraries & Cultural Affairs Committee", "match": ["education"]},
+    {"id": "environment", "name": "Environment & Sanitation Committee", "match": ["environment"]},
+    {"id": "health", "name": "Health, Hospitals & Social Services Committee", "match": ["health"]},
+    {"id": "law", "name": "Law, Rules & Ethics Committee", "match": ["law, rules"]},
+    {"id": "other", "match": [""]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "events", "url": "https://cbbronx.cityofnewyork.us/cb8/wp-json/tribe/events/v1/events?per_page=50&start_date=first+day+of+this+month", "parser": "tribe"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "brooklyn-17",
+  "name": "Brooklyn Community Board 17",
+  "url": "https://cbbrooklyn.cityofnewyork.us/cb17/",
+  "email": "bk17@cb.nyc.gov",
+  "phone": "718-434-3461",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "suny", "name": "SUNY Downstate Medical Center Auditorium", "address": "395 Lenox Road, Brooklyn, NY 11203", "at": [-73.946214, 40.655136], "match": ["395 lenox"]},
+    {"id": "office", "name": "Brooklyn CB17 Office", "address": "4112 Farragut Road, Brooklyn, NY 11210", "at": [-73.937188, 40.636647], "match": ["4112 farragut"]}
+  ],
+  "bodies": [
+    {"id": "general", "name": "General Board/Public Hearing Meeting", "match": ["general board"], "place": "suny"},
+    {"id": "commerce", "name": "Commerce Committee", "match": ["commerce committee meeting"]},
+    {"id": "housing", "name": "Housing & Block Association Committee", "match": ["block association"]},
+    {"id": "land", "name": "Land Use/ReZoning Committee", "match": ["land use"]},
+    {"id": "parks", "name": "Parks & Beautification Committee", "match": ["parks & beautification committee meeting"]},
+    {"id": "safety", "name": "Public Safety/Transportation Committee", "match": ["public safety"]},
+    {"id": "sanitation", "name": "Sanitation/DEP Committee", "match": ["sanitation"]},
+    {"id": "social", "name": "Social & Health Services Committee", "match": ["social & health"]},
+    {"id": "youth", "name": "Youth & Education Committee", "match": ["youth & education"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee"]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "events", "url": "https://cbbrooklyn.cityofnewyork.us/cb17/wp-json/tribe/events/v1/events?per_page=50&start_date=first+day+of+this+month", "parser": "tribe"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

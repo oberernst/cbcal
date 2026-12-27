@@ -29,7 +29,9 @@ func (d Date) Month() string {
 }
 
 // Observation is one meeting as one source gives it. Date is empty where the
-// source names a meeting without its day, as a cancellation often does.
+// source names a meeting without its day, as a cancellation often does. Title
+// is given only for a body with no name of its own, and Address only where the
+// source has one apart from Location.
 type Observation struct {
 	Source   string `json:"source"`
 	URL      string `json:"url,omitempty"`
@@ -38,7 +40,9 @@ type Observation struct {
 	Date     Date   `json:"date,omitempty"`
 	Start    string `json:"start,omitempty"`
 	End      string `json:"end,omitempty"`
+	Title    string `json:"title,omitempty"`
 	Location string `json:"location,omitempty"`
+	Address  string `json:"address,omitempty"`
 	Note     string `json:"note,omitempty"`
 	Status   Status `json:"status"`
 	Problem  string `json:"problem,omitempty"`

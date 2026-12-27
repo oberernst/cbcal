@@ -107,8 +107,8 @@ func arrange(body meeting.Body, month string, seen []meeting.Observation) []slot
 		if o.Date == "" {
 			continue
 		}
-		at := slices.IndexFunc(slots, func(s slot) bool { return s.date == o.Date })
-		if at < 0 && len(slots) == 1 && len(dates[o.Source]) == 1 && slots[0].seen[0].Source != o.Source {
+		at := slices.IndexFunc(slots, func(s slot) bool { return s.date == o.Date && s.seen[0].Title == o.Title })
+		if at < 0 && body.Name != "" && len(slots) == 1 && len(dates[o.Source]) == 1 && slots[0].seen[0].Source != o.Source {
 			at = 0
 			slots[0].said = append(slots[0].said, fmt.Sprintf("Sources disagree on the day: another gives %s", o.Date))
 		}
@@ -143,11 +143,13 @@ func arrange(body meeting.Body, month string, seen []meeting.Observation) []slot
 }
 
 func settle(board meeting.Board, body meeting.Body, s slot) meeting.Meeting {
-	m := meeting.Meeting{Body: body.ID, Title: body.Name, Date: s.date, Status: meeting.Confirmed, Projected: true, Problems: s.said}
+	m := meeting.Meeting{Body: body.ID, Title: cmp.Or(body.Name, s.seen[0].Title), Date: s.date, Status: meeting.Confirmed, Projected: true, Problems: s.said}
 	for _, o := range s.seen {
 		m.Start = cmp.Or(m.Start, o.Start)
 		m.End = cmp.Or(m.End, o.End)
-		m.Location = cmp.Or(m.Location, o.Location)
+		if m.Location == "" {
+			m.Location, m.Address = o.Location, o.Address
+		}
 		m.Note = cmp.Or(m.Note, o.Note)
 		if o.Status == meeting.Cancelled || m.Status == meeting.Confirmed {
 			m.Status = o.Status
@@ -168,7 +170,9 @@ func settle(board meeting.Board, body meeting.Body, s slot) meeting.Meeting {
 		assumed = append(assumed, "time")
 	}
 	if m.Location != "" {
-		m.Location, m.Address = board.Locate(m.Location)
+		if m.Address == "" {
+			m.Location, m.Address = board.Locate(m.Location)
+		}
 	} else if m.Location, m.Address = board.Usual(body); m.Location != "" && !m.Projected {
 		assumed = append(assumed, "place")
 	}
@@ -183,17 +187,25 @@ func settle(board meeting.Board, body meeting.Body, s slot) meeting.Meeting {
 }
 
 // identify gives each slot the ID of the held meeting on its day, then of
-// those left over in order of day, then one not used that month.
+// those left over in order of day, then one not used that month. Two meetings
+// on one day are told apart by title.
 func identify(board, body, month string, slots []slot, old []meeting.Meeting) []string {
 	ids := make([]string, len(slots))
 	left := slices.Clone(old)
 	slices.SortFunc(left, func(a, b meeting.Meeting) int { return cmp.Compare(a.Date, b.Date) })
-	for i, s := range slots {
-		if at := slices.IndexFunc(left, func(m meeting.Meeting) bool { return m.Date == s.date }); at >= 0 {
-			ids[i] = left[at].ID
-			left = slices.Delete(left, at, at+1)
+	keep := func(same func(slot, meeting.Meeting) bool) {
+		for i, s := range slots {
+			if ids[i] != "" {
+				continue
+			}
+			if at := slices.IndexFunc(left, func(m meeting.Meeting) bool { return same(s, m) }); at >= 0 {
+				ids[i] = left[at].ID
+				left = slices.Delete(left, at, at+1)
+			}
 		}
 	}
+	keep(func(s slot, m meeting.Meeting) bool { return m.Date == s.date && m.Title == s.seen[0].Title })
+	keep(func(s slot, m meeting.Meeting) bool { return m.Date == s.date })
 	for i := range slots {
 		if ids[i] == "" && len(left) > 0 {
 			ids[i] = left[0].ID

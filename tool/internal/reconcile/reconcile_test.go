@@ -160,3 +160,32 @@ func TestAMeetingHasTheAddressOfItsPlace(t *testing.T) {
 		t.Errorf("a projection: %+v", m)
 	}
 }
+
+func TestAPostedAddressIsKept(t *testing.T) {
+	o := seen("events", "parks", "2026-11-11", meeting.Confirmed)
+	o.Location, o.Address = "A School", "99 Example Street, Bronx, NY 10456"
+	m := one(t, Merge(board(t), nil, []meeting.Observation{o}, now), "parks")
+	if m.Location != "A School" || m.Address != "99 Example Street, Bronx, NY 10456" {
+		t.Errorf("got %+v", m)
+	}
+}
+
+func TestMeetingsOfNoKnownBodyKeepTheirOwnTitles(t *testing.T) {
+	b := board(t)
+	b.Bodies = append(b.Bodies, meeting.Body{ID: "other", Match: []string{""}})
+	hearing, forum := seen("events", "other", "2026-11-19", meeting.Confirmed), seen("events", "other", "2026-11-19", meeting.Confirmed)
+	hearing.Title, forum.Title = "Public Hearing on a Rezoning", "Budget Forum"
+	first := Merge(b, nil, []meeting.Observation{hearing, forum}, now)
+	if len(first) != 2 || first[0].ID == first[1].ID {
+		t.Fatalf("got %+v", first)
+	}
+	titles := map[string]string{}
+	for _, m := range first {
+		titles[m.ID] = m.Title
+	}
+	for _, m := range Merge(b, first, []meeting.Observation{forum, hearing}, now) {
+		if titles[m.ID] != m.Title || m.Sequence != 0 {
+			t.Errorf("%s was %q: %+v", m.ID, titles[m.ID], m)
+		}
+	}
+}

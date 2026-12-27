@@ -48,6 +48,10 @@ func Hours(board meeting.Board, m meeting.Meeting) (from, to time.Time, ok bool)
 	return from, to, true
 }
 
+const noPlace = "Place not posted"
+
+func unplaced(m meeting.Meeting) bool { return m.Location == "" && m.Status != meeting.Cancelled }
+
 // guess says what of a projected meeting is only the usual.
 func guess(m meeting.Meeting) string {
 	if m.Location == "" {
@@ -60,6 +64,9 @@ func Description(board meeting.Board, m meeting.Meeting) string {
 	var lines []string
 	if m.Projected {
 		lines = append(lines, "The board has not posted this meeting. "+guess(m))
+	}
+	if unplaced(m) {
+		lines = append(lines, noPlace+".")
 	}
 	for _, p := range m.Problems {
 		lines = append(lines, "Check with the board: "+p+".")

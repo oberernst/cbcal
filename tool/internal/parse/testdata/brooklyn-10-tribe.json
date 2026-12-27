@@ -1,0 +1,46 @@
+{
+ "events": [
+  {
+   "title": "Traffic and Transportation Committee",
+   "url": "https://cbbrooklyn.cityofnewyork.us/cb10/event/traffic-and-transportation-committee-27/",
+   "start_date": "2026-10-28 19:00:00",
+   "end_date": "2026-10-28 22:00:00",
+   "all_day": false,
+   "description": "<p>Agenda:</p>\n<p><b style=\"font-size: 1rem;\">•            Update regarding the Verrazzano Narrows Bridge ramps construction work</b></p>",
+   "venue": {
+    "venue": "Via Zoom and live streamed to YouTube with Hybrid Component for limited in-person participation at the District Office",
+    "address": "",
+    "city": "",
+    "zip": ""
+   }
+  },
+  {
+   "title": "Monthly Board Meeting",
+   "url": "https://cbbrooklyn.cityofnewyork.us/cb10/event/monthly-board-meeting-15/",
+   "start_date": "2027-01-19 19:00:00",
+   "end_date": "2027-01-19 21:30:00",
+   "all_day": false,
+   "description": "<p class=\"cvGsUA direction-ltr align-center para-style-body\"><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Agenda:</span></p>",
+   "venue": {
+    "venue": "Dyker Beach Golf Course and livestreamed to YouTube",
+    "address": "1030 86th Street",
+    "city": "Brooklyn",
+    "zip": "11228"
+   }
+  },
+  {
+   "title": "Monthly Board Meeting",
+   "url": "https://cbbrooklyn.cityofnewyork.us/cb10/event/monthly-board-meeting-16/",
+   "start_date": "2027-02-16 19:00:00",
+   "end_date": "2027-02-16 21:30:00",
+   "all_day": false,
+   "description": "<p class=\"cvGsUA direction-ltr align-center para-style-body\"><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Agenda:</span></p>",
+   "venue": {
+    "venue": "Bay Ridge Center, 15 Bay Ridge Avenue and livestreamed to YouTube",
+    "address": "",
+    "city": "",
+    "zip": ""
+   }
+  }
+ ]
+}

@@ -57,3 +57,22 @@ test("a meeting is ahead until it ends, and a cancelled one still shows", () => 
   assert.deepEqual(core.ahead(some, new Date("2027-01-04T19:00:00-05:00")).map(x => x.meeting.id), ["over", "untimed", "later"]);
   assert.deepEqual(core.ahead(some, new Date("2027-01-04T20:01:00-05:00")).map(x => x.meeting.id), ["untimed", "later"]);
 });
+
+test("a board's flag stands on its northern tip", () => {
+  for (const id of ["manhattan-10", "bronx-8", "brooklyn-14"]) {
+    const d = city.districts.get(board(id).cd), [x, y] = core.tip(d.rings);
+    assert.equal(y, d.box[1]);
+    assert.ok(d.rings.flat().some(p => p[0] === x && p[1] === y));
+  }
+});
+
+test("a day's bar grows with its meetings, up to the busiest day's", () => {
+  assert.deepEqual([1, 2, 3].map(n => core.bar(n, 3)), [22, 28, 34]);
+  const tall = [1, 4, 5, 9].map(n => core.bar(n, 9));
+  assert.ok(tall.every((h, i) => !i || h > tall[i - 1]));
+  assert.equal(tall.at(-1), 46);
+});
+
+test("the page's script is one a browser takes", () => {
+  assert.doesNotThrow(() => new Function(read("core.js") + read("map.js")));
+});

@@ -26,3 +26,18 @@ func TestEveryFormGivesTheAddress(t *testing.T) {
 		}
 	}
 }
+
+func TestEveryFormSaysAPlaceIsNotPosted(t *testing.T) {
+	b := board(t)
+	m := meeting.Meeting{ID: "x", Body: "general", Title: "General Board Meeting", Date: "2027-01-26", Status: meeting.Confirmed, Updated: updated}
+	if got := Description(b, m); !strings.Contains(got, "Place not posted") {
+		t.Errorf("the description is %q", got)
+	}
+	if got := string(Site(b, []meeting.Meeting{m}, nil, "2026-12-26")); !strings.Contains(got, "Place not posted") {
+		t.Error("the page does not say so")
+	}
+	m.Status = meeting.Cancelled
+	if got := Description(b, m); strings.Contains(got, "Place not posted") {
+		t.Errorf("a cancelled meeting's description is %q", got)
+	}
+}

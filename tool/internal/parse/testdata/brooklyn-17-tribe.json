@@ -1,0 +1,27 @@
+{
+ "events": [
+  {
+   "title": "Parks &#038; Beautification Committee Meeting",
+   "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/parks-beautification-committee-meeting-5-2/2027-01-05/",
+   "start_date": "2027-01-05 19:30:00",
+   "end_date": "2027-01-05 21:00:00",
+   "all_day": false,
+   "description": "<p>https://nyccb.webex.com/nyccb/j.php?MTID=m79fe929d71ad736e13efc65ca591915e</p>",
+   "venue": []
+  },
+  {
+   "title": "General Board/Public Hearing Meeting",
+   "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/general-board-public-hearing-meeting-4-2-2/2027-01-20/",
+   "start_date": "2027-01-20 19:00:00",
+   "end_date": "2027-01-20 21:30:00",
+   "all_day": false,
+   "description": "<p>Hybrid Meeting: In-Person &amp; Virtual</p>\n<p><strong>In-Person:<br />\nSUNY Downstate Medical Center Auditorium<br />\n</strong>395 Lenox Road<br />\nBrooklyn, NY 11203</p>\n<p><strong>Virtual Link (via Webex): </strong><a href=\"https://nyccb.webex.com/nyccb/j.php?MTID=me63a96b4661ea95df559fd4542234ded\">https://nyccb.webex.com/nyccb/j.php?MTID=me63a96b4661ea95df559fd4542234ded</a></p>",
+   "venue": {
+    "venue": "SUNY Downstate Medical Center Auditorium &#8211; 395 Lenox Road",
+    "address": "395 Lenox Road",
+    "city": "Brooklyn",
+    "zip": "11203"
+   }
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "manhattan-1",
+  "name": "Manhattan Community Board 1",
+  "url": "https://manhattancb1.cityofnewyork.us/",
+  "email": "man01@cb.nyc.gov",
+  "phone": "212-602-6300",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Manhattan CB1 Office, Conference Room", "address": "1 Centre Street, Room 2202A North, New York, NY 10007", "at": [-74.003463, 40.713036], "match": ["1 centre street, 2202a"]},
+    {"id": "president", "name": "Manhattan Borough President's Office", "address": "1 Centre Street, 19th Floor South, New York, NY 10007", "at": [-74.003463, 40.713036], "match": ["1 centre street, 19th"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Monthly Board Meeting", "match": ["board meeting"], "place": "office"},
+    {"id": "executive", "name": "Executive Committee", "match": ["executive"], "place": "office"},
+    {"id": "battery", "name": "World Trade Center & Battery Park City Committee", "match": ["battery park city"], "place": "office"},
+    {"id": "education", "name": "Education & Culture Committee", "match": ["education & culture"], "place": "office"},
+    {"id": "environment", "name": "Environmental Protection & Climate Resiliency Committee", "match": ["environmental protection"], "place": "office"},
+    {"id": "landmarks", "name": "Landmarks & Preservation Committee", "match": ["landmarks"], "place": "office"},
+    {"id": "land", "name": "Land Use, Zoning & Economic Development Committee", "match": ["land use"], "place": "office"},
+    {"id": "licensing", "name": "Licensing & Permits Committee", "match": ["licensing"], "place": "office"},
+    {"id": "parks", "name": "Parks, Plazas & Open Space Committee", "match": ["parks, plazas"], "place": "office"},
+    {"id": "quality", "name": "Quality of Life, Health, Housing & Human Services Committee", "match": ["quality of life"], "place": "office"},
+    {"id": "transportation", "name": "Transportation & Street Activity Permits Committee", "match": ["transportation"], "place": "office"},
+    {"id": "other", "match": [""]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "events", "url": "https://manhattancb1.cityofnewyork.us/wp-json/tribe/events/v1/events?per_page=50&start_date=first+day+of+this+month", "parser": "tribe"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

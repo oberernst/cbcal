@@ -1,0 +1,29 @@
+{
+  "id": "brooklyn-14",
+  "name": "Brooklyn Community Board 14",
+  "url": "https://cb14brooklyn.com/",
+  "email": "info@cb14brooklyn.com",
+  "phone": "718-859-6357",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Brooklyn CB14 District Office", "address": "810 East 16th Street, Brooklyn, NY 11230", "at": [-73.961517, 40.629743], "match": ["810 east 16th"]},
+    {"id": "midwood", "name": "East Midwood Jewish Center", "address": "1625 Ocean Avenue, Brooklyn, NY 11230", "at": [-73.955359, 40.622327], "match": ["1625 ocean"]},
+    {"id": "ymca", "name": "Flatbush YMCA", "address": "1401 Flatbush Avenue, Brooklyn, NY 11210", "at": [-73.95133, 40.63687], "match": ["1401 flatbush"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Board Meeting", "match": ["board meeting"], "place": "midwood"},
+    {"id": "executive", "name": "Executive Committee", "match": ["executive"], "place": "office"},
+    {"id": "environment", "name": "Community Environment, Cultural Affairs & Economic Development Committee", "match": ["community environment"]},
+    {"id": "safety", "name": "Community Safety Committee", "match": ["community safety"]},
+    {"id": "housing", "name": "Housing & Land Use Committee", "match": ["housing and land use", "housing & land use"]},
+    {"id": "human", "name": "Human Services Committee", "match": ["human services"]},
+    {"id": "transportation", "name": "Transportation Committee", "match": ["transportation"]},
+    {"id": "youth", "name": "Youth Services, Education & Libraries Committee", "match": ["youth services"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee"]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "events", "url": "https://cb14brooklyn.com/wp-json/tribe/events/v1/events?per_page=50&start_date=first+day+of+this+month", "parser": "tribe"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

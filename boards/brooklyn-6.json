@@ -1,0 +1,25 @@
+{
+  "id": "brooklyn-6",
+  "name": "Brooklyn Community Board 6",
+  "url": "https://brooklyncb6.cityofnewyork.us/",
+  "email": "info@brooklyncb6.org",
+  "phone": "718-643-3027",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "vanalen", "name": "Van Alen Institute", "address": "303 Bond Street, Brooklyn, NY 11231", "at": [-73.989233, 40.680056], "match": ["303 bond"]},
+    {"id": "baltic", "name": "Cobble Hill Community Room", "address": "250 Baltic Street, Brooklyn, NY 11201", "at": [-73.994761, 40.686131], "match": ["250 baltic"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Full Board Meeting", "match": ["full board"]},
+    {"id": "landmarks", "name": "Landmarks, Land Use & Housing Committee", "match": ["landmarks"]},
+    {"id": "human", "name": "Human Services & Environmental Sustainability Committee", "match": ["human services"]},
+    {"id": "transportation", "name": "Transportation, Parks & Public Infrastructure Committee", "match": ["transportation"]},
+    {"id": "business", "name": "Business Affairs & Licenses Committee", "match": ["business"]},
+    {"id": "other", "match": [""]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "events", "url": "https://brooklyncb6.cityofnewyork.us/wp-json/tribe/events/v1/events?per_page=50&start_date=first+day+of+this+month&categories=full-board-meetings,upcoming-meetings,cb6-meetings", "parser": "tribe"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

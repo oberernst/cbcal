@@ -31,7 +31,8 @@ type Board struct {
 
 // Body is a committee or the full board. Match lists the words, in lower
 // case, that name it in a source. Rule is its usual day and Place the ID of its
-// usual place.
+// usual place. One with no Name stands for meetings of no body listed, and each
+// of those goes by the title it was posted under.
 type Body struct {
 	ID    string   `json:"id"`
 	Name  string   `json:"name"`
@@ -85,20 +86,30 @@ func LoadBoard(path string) (Board, error) {
 // Body finds the body a line of text names. A line the board ignores, or
 // that names none, is not one.
 func (b Board) Body(text string) (Body, bool) {
+	all := b.Named(text)
+	if len(all) == 0 {
+		return Body{}, false
+	}
+	return all[0], true
+}
+
+// Named gives every body a line of text names, as that of a joint meeting
+// does, in the order of the board file.
+func (b Board) Named(text string) []Body {
 	text = strings.ToLower(text)
-	for _, skip := range b.Ignore {
-		if strings.Contains(text, skip) {
-			return Body{}, false
-		}
+	if slices.ContainsFunc(b.Ignore, func(skip string) bool { return strings.Contains(text, skip) }) {
+		return nil
 	}
+	var all []Body
 	for _, body := range b.Bodies {
-		for _, word := range body.Match {
-			if strings.Contains(text, word) {
-				return body, true
-			}
+		if body.Name == "" && len(all) > 0 {
+			continue
+		}
+		if slices.ContainsFunc(body.Match, func(word string) bool { return strings.Contains(text, word) }) {
+			all = append(all, body)
 		}
 	}
-	return Body{}, false
+	return all
 }
 
 // Rule is a day such as the second Monday of a month. N is 0 for the last.

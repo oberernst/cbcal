@@ -1,0 +1,31 @@
+{
+  "id": "brooklyn-7",
+  "name": "Brooklyn Community Board 7",
+  "url": "https://cbbrooklyn.cityofnewyork.us/cb7/",
+  "email": "bk07@cb.nyc.gov",
+  "phone": "718-854-0003",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Brooklyn CB7 Office, 43rd Street entrance", "address": "4201 4th Avenue, Brooklyn, NY 11232", "at": [-74.007933, 40.650497], "match": ["4201 4th avenue"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Monthly Board Meeting", "match": ["board meeting"], "place": "office"},
+    {"id": "transportation", "name": "Transportation Committee", "match": ["transportation"], "place": "office"},
+    {"id": "economic", "name": "Economic Development & Small Businesses Committee", "match": ["economic development"], "place": "office"},
+    {"id": "parks", "name": "Parks & Environment Committee", "match": ["parks"], "place": "office"},
+    {"id": "land", "name": "Land Use & Landmarks Committee", "match": ["land use"], "place": "office"},
+    {"id": "health", "name": "Education, Health & Human Services Committee", "match": ["health"], "place": "office"},
+    {"id": "youth", "name": "Education & Youth Committee", "match": ["education and youth", "education & youth"], "place": "office"},
+    {"id": "safety", "name": "Public Safety Committee", "match": ["public safety"], "place": "office"},
+    {"id": "housing", "name": "Housing Committee", "match": ["housing"], "place": "office"},
+    {"id": "finance", "name": "Finance & By-Laws Committee", "match": ["finance"], "place": "office"},
+    {"id": "executive", "name": "Executive Committee", "match": ["executive"], "place": "office"},
+    {"id": "membership", "name": "Membership & Attendance Committee", "match": ["membership"], "place": "office"},
+    {"id": "other", "match": ["meeting", "hearing", "committee"]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "events", "url": "https://cbbrooklyn.cityofnewyork.us/cb7/wp-json/tribe/events/v1/events?per_page=50&start_date=first+day+of+this+month", "parser": "tribe"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

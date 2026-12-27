@@ -455,13 +455,13 @@ const flag = () => {
   const spots = new Map(), pool = picked ? coming.filter(x => x.board === picked) : coming.filter(x => x.meeting.status !== "cancelled").slice(0, 1);
   const main = chosen ?? pool[0]?.meeting;
   for (const { board, meeting } of pool) {
-    const spot = picked ? meeting.spot : [board.at[0], board.box[1]];
+    const spot = picked ? meeting.spot : core.tip(board.rings);
     if (!spot) continue;
     const key = spot.join(), lead = meeting === main;
     if (!spots.has(key) || lead) spots.set(key, { board, meeting, spot, lead });
   }
   flags = [...spots.values()].map(f => {
-    const text = picked ? narrow.matches ? f.meeting.place.split(",")[0] : f.meeting.place : `Next: ${written(f.meeting.date, { weekday: "short", month: "short", day: "numeric" })}`;
+    const text = picked ? f.meeting.place.split(",")[0] : `Next: ${written(f.meeting.date, { weekday: "short", month: "short", day: "numeric" })}`;
     const e = el("button", { type: "button", className: f.lead ? "pin top" : "pin low", onclick: () => pick(f.board, f.meeting) },
       text, el("small", { textContent: picked ? `${short(f.meeting.date)}, ${f.meeting.from ? clock(f.meeting.from) : "time not posted"}` : `${f.board.label}, ${f.meeting.title}` }));
     return { ...f, e };
@@ -481,19 +481,22 @@ const pinned = age => {
 
 /* The days ahead. */
 const span = 62;
-let days = [];
+let days = [], shown = [];
 const calendar = () => {
   const first = core.today(Date.now()), strip = $("days");
   strip.style.setProperty("--n", span);
-  days = Array.from({ length: span }, (_, i) => {
-    const date = new Date(Date.parse(first) + i * 864e5).toISOString().slice(0, 10), on = coming.filter(x => x.meeting.date === date);
+  const dates = Array.from({ length: span }, (_, i) => new Date(Date.parse(first) + i * 864e5).toISOString().slice(0, 10));
+  shown = coming.filter(x => x.meeting.date <= dates.at(-1));
+  const most = Math.max(...dates.map(date => shown.filter(x => x.meeting.date === date).length));
+  days = dates.map((date, i) => {
+    const on = shown.filter(x => x.meeting.date === date);
     const monday = written(date, { weekday: "short" }) === "Mon", opens = i === 0 || date.endsWith("-01");
     const e = el(on.length ? "button" : "div", { className: "day" });
     if (monday) e.classList.add("mon");
     if (opens && !(i === 0 && +date.slice(8) > 26)) e.append(el("i", { textContent: written(date, { month: "long" }) }));
     if (on.length) {
       e.type = "button";
-      e.style.setProperty("--of", Math.min(on.length, 6));
+      e.style.setProperty("--tall", `${core.bar(on.length, most)}px`);
       if (on.every(x => x.meeting.status === "tentative")) e.classList.add("maybe");
       if (on.every(x => x.meeting.status === "cancelled")) e.classList.add("off");
       e.append(el("b"));
@@ -507,8 +510,8 @@ const calendar = () => {
 };
 const note = () => {
   const x = chosen ? coming.find(x => x.meeting === chosen) : coming[0];
-  $("now").replaceChildren(...(x ? [el("b", { textContent: chosen ? `${short(x.meeting.date)}: ${x.board.label}` : "The next two months" }), chosen ? x.meeting.title : `${coming.length} ${coming.length === 1 ? "meeting" : "meetings"} ahead`] : ["No meetings are listed ahead."]));
-  $("tour").disabled = !coming.length;
+  $("now").replaceChildren(...(x ? [el("b", { textContent: chosen ? `${short(x.meeting.date)}: ${x.board.label}` : "The next two months" }), chosen ? x.meeting.title : `${shown.length} ${shown.length === 1 ? "meeting" : "meetings"} ahead`] : ["No meetings are listed ahead."]));
+  $("tour").disabled = !shown.length;
   for (const d of days) d.e.classList.toggle("at", d.date === chosen?.date);
   const lit = days.find(d => d.date === chosen?.date)?.e, strip = $("days");
   if (lit) strip.scrollTo({ left: lit.offsetLeft - strip.clientWidth / 2, behavior: calm.matches ? "auto" : "smooth" });
@@ -517,9 +520,9 @@ const note = () => {
 let timer;
 const stop = () => { touring = false; clearInterval(timer); $("tour").textContent = "Play"; $("tour").setAttribute("aria-pressed", "false"); };
 const next = () => {
-  const at = coming.findIndex(x => x.meeting === chosen) + 1;
-  if (at >= coming.length) { stop(); return pick(null); }
-  pick(coming[at].board, coming[at].meeting, true);
+  const at = shown.findIndex(x => x.meeting === chosen) + 1;
+  if (at >= shown.length) { stop(); return pick(null); }
+  pick(shown[at].board, shown[at].meeting, true);
 };
 $("tour").onclick = () => {
   if (touring) return stop();

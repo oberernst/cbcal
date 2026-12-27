@@ -1,0 +1,36 @@
+{
+  "id": "manhattan-2",
+  "name": "Manhattan Community Board 2",
+  "url": "https://cbmanhattan.cityofnewyork.us/cb2/",
+  "email": "info@manhattancb2.org",
+  "phone": "212-979-2272",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Manhattan CB2 Conference Room", "address": "3 Washington Square Village, Suite 1A, New York, NY 10012", "at": [-73.998057, 40.727902], "match": ["3 washington square village"]},
+    {"id": "northwell", "name": "Northwell Greenwich Village Hospital, 6th Floor Conference Room", "address": "200 West 13th Street, New York, NY 10011", "at": [-74.000912, 40.737728], "match": ["200 west 13th"]},
+    {"id": "gould", "name": "Gould Welcome Center", "address": "50 West 4th Street, New York, NY 10012", "at": [-73.99657, 40.729115], "match": ["50 west 4th"]},
+    {"id": "morton", "name": "75 Morton Street School, Cafeteria", "address": "75 Morton Street, New York, NY 10014", "at": [-74.007502, 40.731379], "match": ["75 morton"]},
+    {"id": "lrei", "name": "Little Red School House", "address": "272 6th Avenue, New York, NY 10014", "at": [-74.001955, 40.729292], "match": ["272 6th", "272 sixth"]},
+    {"id": "grace", "name": "Grace Church School", "address": "86 4th Avenue, New York, NY 10003", "at": [-73.990804, 40.731971], "match": ["86 4th", "86 fourth"]},
+    {"id": "ps130", "name": "P.S. 130 Hernando De Soto, Auditorium", "address": "143 Baxter Street, New York, NY 10013", "at": [-73.998319, 40.718772], "match": ["143 baxter"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Full Board Meeting", "match": ["full board"], "place": "gould"},
+    {"id": "executive", "name": "Executive Committee", "match": ["executive"], "place": "office"},
+    {"id": "cannabis", "name": "Cannabis Licensing Committee", "match": ["cannabis", "canabis"], "place": "office"},
+    {"id": "education", "name": "Education & Human Services Committee", "match": ["education"], "place": "office"},
+    {"id": "landmarks", "name": "Landmarks Committee", "match": ["landmarks"], "place": "office"},
+    {"id": "land", "name": "Land Use & Housing Committee", "match": ["land use"], "place": "office"},
+    {"id": "outdoor", "name": "Outdoor Dining Working Group", "match": ["outdoor dining"], "place": "office"},
+    {"id": "parks", "name": "Parks & Waterfront Committee", "match": ["parks"], "place": "office"},
+    {"id": "sla", "name": "SLA Licensing Committee", "match": ["sla licensing"], "place": "northwell"},
+    {"id": "street", "name": "Street Activities & Resiliency Committee", "match": ["street activities"], "place": "office"},
+    {"id": "traffic", "name": "Traffic & Transportation Committee", "match": ["traffic"], "place": "office"},
+    {"id": "other", "match": [""]}
+  ],
+  "ignore": ["closed", "holiday", "columbus day", "items of interest"],
+  "sources": [
+    {"id": "events", "url": "https://cbmanhattan.cityofnewyork.us/cb2/wp-json/tribe/events/v1/events?per_page=50&start_date=first+day+of+this+month", "parser": "tribe"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

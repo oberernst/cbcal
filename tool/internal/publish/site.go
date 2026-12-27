@@ -96,6 +96,9 @@ func notes(m meeting.Meeting) []string {
 	if m.Projected {
 		out = append(out, "Not posted yet. "+guess(m))
 	}
+	if unplaced(m) {
+		out = append(out, noPlace)
+	}
 	out = append(out, m.Problems...)
 	if m.Note != "" {
 		out = append(out, m.Note)

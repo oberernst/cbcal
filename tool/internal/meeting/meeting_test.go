@@ -2,6 +2,8 @@ package meeting
 
 import (
 	"os"
+	"path/filepath"
+	"strings"
 	"testing"
 	"time"
 )
@@ -66,5 +68,34 @@ func TestABoardWithAnUnknownFieldIsRefused(t *testing.T) {
 	}
 	if _, err := LoadBoard(path); err == nil {
 		t.Error("a misspelled field was accepted")
+	}
+}
+
+func TestEveryBoardFileIsSound(t *testing.T) {
+	paths, _ := filepath.Glob("../../../boards/*.json")
+	if len(paths) < 2 {
+		t.Fatal("no board files")
+	}
+	for _, path := range paths {
+		b, err := LoadBoard(path)
+		if err != nil {
+			t.Error(err)
+			continue
+		}
+		if b.ID+".json" != filepath.Base(path) {
+			t.Errorf("%s holds %s", path, b.ID)
+		}
+		ids := map[string]bool{}
+		for _, body := range b.Bodies {
+			if ids[body.ID] || len(body.Match) == 0 {
+				t.Errorf("%s: %s is there twice or matches nothing", b.ID, body.ID)
+			}
+			ids[body.ID] = true
+		}
+		for _, p := range b.Places {
+			if p.At[0] < -74.26 || p.At[0] > -73.69 || p.At[1] < 40.49 || p.At[1] > 40.92 || !strings.Contains(p.Address, ", NY 1") {
+				t.Errorf("%s: %s is at %v, %s", b.ID, p.ID, p.At, p.Address)
+			}
+		}
 	}
 }
