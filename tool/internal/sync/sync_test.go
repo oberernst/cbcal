@@ -110,7 +110,7 @@ func TestABlockedBoardKeepsItsMeetings(t *testing.T) {
 	b, w, _, e := setup(t)
 	held := e.Run(context.Background(), b, State{}, at)
 	delete(w, page)
-	s := e.Run(context.Background(), b, held, at)
+	s := e.Run(context.Background(), b, held, at.Add(48*time.Hour))
 	if len(s.Meetings) != len(held.Meetings) || len(s.Failing) != 1 || !strings.Contains(s.Failing[0], "calendar.page") {
 		t.Errorf("%d meetings, had %d; failing %v", len(s.Meetings), len(held.Meetings), s.Failing)
 	}
@@ -136,5 +136,21 @@ func TestAFailedReadingKeepsTheLastOneAndIsTriedAgain(t *testing.T) {
 	e.Parsers["claude-document"] = good
 	if s = e.Run(context.Background(), b, s, at); len(s.Failing) != 0 {
 		t.Errorf("still failing %v", s.Failing)
+	}
+}
+
+func TestASiteDownForPartOfADayIsNotAFailure(t *testing.T) {
+	b, w, _, e := setup(t)
+	held := e.Run(context.Background(), b, State{}, at)
+	delete(w, page)
+	next := e.Run(context.Background(), b, held, at.Add(20*time.Hour))
+	if len(next.Failing) != 0 || len(next.Meetings) != len(held.Meetings) {
+		t.Errorf("failing %v with %d meetings, had %d", next.Failing, len(next.Meetings), len(held.Meetings))
+	}
+	if next = e.Run(context.Background(), b, next, at.Add(48*time.Hour)); len(next.Failing) != 1 || next.Failing[0] != page {
+		t.Errorf("down for two days, failing %v", next.Failing)
+	}
+	if next = e.Run(context.Background(), b, State{}, at); len(next.Failing) != 1 {
+		t.Errorf("never read, failing %v", next.Failing)
 	}
 }

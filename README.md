@@ -34,7 +34,9 @@ boards/<id>.json   what to read, how to read it, where to publish
 
 `index.html` is a map of all 59 boards. The ones with a file in `boards/` and
 `site` among their publishers are filled in with their streets and meetings;
-the rest are sketched, with a link to the board's own site.
+the rest are sketched, with a link to the board's own site. One `found.json`
+calls `refused` is taped off, with a warning and the sections of the Open
+Meetings Law on public notice.
 
 What the reconciler holds to:
 
@@ -43,7 +45,8 @@ What the reconciler holds to:
   shown as a problem.
 - A cancellation is believed from any source, dated or not.
 - A meeting that vanishes is marked tentative, never cancelled.
-- A source that cannot be read keeps its last reading.
+- A source that cannot be read keeps its last reading. A site that does not
+  answer is only called failing once a whole day has passed without one.
 - A meeting keeps its ID when it moves within its month, and when a projection
   becomes a posted meeting.
 

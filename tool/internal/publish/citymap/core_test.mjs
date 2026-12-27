@@ -76,3 +76,9 @@ test("a day's bar grows with its meetings, up to the busiest day's", () => {
 test("the page's script is one a browser takes", () => {
   assert.doesNotThrow(() => new Function(read("core.js") + read("map.js")));
 });
+
+test("only a board whose site turns programs away carries the warning", () => {
+  assert.deepEqual(boards.filter(b => core.warning(b)).map(b => b.id), ["manhattan-5"]);
+  assert.equal(core.warning({ ...board("manhattan-5"), covered: {} }), null);
+  assert.deepEqual(core.warning(board("manhattan-5")).law.map(l => l.href), ["https://www.nysenate.gov/legislation/laws/PBO/104", "https://www.nysenate.gov/legislation/laws/PBO/103-A"]);
+});

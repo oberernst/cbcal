@@ -17,6 +17,7 @@ const signs = {
   Manhattan: ["#f6c021", "#14191b", "#b98a07"], "Staten Island": ["#f6c021", "#14191b", "#b98a07"],
   Bronx: ["#1f55ad", "#ffffff", "#123569"], Brooklyn: ["#14191b", "#ffffff", "#000000"], Queens: ["#ffffff", "#1f55ad", "#b9c4d3"],
 };
+const alarm = new Map(boards.map(b => [b.id, core.warning(b)]).filter(([, w]) => w));
 const parks = {
   164: "Central Park", 226: "Van Cortlandt Park", 227: "Bronx Park", 228: "Pelham Bay Park", 355: "Prospect Park", 356: "Marine Park and Floyd Bennett Field",
   480: "LaGuardia Airport", 481: "Flushing Meadows–Corona Park", 482: "Forest Park", 483: "Kennedy Airport", 484: "Jamaica Bay", 595: "Great Kills Park",
@@ -65,7 +66,7 @@ const go = (to = aim()) => { goal = { ...to, k: clamp(to.k, ...limits) }; if (ca
 const tone = {};
 const probe = document.body.appendChild(el("i", { hidden: true }));
 const mix = () => {
-  for (const name of ["water", "ripple", "around", "sheet", "lit", "pencil", "hatch", "on", "sign"]) {
+  for (const name of ["water", "ripple", "around", "sheet", "lit", "pencil", "hatch", "on", "sign", "bad"]) {
     probe.style.color = `var(--${name})`;
     tone[name] = getComputedStyle(probe).color;
   }
@@ -149,6 +150,18 @@ const hatch = () => {
   return hatching = ctx.createPattern(tile, "repeat");
 };
 
+// Hazard tape, for a board whose site shuts programs out.
+let tape = null;
+const taped = () => {
+  if (tape) return tape;
+  const size = 14, tile = el("canvas", { width: size, height: size }), c = tile.getContext("2d");
+  c.fillStyle = "#ffc72c";
+  c.fillRect(0, 0, size, size);
+  c.fillStyle = "#14191b";
+  for (const x of [-size, 0, size]) { c.beginPath(); c.moveTo(x, size); c.lineTo(x + size, 0); c.lineTo(x + size * 1.5, 0); c.lineTo(x + size / 2, size); c.fill(); }
+  return tape = ctx.createPattern(tile, "repeat");
+};
+
 // Where each borough's name is lettered: middle, slant, and span in grid units.
 const names = [["MANHATTAN", 6320, 4830, -1.03, 3300], ["THE BRONX", 9200, 760, 0.08, 2200], ["QUEENS", 13180, 6250, 1.5, 2300], ["BROOKLYN", 6350, 11330, 0, 1700], ["STATEN ISLAND", 4150, 12200, -0.72, 2500]];
 
@@ -189,6 +202,14 @@ const draw = (now, dt) => {
     ctx.fill(path, "evenodd");
     if (b?.covered) continue;
     if (!b) continue;
+    if (alarm.has(b.id)) {
+      const tape = taped();
+      tape.setTransform(new DOMMatrix().translate(d.at[0], d.at[1]).scale(px * clamp(0.7 + k * 5, 0.8, 2.4)));
+      ctx.globalAlpha = ramp(age, 1.2, 2.2);
+      ctx.fillStyle = tape;
+      ctx.fill(path, "evenodd");
+      continue;
+    }
     if (warm > 0.01) { ctx.globalAlpha = warm; ctx.fillStyle = tone.lit; ctx.fill(path, "evenodd"); }
     const drift = new DOMMatrix().translate(d.at[0], d.at[1]).scale(px).rotate(slant.get(cd));
     pattern.setTransform(drift);
@@ -226,6 +247,7 @@ const draw = (now, dt) => {
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   letter(age, k);
   for (const b of covered) plate(b, age, place, px);
+  for (const id of alarm.keys()) hazard(byId.get(id), age, t, place, px);
   marks(dt);
 };
 
@@ -251,7 +273,7 @@ const letter = (age, k) => {
   const size = clamp(9 + k * 34, 11, 30);
   ctx.fillStyle = tone.pencil;
   for (const b of boards) {
-    if (b.covered) continue;
+    if (b.covered || alarm.has(b.id)) continue;
     const [x, y] = core.screen(cam, view, ...b.at), warm = lens.get(b.id);
     if (x < -90 || y < -40 || x > view.width + 90 || y > view.height + 40) continue;
     ctx.globalAlpha = ramp(age, 1.8, 2.6);
@@ -309,6 +331,36 @@ const plate = (b, age, place, px) => {
   ctx.strokeText(b.number, x, y - high);
   ctx.fillStyle = ink;
   ctx.fillText(b.number, x, y - high);
+};
+
+// The warning triangle, and a slow beacon round the district.
+const hazard = (b, age, t, place, px) => {
+  const seen = ramp(age, 1.8, 2.6), { k } = cam;
+  if (seen <= 0) return;
+  place(0, 0);
+  const path = fills.get(b.cd), pulse = calm.matches ? 0 : t / 2.4 % 1;
+  ctx.lineJoin = "round";
+  ctx.strokeStyle = tone.bad;
+  if (pulse) { ctx.globalAlpha = seen * 0.55 * (1 - pulse); ctx.lineWidth = px * (3 + 16 * pulse); ctx.stroke(path); }
+  ctx.globalAlpha = seen;
+  ctx.lineWidth = px * 2.6;
+  ctx.stroke(path);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const [x, y] = core.screen(cam, view, ...b.at), r = clamp(9 + k * 60, 11, 44) + lens.get(b.id) * 2;
+  ctx.beginPath();
+  for (const a of [-90, 30, 150]) ctx.lineTo(x + r * Math.cos(a * Math.PI / 180), y + r * Math.sin(a * Math.PI / 180));
+  ctx.closePath();
+  ctx.fillStyle = "#ffc72c";
+  ctx.strokeStyle = "#14191b";
+  ctx.lineWidth = r * 0.55;
+  ctx.stroke();
+  ctx.strokeStyle = "#ffc72c";
+  ctx.lineWidth = r * 0.28;
+  ctx.stroke();
+  ctx.fill();
+  ctx.fillStyle = "#14191b";
+  ctx.fillRect(x - r * 0.1, y - r * 0.52, r * 0.2, r * 0.58);
+  ctx.fillRect(x - r * 0.1, y + r * 0.18, r * 0.2, r * 0.2);
 };
 
 // Corner marks frame what is picked or pointed at, and slide between boards.
@@ -396,8 +448,8 @@ const roster = () => {
   for (const borough of ["Bronx", "Manhattan", "Queens", "Brooklyn", "Staten Island"]) {
     const grid = el("div");
     for (const b of boards.filter(b => b.borough === borough)) {
-      const cell = paint(el("button", { className: b.covered ? "cell done" : "cell", type: "button", textContent: b.number, onclick: () => pick(b) }), b);
-      cell.setAttribute("aria-label", `${b.label}, ${b.name}, ${b.covered ? "covered" : "not covered yet"}`);
+      const cell = paint(el("button", { className: b.covered ? "cell done" : alarm.has(b.id) ? "cell shut" : "cell", type: "button", textContent: b.number, onclick: () => pick(b) }), b);
+      cell.setAttribute("aria-label", `${b.label}, ${b.name}, ${b.covered ? "covered" : alarm.has(b.id) ? "calendar blocked" : "not covered yet"}`);
       cell.onpointerenter = cell.onfocus = () => { over = b.cd; soon(); };
       cell.onpointerleave = cell.onblur = () => { over = null; soon(); };
       cells.set(b.id, cell);
@@ -414,8 +466,14 @@ const card = () => {
   const close = el("button", { type: "button", textContent: "Close", onclick: () => pick(null) });
   const sign = paint(el("div", { className: b.covered ? "sign" : "sign sketch" }, el("h2", { textContent: b.label, style: "font-size:inherit" }), close), b);
   const body = el("div", { className: "body" }, el("h3", { textContent: b.name }), el("p", { className: "soft", textContent: b.neighborhoods.join(", ") }));
-  const c = b.covered;
-  if (!c) {
+  const c = b.covered, w = alarm.get(b.id);
+  if (w) {
+    body.append(
+      el("div", { className: "next" }, el("strong", { textContent: w.title }), el("p", { textContent: w.why })),
+      el("h3", { textContent: "State law on public notice" }),
+      el("ul", { className: "law" }, ...w.law.map(l => el("li", {}, el("a", { href: l.href, textContent: l.name }), el("p", { textContent: l.says })))),
+      el("div", { className: "do" }, el("a", { href: b.url, textContent: "See the board’s own site" })));
+  } else if (!c) {
     body.append(
       el("div", { className: "next" }, el("strong", { textContent: "Not covered yet" }),
         el("p", { textContent: `This map doesn’t read this board’s calendar yet. ${posts[b.posts]}` })),
@@ -444,7 +502,7 @@ const card = () => {
     body.append(list, el("p", { className: "soft", style: "margin-top:12px", textContent: `Checked ${short(c.checked)}. Confirm with the board before you travel${c.phone ? `: ${c.phone}` : ""}.` }));
   }
   const kept = panel.scrollTop, same = panel.dataset.id === b.id;
-  panel.replaceChildren(sign, body);
+  panel.replaceChildren(...[sign, w && el("div", { className: "tape" }, el("b", { textContent: "Warning" })), body].filter(Boolean));
   panel.scrollTop = same ? kept : 0;
   panel.dataset.id = b.id;
 };
@@ -578,7 +636,7 @@ canvas.onpointermove = e => {
   canvas.classList.toggle("over", !!b);
   tip.hidden = !cd || b === picked && !!b;
   if (!tip.hidden) {
-    tip.replaceChildren(...(b ? [el("b", { textContent: b.label }), b.covered ? b.name : `${b.name}. Not covered yet.`] : [`${parks[cd]}, shared by the districts around it`]));
+    tip.replaceChildren(...(b ? [el("b", { textContent: b.label }), b.covered ? b.name : `${b.name}. ${alarm.get(b.id)?.title ?? "Not covered yet"}.`] : [`${parks[cd]}, shared by the districts around it`]));
     const right = x + 270 > view.width;
     tip.style.transform = `translate(${right ? x - 16 : x + 16}px,${y + 18}px)${right ? " translateX(-100%)" : ""}`;
   }

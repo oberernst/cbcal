@@ -29,9 +29,10 @@ type State struct {
 }
 
 // Document is what was read at an address. Hash is of the bytes the reading
-// was made from.
+// was made from, and Read the last day the address answered.
 type Document struct {
 	Source string                `json:"source"`
+	Read   meeting.Date          `json:"read,omitempty"`
 	Hash   string                `json:"hash,omitempty"`
 	Seen   []meeting.Observation `json:"seen"`
 }
@@ -52,7 +53,8 @@ type result struct {
 }
 
 // Run reads every source and merges what they say into what was held. A
-// source that cannot be read keeps its last reading and is listed as failing.
+// source that cannot be read keeps its last reading and is listed as failing,
+// unless it only did not answer and had the day before.
 func (e Engine) Run(ctx context.Context, board meeting.Board, held State, now time.Time) State {
 	zone, err := time.LoadLocation(board.Timezone)
 	if err != nil {
@@ -108,7 +110,7 @@ func (e Engine) Run(ctx context.Context, board meeting.Board, held State, now ti
 			if r.failed {
 				next.Failing = append(next.Failing, r.address)
 			}
-			if r.address != "" && len(r.doc.Seen) > 0 {
+			if r.address != "" && (len(r.doc.Seen) > 0 || s.From == "" && r.doc.Source != "") {
 				next.Documents[r.address] = r.doc
 			}
 			seen = append(seen, r.doc.Seen...)
@@ -128,11 +130,18 @@ func (e Engine) read(ctx context.Context, board meeting.Board, held State, s mee
 	if !ok {
 		return fail(fmt.Errorf("no parser is called %q", s.Parser))
 	}
+	zone, err := time.LoadLocation(board.Timezone)
+	if err != nil {
+		zone = time.UTC
+	}
+	local := now.In(zone)
+	today, yesterday := meeting.DateOf(local), meeting.DateOf(local.AddDate(0, 0, -1))
 	var body []byte
 	if address != "" {
-		var err error
 		if body, err = e.Web.Get(ctx, address); err != nil {
-			return fail(err)
+			r := fail(err)
+			r.failed = last.Read < yesterday
+			return r
 		}
 	}
 	sum := sha256.Sum256(body)
@@ -140,6 +149,7 @@ func (e Engine) read(ctx context.Context, board meeting.Board, held State, s mee
 	// Only a linked document is known by its bytes: a page can carry a script
 	// that differs on every request.
 	if s.From != "" && last.Hash == hash {
+		last.Read = today
 		return result{address: address, doc: last, body: body}
 	}
 	seen, err := read(ctx, board, parse.Document{URL: address, Body: body, Fetched: now})
@@ -151,7 +161,7 @@ func (e Engine) read(ctx context.Context, board meeting.Board, held State, s mee
 	for i := range seen {
 		seen[i].Source = s.ID
 	}
-	doc := Document{Source: s.ID, Seen: seen}
+	doc := Document{Source: s.ID, Read: today, Seen: seen}
 	if s.From != "" {
 		doc.Hash = hash
 	}

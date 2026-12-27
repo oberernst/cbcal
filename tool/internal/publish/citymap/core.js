@@ -88,5 +88,15 @@ const core = (() => {
   const tip = rings => rings.flat().reduce((a, b) => b[1] < a[1] ? b : a);
   const bar = (n, most) => most <= 5 ? 16 + 6 * n : 16 + 30 * n / most;
 
-  return { open, unpack, box, project, tip, bar, locate, step, middle, fit, screen, world, zone, today, apart, until, ahead };
+  const senate = "https://www.nysenate.gov/legislation/laws/PBO/";
+  const warning = b => b.posts !== "refused" || b.covered ? null : {
+    title: "Calendar blocked",
+    why: "This board’s site puts a browser check in front of its pages. Programs are turned away, so this map can’t show its meetings or carry its notices.",
+    law: [
+      { name: "Open Meetings Law § 104", says: "Public notice. A public body that is able to must post the time and place of its meetings conspicuously on its website.", href: `${senate}104` },
+      { name: "Open Meetings Law § 103-a", says: "Meetings by video. A local public body that holds them must keep an official website and post the recordings there.", href: `${senate}103-A` },
+    ],
+  };
+
+  return { open, unpack, box, project, tip, bar, warning, locate, step, middle, fit, screen, world, zone, today, apart, until, ahead };
 })();
