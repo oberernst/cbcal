@@ -39,6 +39,7 @@ type mapMeeting struct {
 	Date    meeting.Date   `json:"date"`
 	From    string         `json:"from,omitempty"`
 	To      string         `json:"to,omitempty"`
+	Until   string         `json:"until,omitempty"`
 	Status  meeting.Status `json:"status"`
 	Place   string         `json:"place,omitempty"`
 	Address string         `json:"address,omitempty"`
@@ -83,6 +84,9 @@ func cover(c Covered) *mapCovered {
 		x := mapMeeting{ID: m.ID, Title: m.Title, Date: m.Date, Status: m.Status, Place: m.Location, Address: m.Address, Notes: notes(m)}
 		if from, to, ok := Hours(c.Board, m); ok {
 			x.From, x.To = from.Format(time.RFC3339), to.Format(time.RFC3339)
+			if unended(m) {
+				x.Until = "unposted"
+			}
 		}
 		for _, p := range c.Board.Places {
 			if p.Address == m.Address && p.At != [2]float64{} {

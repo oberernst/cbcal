@@ -52,7 +52,10 @@ func Site(board meeting.Board, ms []meeting.Meeting, failing []string, checked m
 		}
 		from, to, timed := Hours(board, m)
 		if timed {
-			e.Time = from.Format("3:04 PM") + " – " + to.Format("3:04 PM")
+			e.Time = from.Format("3:04 PM")
+			if !unended(m) {
+				e.Time += " – " + to.Format("3:04 PM")
+			}
 		}
 		events = append(events, e)
 		if m.Projected {
@@ -63,7 +66,10 @@ func Site(board meeting.Board, ms []meeting.Meeting, failing []string, checked m
 			Organizer: map[string]string{"@type": "GovernmentOrganization", "name": board.Name, "url": board.URL},
 		}
 		if timed {
-			l.StartDate, l.EndDate = from.Format(time.RFC3339), to.Format(time.RFC3339)
+			l.StartDate = from.Format(time.RFC3339)
+			if !unended(m) {
+				l.EndDate = to.Format(time.RFC3339)
+			}
 		}
 		if m.Status == meeting.Cancelled {
 			l.Status = "https://schema.org/EventCancelled"

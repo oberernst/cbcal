@@ -41,3 +41,26 @@ func TestEveryFormSaysAPlaceIsNotPosted(t *testing.T) {
 		t.Errorf("a cancelled meeting's description is %q", got)
 	}
 }
+
+func TestAnEndTheBoardDidNotPostIsNotGivenAsOne(t *testing.T) {
+	b := board(t)
+	m := meeting.Meeting{ID: "x", Body: "general", Title: "General Board Meeting", Date: "2027-01-26", Start: "18:00", Location: "The Bronx Museum", Status: meeting.Confirmed, Updated: updated}
+	site := string(Site(b, []meeting.Meeting{m}, nil, "2026-12-26"))
+	index := string(Index([]Covered{{Board: b, Meetings: []meeting.Meeting{m}, Checked: "2026-12-26"}}))
+	for form, text := range map[string]string{"page": site, "map": index} {
+		if !strings.Contains(text, "6:00 PM") && form == "page" || strings.Contains(text, "7:30 PM") || strings.Contains(text, `"endDate"`) {
+			t.Errorf("the %s gives an end", form)
+		}
+	}
+	if !strings.Contains(index, `"until":"unposted"`) {
+		t.Error("the map is not told that the end is a guess")
+	}
+	const says = "End time not posted"
+	if got := Description(b, m); !strings.Contains(got, says) {
+		t.Errorf("the description is %q", got)
+	}
+	m.End = "21:00"
+	if got := Description(b, m); strings.Contains(got, says) {
+		t.Errorf("with an end, the description is %q", got)
+	}
+}

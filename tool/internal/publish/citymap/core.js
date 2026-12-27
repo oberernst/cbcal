@@ -84,6 +84,8 @@ const core = (() => {
     .filter(({ meeting: m }) => m.to ? Date.parse(m.to) > now : m.date >= today(now))
     .sort((a, b) => a.meeting.date.localeCompare(b.meeting.date) || (a.meeting.from ?? "").localeCompare(b.meeting.from ?? ""));
 
+  const hours = (m, clock) => !m.from ? "Time not posted" : m.until ? clock(m.from) : `${clock(m.from)} to ${clock(m.to)}`;
+
   // A board's highest point on the sheet, whose y grows southward.
   const tip = rings => rings.flat().reduce((a, b) => b[1] < a[1] ? b : a);
   const bar = (n, most) => most <= 5 ? 16 + 6 * n : 16 + 30 * n / most;
@@ -98,5 +100,5 @@ const core = (() => {
     ],
   };
 
-  return { open, unpack, box, project, tip, bar, warning, locate, step, middle, fit, screen, world, zone, today, apart, until, ahead };
+  return { hours, open, unpack, box, project, tip, bar, warning, locate, step, middle, fit, screen, world, zone, today, apart, until, ahead };
 })();

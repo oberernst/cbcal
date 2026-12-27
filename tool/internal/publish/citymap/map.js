@@ -439,7 +439,7 @@ document.addEventListener("visibilitychange", () => { last = performance.now(); 
 const written = (date, options) => new Date(`${date}T12:00:00Z`).toLocaleDateString("en-US", { timeZone: "UTC", ...options });
 const short = date => written(date, { month: "short", day: "numeric" });
 const clock = at => new Date(at).toLocaleTimeString("en-US", { timeZone: core.zone, hour: "numeric", minute: "2-digit" });
-const meets = m => m.from ? `${clock(m.from)} to ${clock(m.to)}` : "Time not posted";
+const meets = m => core.hours(m, clock);
 let coming = core.ahead(boards, Date.now());
 
 const cells = new Map();

@@ -82,3 +82,10 @@ test("only a board whose site turns programs away carries the warning", () => {
   assert.equal(core.warning({ ...board("manhattan-5"), covered: {} }), null);
   assert.deepEqual(core.warning(board("manhattan-5")).law.map(l => l.href), ["https://www.nysenate.gov/legislation/laws/PBO/104", "https://www.nysenate.gov/legislation/laws/PBO/103-A"]);
 });
+
+test("only an end the board posted is shown", () => {
+  const clock = at => at.slice(11, 16), from = "2027-01-04T19:00:00-05:00", to = "2027-01-04T20:30:00-05:00";
+  assert.equal(core.hours({ from, to }, clock), "19:00 to 20:30");
+  assert.equal(core.hours({ from, to, until: "unposted" }, clock), "19:00");
+  assert.equal(core.hours({}, clock), "Time not posted");
+});

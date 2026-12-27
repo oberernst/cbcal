@@ -50,6 +50,10 @@ func Hours(board meeting.Board, m meeting.Meeting) (from, to time.Time, ok bool)
 
 const noPlace = "Place not posted"
 
+// unended is a meeting with a start and no end, which is taken to last the
+// usual time where a calendar needs one.
+func unended(m meeting.Meeting) bool { return m.Start != "" && m.End == "" }
+
 func unplaced(m meeting.Meeting) bool { return m.Location == "" && m.Status != meeting.Cancelled }
 
 // guess says what of a projected meeting is only the usual.
@@ -67,6 +71,9 @@ func Description(board meeting.Board, m meeting.Meeting) string {
 	}
 	if unplaced(m) {
 		lines = append(lines, noPlace+".")
+	}
+	if unended(m) && m.Status != meeting.Cancelled {
+		lines = append(lines, "End time not posted, so 90 minutes are set aside.")
 	}
 	for _, p := range m.Problems {
 		lines = append(lines, "Check with the board: "+p+".")
