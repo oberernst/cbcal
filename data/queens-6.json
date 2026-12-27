@@ -1,0 +1,353 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.googleapis.com/calendar/v3/calendars/queenscb6secretary%40gmail.com/events": {
+   "source": "calendar",
+   "read": "2026-12-26",
+   "seen": [
+    {
+     "source": "calendar",
+     "url": "https://www.nyc.gov/site/queenscb6/calendar/calendar.page",
+     "body": "health",
+     "month": "2026-11",
+     "date": "2026-11-02",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.nyc.gov/site/queenscb6/calendar/calendar.page",
+     "body": "board",
+     "month": "2026-11",
+     "date": "2026-11-12",
+     "start": "19:00",
+     "end": "21:30",
+     "location": "Helen Marshall Cultural Center",
+     "address": "120-55 Queens Boulevard, Kew Gardens, NY 11415",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.nyc.gov/site/queenscb6/calendar/calendar.page",
+     "body": "transportation",
+     "month": "2026-11",
+     "date": "2026-11-19",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.nyc.gov/site/queenscb6/calendar/calendar.page",
+     "body": "health",
+     "month": "2026-12",
+     "date": "2026-12-07",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.nyc.gov/site/queenscb6/calendar/calendar.page",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-17",
+     "start": "19:00",
+     "end": "22:00",
+     "location": "Helen Marshall Cultural Center",
+     "address": "120-55 Queens Boulevard, Kew Gardens, NY 11415",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.nyc.gov/site/queenscb6/calendar/calendar.page",
+     "body": "housing",
+     "month": "2026-12",
+     "date": "2026-12-22",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.nyc.gov/site/queenscb6/calendar/calendar.page",
+     "body": "health",
+     "month": "2027-01",
+     "date": "2027-01-04",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.nyc.gov/site/queenscb6/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-13",
+     "start": "19:00",
+     "end": "22:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.nyc.gov/site/queenscb6/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-02",
+     "date": "2027-02-11",
+     "start": "19:00",
+     "end": "22:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.nyc.gov/site/queenscb6/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-03",
+     "date": "2027-03-11",
+     "start": "19:00",
+     "end": "22:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.nyc.gov/site/queenscb6/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-04",
+     "date": "2027-04-14",
+     "start": "19:00",
+     "end": "22:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.nyc.gov/site/queenscb6/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-05",
+     "date": "2027-05-12",
+     "start": "19:00",
+     "end": "22:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.nyc.gov/site/queenscb6/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-06",
+     "date": "2027-06-09",
+     "start": "19:00",
+     "end": "22:00",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "queens-6-health-2026-11-1",
+   "body": "health",
+   "title": "Aging, Health \u0026 Recovery Services Committee",
+   "date": "2026-11-02",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb6/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "queens-6-board-2026-11-1",
+   "body": "board",
+   "title": "Community Board Meeting",
+   "date": "2026-11-12",
+   "start": "19:00",
+   "end": "21:30",
+   "location": "Helen Marshall Cultural Center",
+   "address": "120-55 Queens Boulevard, Kew Gardens, NY 11415",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb6/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "queens-6-transportation-2026-11-1",
+   "body": "transportation",
+   "title": "Transportation, Public Transit \u0026 Street Safety Committee",
+   "date": "2026-11-19",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb6/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "queens-6-health-2026-12-1",
+   "body": "health",
+   "title": "Aging, Health \u0026 Recovery Services Committee",
+   "date": "2026-12-07",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb6/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "queens-6-board-2026-12-1",
+   "body": "board",
+   "title": "Community Board Meeting",
+   "date": "2026-12-17",
+   "start": "19:00",
+   "end": "22:00",
+   "location": "Helen Marshall Cultural Center",
+   "address": "120-55 Queens Boulevard, Kew Gardens, NY 11415",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb6/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "queens-6-housing-2026-12-1",
+   "body": "housing",
+   "title": "Housing Stability \u0026 Social Service Committee",
+   "date": "2026-12-22",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb6/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "queens-6-health-2027-01-1",
+   "body": "health",
+   "title": "Aging, Health \u0026 Recovery Services Committee",
+   "date": "2027-01-04",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb6/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "queens-6-board-2027-01-1",
+   "body": "board",
+   "title": "Community Board Meeting",
+   "date": "2027-01-13",
+   "start": "19:00",
+   "end": "22:00",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb6/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "queens-6-board-2027-02-1",
+   "body": "board",
+   "title": "Community Board Meeting",
+   "date": "2027-02-11",
+   "start": "19:00",
+   "end": "22:00",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb6/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "queens-6-board-2027-03-1",
+   "body": "board",
+   "title": "Community Board Meeting",
+   "date": "2027-03-11",
+   "start": "19:00",
+   "end": "22:00",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb6/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "queens-6-board-2027-04-1",
+   "body": "board",
+   "title": "Community Board Meeting",
+   "date": "2027-04-14",
+   "start": "19:00",
+   "end": "22:00",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb6/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "queens-6-board-2027-05-1",
+   "body": "board",
+   "title": "Community Board Meeting",
+   "date": "2027-05-12",
+   "start": "19:00",
+   "end": "22:00",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb6/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "queens-6-board-2027-06-1",
+   "body": "board",
+   "title": "Community Board Meeting",
+   "date": "2027-06-09",
+   "start": "19:00",
+   "end": "22:00",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb6/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  }
+ ]
+}

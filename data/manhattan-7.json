@@ -1,0 +1,2285 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.googleapis.com/calendar/v3/calendars/2423cfeea1b6a6edeb8dcb3c1b25e7563b8371b026f0707ff433621c1765198e%40group.calendar.google.com/events": {
+   "source": "calendar",
+   "read": "2026-12-26",
+   "seen": [
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "health",
+     "month": "2026-11",
+     "date": "2026-11-02",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "board",
+     "month": "2026-11",
+     "date": "2026-11-04",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "New York Society for Ethical Culture",
+     "address": "2 West 64th Street, New York, NY 10023",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "business",
+     "month": "2026-11",
+     "date": "2026-11-05",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "note": "Posted as “Business \u0026 Consumer Issues Committee NEW DATE”",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "safety",
+     "month": "2026-11",
+     "date": "2026-11-09",
+     "start": "18:30",
+     "end": "19:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "note": "Posted as “Public Safety Task Force joint w/ Park \u0026 Environment Committee”",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "transportation",
+     "month": "2026-11",
+     "date": "2026-11-10",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "seniors",
+     "month": "2026-11",
+     "date": "2026-11-12",
+     "start": "10:00",
+     "end": "12:00",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "preservation",
+     "month": "2026-11",
+     "date": "2026-11-12",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "steering",
+     "month": "2026-11",
+     "date": "2026-11-17",
+     "start": "18:30",
+     "end": "20:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "youth",
+     "month": "2026-11",
+     "date": "2026-11-19",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "housing",
+     "month": "2026-11",
+     "date": "2026-11-23",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "note": "Posted as “Housing \u0026 Land Use Committee New Date”",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-01",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "HI New York City Hostel",
+     "address": "891 Amsterdam Avenue, New York, NY 10025",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "safety",
+     "month": "2026-12",
+     "date": "2026-12-07",
+     "start": "18:30",
+     "end": "19:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "transportation",
+     "month": "2026-12",
+     "date": "2026-12-08",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "note": "Posted as “Transportation Committee joint w/ Parks \u0026 Environment Committee”",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "business",
+     "month": "2026-12",
+     "date": "2026-12-09",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "seniors",
+     "month": "2026-12",
+     "date": "2026-12-10",
+     "start": "10:00",
+     "end": "12:00",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "preservation",
+     "month": "2026-12",
+     "date": "2026-12-10",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "youth",
+     "month": "2026-12",
+     "date": "2026-12-17",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "parks",
+     "month": "2026-12",
+     "date": "2026-12-21",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-05",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Church of St. Paul \u0026 St. Andrew",
+     "address": "263 West 86th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "safety",
+     "month": "2027-01",
+     "date": "2027-01-11",
+     "start": "18:30",
+     "end": "19:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "transportation",
+     "month": "2027-01",
+     "date": "2027-01-12",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "business",
+     "month": "2027-01",
+     "date": "2027-01-13",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "seniors",
+     "month": "2027-01",
+     "date": "2027-01-14",
+     "start": "10:00",
+     "end": "12:00",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "preservation",
+     "month": "2027-01",
+     "date": "2027-01-14",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "steering",
+     "month": "2027-01",
+     "date": "2027-01-19",
+     "start": "18:30",
+     "end": "20:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "housing",
+     "month": "2027-01",
+     "date": "2027-01-20",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "youth",
+     "month": "2027-01",
+     "date": "2027-01-21",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "parks",
+     "month": "2027-01",
+     "date": "2027-01-25",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "health",
+     "month": "2027-01",
+     "date": "2027-01-26",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "board",
+     "month": "2027-02",
+     "date": "2027-02-02",
+     "start": "18:30",
+     "end": "22:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "youth",
+     "month": "2027-02",
+     "date": "2027-02-04",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "note": "Posted as “Youth, Education \u0026 Libraries Committee NEW DATE”",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "safety",
+     "month": "2027-02",
+     "date": "2027-02-08",
+     "start": "18:30",
+     "end": "19:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "transportation",
+     "month": "2027-02",
+     "date": "2027-02-09",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "business",
+     "month": "2027-02",
+     "date": "2027-02-10",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "seniors",
+     "month": "2027-02",
+     "date": "2027-02-11",
+     "start": "10:00",
+     "end": "12:00",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "preservation",
+     "month": "2027-02",
+     "date": "2027-02-11",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "steering",
+     "month": "2027-02",
+     "date": "2027-02-16",
+     "start": "18:30",
+     "end": "20:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "parks",
+     "month": "2027-02",
+     "date": "2027-02-22",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "note": "Posted as “Park \u0026 Environment Committee New Date”",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "health",
+     "month": "2027-02",
+     "date": "2027-02-23",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "board",
+     "month": "2027-03",
+     "date": "2027-03-02",
+     "start": "18:30",
+     "end": "22:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "safety",
+     "month": "2027-03",
+     "date": "2027-03-08",
+     "start": "18:30",
+     "end": "19:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "transportation",
+     "month": "2027-03",
+     "date": "2027-03-09",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "business",
+     "month": "2027-03",
+     "date": "2027-03-10",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "seniors",
+     "month": "2027-03",
+     "date": "2027-03-11",
+     "start": "10:00",
+     "end": "12:00",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "preservation",
+     "month": "2027-03",
+     "date": "2027-03-11",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "parks",
+     "month": "2027-03",
+     "date": "2027-03-15",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "steering",
+     "month": "2027-03",
+     "date": "2027-03-16",
+     "start": "18:30",
+     "end": "20:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "housing",
+     "month": "2027-03",
+     "date": "2027-03-17",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "youth",
+     "month": "2027-03",
+     "date": "2027-03-18",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "health",
+     "month": "2027-03",
+     "date": "2027-03-30",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "board",
+     "month": "2027-04",
+     "date": "2027-04-06",
+     "start": "18:30",
+     "end": "22:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "seniors",
+     "month": "2027-04",
+     "date": "2027-04-08",
+     "start": "10:00",
+     "end": "12:00",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "preservation",
+     "month": "2027-04",
+     "date": "2027-04-08",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "safety",
+     "month": "2027-04",
+     "date": "2027-04-12",
+     "start": "18:30",
+     "end": "19:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "transportation",
+     "month": "2027-04",
+     "date": "2027-04-13",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "business",
+     "month": "2027-04",
+     "date": "2027-04-14",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "youth",
+     "month": "2027-04",
+     "date": "2027-04-15",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "parks",
+     "month": "2027-04",
+     "date": "2027-04-19",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "steering",
+     "month": "2027-04",
+     "date": "2027-04-20",
+     "start": "18:30",
+     "end": "20:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "housing",
+     "month": "2027-04",
+     "date": "2027-04-21",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "board",
+     "month": "2027-05",
+     "date": "2027-05-04",
+     "start": "18:30",
+     "end": "22:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "safety",
+     "month": "2027-05",
+     "date": "2027-05-10",
+     "start": "18:30",
+     "end": "19:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "transportation",
+     "month": "2027-05",
+     "date": "2027-05-11",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "business",
+     "month": "2027-05",
+     "date": "2027-05-12",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "seniors",
+     "month": "2027-05",
+     "date": "2027-05-13",
+     "start": "10:00",
+     "end": "12:00",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "preservation",
+     "month": "2027-05",
+     "date": "2027-05-13",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "parks",
+     "month": "2027-05",
+     "date": "2027-05-17",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "steering",
+     "month": "2027-05",
+     "date": "2027-05-18",
+     "start": "18:30",
+     "end": "20:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "housing",
+     "month": "2027-05",
+     "date": "2027-05-19",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "youth",
+     "month": "2027-05",
+     "date": "2027-05-20",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "health",
+     "month": "2027-05",
+     "date": "2027-05-25",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "board",
+     "month": "2027-06",
+     "date": "2027-06-01",
+     "start": "18:30",
+     "end": "22:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "safety",
+     "month": "2027-06",
+     "date": "2027-06-07",
+     "start": "18:30",
+     "end": "19:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "transportation",
+     "month": "2027-06",
+     "date": "2027-06-08",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "business",
+     "month": "2027-06",
+     "date": "2027-06-09",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "seniors",
+     "month": "2027-06",
+     "date": "2027-06-10",
+     "start": "10:00",
+     "end": "12:00",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "preservation",
+     "month": "2027-06",
+     "date": "2027-06-10",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "steering",
+     "month": "2027-06",
+     "date": "2027-06-15",
+     "start": "18:30",
+     "end": "20:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "housing",
+     "month": "2027-06",
+     "date": "2027-06-16",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "youth",
+     "month": "2027-06",
+     "date": "2027-06-17",
+     "start": "18:30",
+     "end": "22:00",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "parks",
+     "month": "2027-06",
+     "date": "2027-06-21",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.mcb7.org/",
+     "body": "health",
+     "month": "2027-06",
+     "date": "2027-06-22",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "Manhattan CB7 Office",
+     "address": "250 West 87th Street, New York, NY 10024",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "manhattan-7-health-2026-11-1",
+   "body": "health",
+   "title": "Health \u0026 Human Services Committee",
+   "date": "2026-11-02",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-board-2026-11-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2026-11-04",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "New York Society for Ethical Culture",
+   "address": "2 West 64th Street, New York, NY 10023",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-business-2026-11-1",
+   "body": "business",
+   "title": "Business \u0026 Consumer Issues Committee",
+   "date": "2026-11-05",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "note": "Posted as “Business \u0026 Consumer Issues Committee NEW DATE”",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-safety-2026-11-1",
+   "body": "safety",
+   "title": "Public Safety Task Force",
+   "date": "2026-11-09",
+   "start": "18:30",
+   "end": "19:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "note": "Posted as “Public Safety Task Force joint w/ Park \u0026 Environment Committee”",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-transportation-2026-11-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2026-11-10",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-seniors-2026-11-1",
+   "body": "seniors",
+   "title": "Senior Task Force",
+   "date": "2026-11-12",
+   "start": "10:00",
+   "end": "12:00",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-preservation-2026-11-1",
+   "body": "preservation",
+   "title": "Preservation Committee",
+   "date": "2026-11-12",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-steering-2026-11-1",
+   "body": "steering",
+   "title": "Steering Committee",
+   "date": "2026-11-17",
+   "start": "18:30",
+   "end": "20:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-youth-2026-11-1",
+   "body": "youth",
+   "title": "Youth, Education \u0026 Libraries Committee",
+   "date": "2026-11-19",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-housing-2026-11-1",
+   "body": "housing",
+   "title": "Housing \u0026 Land Use Committee",
+   "date": "2026-11-23",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "note": "Posted as “Housing \u0026 Land Use Committee New Date”",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-board-2026-12-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2026-12-01",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "HI New York City Hostel",
+   "address": "891 Amsterdam Avenue, New York, NY 10025",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-safety-2026-12-1",
+   "body": "safety",
+   "title": "Public Safety Task Force",
+   "date": "2026-12-07",
+   "start": "18:30",
+   "end": "19:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-transportation-2026-12-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2026-12-08",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "note": "Posted as “Transportation Committee joint w/ Parks \u0026 Environment Committee”",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-business-2026-12-1",
+   "body": "business",
+   "title": "Business \u0026 Consumer Issues Committee",
+   "date": "2026-12-09",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-seniors-2026-12-1",
+   "body": "seniors",
+   "title": "Senior Task Force",
+   "date": "2026-12-10",
+   "start": "10:00",
+   "end": "12:00",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-preservation-2026-12-1",
+   "body": "preservation",
+   "title": "Preservation Committee",
+   "date": "2026-12-10",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-youth-2026-12-1",
+   "body": "youth",
+   "title": "Youth, Education \u0026 Libraries Committee",
+   "date": "2026-12-17",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-parks-2026-12-1",
+   "body": "parks",
+   "title": "Parks \u0026 Environment Committee",
+   "date": "2026-12-21",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-board-2027-01-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-01-05",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Church of St. Paul \u0026 St. Andrew",
+   "address": "263 West 86th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-safety-2027-01-1",
+   "body": "safety",
+   "title": "Public Safety Task Force",
+   "date": "2027-01-11",
+   "start": "18:30",
+   "end": "19:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-transportation-2027-01-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2027-01-12",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-business-2027-01-1",
+   "body": "business",
+   "title": "Business \u0026 Consumer Issues Committee",
+   "date": "2027-01-13",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-seniors-2027-01-1",
+   "body": "seniors",
+   "title": "Senior Task Force",
+   "date": "2027-01-14",
+   "start": "10:00",
+   "end": "12:00",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-preservation-2027-01-1",
+   "body": "preservation",
+   "title": "Preservation Committee",
+   "date": "2027-01-14",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-steering-2027-01-1",
+   "body": "steering",
+   "title": "Steering Committee",
+   "date": "2027-01-19",
+   "start": "18:30",
+   "end": "20:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-housing-2027-01-1",
+   "body": "housing",
+   "title": "Housing \u0026 Land Use Committee",
+   "date": "2027-01-20",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-youth-2027-01-1",
+   "body": "youth",
+   "title": "Youth, Education \u0026 Libraries Committee",
+   "date": "2027-01-21",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-parks-2027-01-1",
+   "body": "parks",
+   "title": "Parks \u0026 Environment Committee",
+   "date": "2027-01-25",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-health-2027-01-1",
+   "body": "health",
+   "title": "Health \u0026 Human Services Committee",
+   "date": "2027-01-26",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-board-2027-02-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-02-02",
+   "start": "18:30",
+   "end": "22:00",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-youth-2027-02-1",
+   "body": "youth",
+   "title": "Youth, Education \u0026 Libraries Committee",
+   "date": "2027-02-04",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "note": "Posted as “Youth, Education \u0026 Libraries Committee NEW DATE”",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-safety-2027-02-1",
+   "body": "safety",
+   "title": "Public Safety Task Force",
+   "date": "2027-02-08",
+   "start": "18:30",
+   "end": "19:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-transportation-2027-02-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2027-02-09",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-business-2027-02-1",
+   "body": "business",
+   "title": "Business \u0026 Consumer Issues Committee",
+   "date": "2027-02-10",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-seniors-2027-02-1",
+   "body": "seniors",
+   "title": "Senior Task Force",
+   "date": "2027-02-11",
+   "start": "10:00",
+   "end": "12:00",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-preservation-2027-02-1",
+   "body": "preservation",
+   "title": "Preservation Committee",
+   "date": "2027-02-11",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-steering-2027-02-1",
+   "body": "steering",
+   "title": "Steering Committee",
+   "date": "2027-02-16",
+   "start": "18:30",
+   "end": "20:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-parks-2027-02-1",
+   "body": "parks",
+   "title": "Parks \u0026 Environment Committee",
+   "date": "2027-02-22",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "note": "Posted as “Park \u0026 Environment Committee New Date”",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-health-2027-02-1",
+   "body": "health",
+   "title": "Health \u0026 Human Services Committee",
+   "date": "2027-02-23",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-board-2027-03-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-03-02",
+   "start": "18:30",
+   "end": "22:00",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-safety-2027-03-1",
+   "body": "safety",
+   "title": "Public Safety Task Force",
+   "date": "2027-03-08",
+   "start": "18:30",
+   "end": "19:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-transportation-2027-03-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2027-03-09",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-business-2027-03-1",
+   "body": "business",
+   "title": "Business \u0026 Consumer Issues Committee",
+   "date": "2027-03-10",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-seniors-2027-03-1",
+   "body": "seniors",
+   "title": "Senior Task Force",
+   "date": "2027-03-11",
+   "start": "10:00",
+   "end": "12:00",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-preservation-2027-03-1",
+   "body": "preservation",
+   "title": "Preservation Committee",
+   "date": "2027-03-11",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-parks-2027-03-1",
+   "body": "parks",
+   "title": "Parks \u0026 Environment Committee",
+   "date": "2027-03-15",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-steering-2027-03-1",
+   "body": "steering",
+   "title": "Steering Committee",
+   "date": "2027-03-16",
+   "start": "18:30",
+   "end": "20:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-housing-2027-03-1",
+   "body": "housing",
+   "title": "Housing \u0026 Land Use Committee",
+   "date": "2027-03-17",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-youth-2027-03-1",
+   "body": "youth",
+   "title": "Youth, Education \u0026 Libraries Committee",
+   "date": "2027-03-18",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-health-2027-03-1",
+   "body": "health",
+   "title": "Health \u0026 Human Services Committee",
+   "date": "2027-03-30",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-board-2027-04-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-04-06",
+   "start": "18:30",
+   "end": "22:00",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-seniors-2027-04-1",
+   "body": "seniors",
+   "title": "Senior Task Force",
+   "date": "2027-04-08",
+   "start": "10:00",
+   "end": "12:00",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-preservation-2027-04-1",
+   "body": "preservation",
+   "title": "Preservation Committee",
+   "date": "2027-04-08",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-safety-2027-04-1",
+   "body": "safety",
+   "title": "Public Safety Task Force",
+   "date": "2027-04-12",
+   "start": "18:30",
+   "end": "19:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-transportation-2027-04-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2027-04-13",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-business-2027-04-1",
+   "body": "business",
+   "title": "Business \u0026 Consumer Issues Committee",
+   "date": "2027-04-14",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-youth-2027-04-1",
+   "body": "youth",
+   "title": "Youth, Education \u0026 Libraries Committee",
+   "date": "2027-04-15",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-parks-2027-04-1",
+   "body": "parks",
+   "title": "Parks \u0026 Environment Committee",
+   "date": "2027-04-19",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-steering-2027-04-1",
+   "body": "steering",
+   "title": "Steering Committee",
+   "date": "2027-04-20",
+   "start": "18:30",
+   "end": "20:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-housing-2027-04-1",
+   "body": "housing",
+   "title": "Housing \u0026 Land Use Committee",
+   "date": "2027-04-21",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-board-2027-05-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-05-04",
+   "start": "18:30",
+   "end": "22:00",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-safety-2027-05-1",
+   "body": "safety",
+   "title": "Public Safety Task Force",
+   "date": "2027-05-10",
+   "start": "18:30",
+   "end": "19:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-transportation-2027-05-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2027-05-11",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-business-2027-05-1",
+   "body": "business",
+   "title": "Business \u0026 Consumer Issues Committee",
+   "date": "2027-05-12",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-seniors-2027-05-1",
+   "body": "seniors",
+   "title": "Senior Task Force",
+   "date": "2027-05-13",
+   "start": "10:00",
+   "end": "12:00",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-preservation-2027-05-1",
+   "body": "preservation",
+   "title": "Preservation Committee",
+   "date": "2027-05-13",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-parks-2027-05-1",
+   "body": "parks",
+   "title": "Parks \u0026 Environment Committee",
+   "date": "2027-05-17",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-steering-2027-05-1",
+   "body": "steering",
+   "title": "Steering Committee",
+   "date": "2027-05-18",
+   "start": "18:30",
+   "end": "20:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-housing-2027-05-1",
+   "body": "housing",
+   "title": "Housing \u0026 Land Use Committee",
+   "date": "2027-05-19",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-youth-2027-05-1",
+   "body": "youth",
+   "title": "Youth, Education \u0026 Libraries Committee",
+   "date": "2027-05-20",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-health-2027-05-1",
+   "body": "health",
+   "title": "Health \u0026 Human Services Committee",
+   "date": "2027-05-25",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-board-2027-06-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-06-01",
+   "start": "18:30",
+   "end": "22:00",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-safety-2027-06-1",
+   "body": "safety",
+   "title": "Public Safety Task Force",
+   "date": "2027-06-07",
+   "start": "18:30",
+   "end": "19:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-transportation-2027-06-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2027-06-08",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-business-2027-06-1",
+   "body": "business",
+   "title": "Business \u0026 Consumer Issues Committee",
+   "date": "2027-06-09",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-seniors-2027-06-1",
+   "body": "seniors",
+   "title": "Senior Task Force",
+   "date": "2027-06-10",
+   "start": "10:00",
+   "end": "12:00",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-preservation-2027-06-1",
+   "body": "preservation",
+   "title": "Preservation Committee",
+   "date": "2027-06-10",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-steering-2027-06-1",
+   "body": "steering",
+   "title": "Steering Committee",
+   "date": "2027-06-15",
+   "start": "18:30",
+   "end": "20:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-housing-2027-06-1",
+   "body": "housing",
+   "title": "Housing \u0026 Land Use Committee",
+   "date": "2027-06-16",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-youth-2027-06-1",
+   "body": "youth",
+   "title": "Youth, Education \u0026 Libraries Committee",
+   "date": "2027-06-17",
+   "start": "18:30",
+   "end": "22:00",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-parks-2027-06-1",
+   "body": "parks",
+   "title": "Parks \u0026 Environment Committee",
+   "date": "2027-06-21",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-7-health-2027-06-1",
+   "body": "health",
+   "title": "Health \u0026 Human Services Committee",
+   "date": "2027-06-22",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "Manhattan CB7 Office",
+   "address": "250 West 87th Street, New York, NY 10024",
+   "status": "confirmed",
+   "sources": [
+    "https://www.mcb7.org/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:27:18Z"
+  }
+ ]
+}
