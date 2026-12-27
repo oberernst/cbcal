@@ -93,15 +93,15 @@ const core = (() => {
   const senate = "https://www.nysenate.gov/legislation/laws/PBO/";
   const notice = { name: "Open Meetings Law § 104", says: "Public notice. A public body that is able to must post the time and place of its meetings conspicuously on its website.", href: `${senate}104` };
   const video = { name: "Open Meetings Law § 103-a", says: "Meetings by video. A local public body that holds them must keep an official website and post the recordings there.", href: `${senate}103-A` };
-  const unread = "so this map can’t show its meetings or carry its notices.", spared = "The warning is about the calendar, not the neighborhood.";
+  const unread = "so this map can’t show its meetings or carry its notices.", spared = "The patient is the calendar, not the neighborhood.";
   const blocked = { kind: "tape", tag: "Warning", title: "Calendar blocked", law: [notice, video] };
-  const condemned = { kind: "decay", tag: "Condemned", title: "Calendar left to decay", law: [] };
+  const ailing = { kind: "medical", tag: "Medical emergency", title: "Calendar in critical condition", law: [] };
   // What is wrong with a board's calendar, as seen in December 2026.
   const warnings = {
     "manhattan-5": { ...blocked, why: `This board’s site puts a browser check in front of its pages. Programs are turned away, ${unread}` },
     "manhattan-11": { ...blocked, why: `This board keeps its calendar on Airtable, which bars programs from reading it, ${unread}` },
-    "bronx-12": { ...condemned, why: `In December 2026 this board’s calendar page had no dates on it, and its newest agenda was from May. ${spared}`, law: [notice] },
-    "brooklyn-12": { ...condemned, why: `In December 2026 this board’s calendar page was empty and its meetings page was still on 2025. Look for its next dates on its home page. ${spared}` },
+    "bronx-12": { ...ailing, why: `In December 2026 this board’s calendar page had no dates on it, and its newest agenda was from May. ${spared}`, law: [notice] },
+    "brooklyn-12": { ...ailing, why: `In December 2026 this board’s calendar page was empty and its meetings page was still on 2025. Look for its next dates on its home page. ${spared}` },
   };
   const warning = b => b.covered ? null : warnings[b.id] ?? null;
 

@@ -77,10 +77,10 @@ test("the page's script is one a browser takes", () => {
   assert.doesNotThrow(() => new Function(read("core.js") + read("map.js")));
 });
 
-test("a board whose calendar programs cannot read is taped off, and one left to go stale is condemned", () => {
+test("a board whose calendar programs cannot read is taped off, and one left to go stale is a medical emergency", () => {
   const of = kind => boards.filter(b => core.warning(b)?.kind === kind).map(b => b.id);
   assert.deepEqual(of("tape"), ["manhattan-5", "manhattan-11"]);
-  assert.deepEqual(of("decay"), ["bronx-12", "brooklyn-12"]);
+  assert.deepEqual(of("medical"), ["bronx-12", "brooklyn-12"]);
   assert.equal(boards.filter(b => core.warning(b)).length, 4);
   const [five, eleven] = ["manhattan-5", "manhattan-11"].map(id => core.warning(board(id)));
   assert.deepEqual(five.law.map(l => l.href), ["https://www.nysenate.gov/legislation/laws/PBO/104", "https://www.nysenate.gov/legislation/laws/PBO/103-A"]);
@@ -88,8 +88,9 @@ test("a board whose calendar programs cannot read is taped off, and one left to 
   assert.notEqual(eleven.why, five.why);
 });
 
-test("a condemned calendar is told apart from its neighborhood, and says where any dates are", () => {
+test("an ailing calendar is told apart from its neighborhood, and says where any dates are", () => {
   for (const id of ["bronx-12", "brooklyn-12"]) assert.match(core.warning(board(id)).why, /not the neighborhood/);
+  for (const id of ["bronx-12", "brooklyn-12"]) assert.equal(core.warning(board(id)).tag, "Medical emergency");
   assert.match(core.warning(board("brooklyn-12")).why, /home page/);
   assert.match(board("brooklyn-12").url, /index\.page$/);
 });

@@ -161,62 +161,45 @@ const taped = () => {
   return tape = ctx.createPattern(tile, "repeat");
 };
 
-// The biohazard sign, drawn to its standard proportions.
-const biohazard = (size, color) => {
-  const e = el("canvas", { width: size, height: size }), c = e.getContext("2d"), blades = [-90, 30, 150].map(a => a * Math.PI / 180);
-  const disc = (d, a, r) => { c.beginPath(); c.arc(d * Math.cos(a), d * Math.sin(a), r, 0, 7); c.fill(); };
-  c.translate(size / 2, size * 0.54);
-  c.scale(size / 54, size / 54);
-  c.fillStyle = c.strokeStyle = color;
-  for (const a of blades) disc(11, a, 15);
-  c.globalCompositeOperation = "destination-out";
-  for (const a of blades) disc(15, a, 10.5);
-  disc(0, 0, 3);
-  for (const a of blades) { c.save(); c.rotate(a); c.fillRect(0, -0.5, 7, 1); c.fillRect(22, -2, 6, 4); c.restore(); }
-  c.globalCompositeOperation = "source-over";
-  for (const a of blades) { c.save(); c.beginPath(); c.arc(15 * Math.cos(a), 15 * Math.sin(a), 9.5, 0, 7); c.clip(); c.lineWidth = 3.5; c.beginPath(); c.arc(0, 0, 11.75, 0, 7); c.stroke(); c.restore(); }
+// One heartbeat: how far the trace stands off its line at u, from 0 to 1.
+const beat = u => [[0.18, 0.03, 0.14], [0.36, 0.012, -0.16], [0.4, 0.014, 1], [0.44, 0.014, -0.34], [0.66, 0.045, 0.24]].reduce((h, [at, wide, tall]) => h + tall * Math.exp(-(((u - at) / wide) ** 2) / 2), 0);
+const scarlet = "#c8102e";
+
+// A heart with a trace across it.
+const heart = (size, color, line) => {
+  const e = el("canvas", { width: size, height: size }), c = e.getContext("2d");
+  c.scale(size / 100, size / 100);
+  c.fillStyle = color;
+  c.beginPath();
+  c.moveTo(50, 90);
+  c.bezierCurveTo(16, 64, 6, 48, 6, 33);
+  c.bezierCurveTo(6, 8, 40, 4, 50, 27);
+  c.bezierCurveTo(60, 4, 94, 8, 94, 33);
+  c.bezierCurveTo(94, 48, 84, 64, 50, 90);
+  c.fill();
+  c.strokeStyle = line;
+  c.lineWidth = 6;
+  c.lineJoin = c.lineCap = "round";
+  c.beginPath();
+  for (const [x, y] of [[10, 46], [34, 46], [42, 28], [53, 66], [60, 46], [90, 46]]) c.lineTo(x, y);
+  c.globalCompositeOperation = "source-atop";
+  c.stroke();
   return e;
 };
-const acid = "#b9d936", soot = "#171a14";
 
-// Stained and cracked concrete, for a calendar left to go stale.
-let rot = null;
-const rotten = () => {
-  if (rot) return rot;
-  const size = 256, tile = el("canvas", { width: size, height: size }), c = tile.getContext("2d");
-  const around = paint => { for (const x of [-size, 0, size]) for (const y of [-size, 0, size]) { c.save(); c.translate(x, y); paint(); c.restore(); } };
-  c.fillStyle = "#5b5d50";
+// The paper a heart monitor prints on, for a calendar left to go stale.
+let chart = null;
+const charted = () => {
+  if (chart) return chart;
+  const size = 60, tile = el("canvas", { width: size, height: size }), c = tile.getContext("2d");
+  c.fillStyle = "#fff1ee";
   c.fillRect(0, 0, size, size);
-  seed = 23;
-  for (const [color, count, least, most] of [["35,37,30", 12, 26, 64], ["124,62,26", 11, 14, 44], ["104,128,34", 9, 12, 36]]) for (let i = 0; i < count; i++) {
-    const x = chance() * size, y = chance() * size, r = least + chance() * (most - least), tall = 1 + chance() * 0.9, deep = 0.45 + chance() * 0.4;
-    around(() => {
-      c.translate(x, y);
-      c.scale(1, tall);
-      const stain = c.createRadialGradient(0, 0, 0, 0, 0, r);
-      stain.addColorStop(0, `rgba(${color},${deep})`);
-      stain.addColorStop(0.7, `rgba(${color},${deep * 0.7})`);
-      stain.addColorStop(1, `rgba(${color},0)`);
-      c.fillStyle = stain;
-      c.fillRect(-r, -r, 2 * r, 2 * r);
-    });
+  for (let i = 0; i < 10; i++) {
+    c.fillStyle = i % 5 ? "rgba(200,16,46,.16)" : "rgba(200,16,46,.42)";
+    c.fillRect(i * 6, 0, 1, size);
+    c.fillRect(0, i * 6, size, 1);
   }
-  for (let i = 0; i < 700; i++) { c.fillStyle = chance() < 0.6 ? "rgba(18,20,15,.4)" : "rgba(205,206,186,.28)"; c.fillRect(chance() * size, chance() * size, 1 + chance() * 1.6, 1 + chance() * 1.6); }
-  c.lineCap = c.lineJoin = "round";
-  const crack = (x, y, turn, steps, width) => {
-    const line = [[x, y]], arms = [];
-    for (let i = 0; i < steps; i++) {
-      turn += (chance() - 0.5) * 1.3;
-      x += Math.cos(turn) * 11;
-      y += Math.sin(turn) * 11;
-      line.push([x, y]);
-      if (width > 1 && chance() < 0.3) arms.push([x, y, turn + (chance() < 0.5 ? 1 : -1) * 0.9]);
-    }
-    around(() => { for (const [color, off] of [["rgba(196,198,178,.35)", 1.2], [soot, 0]]) { c.strokeStyle = color; c.lineWidth = width; c.beginPath(); for (const [a, b] of line) c.lineTo(a + off, b + off); c.stroke(); } });
-    for (const [a, b, way] of arms) crack(a, b, way, 4, width * 0.55);
-  };
-  for (let i = 0; i < 5; i++) crack(chance() * size, chance() * size, chance() * 7, 13, 1.9);
-  return rot = ctx.createPattern(tile, "repeat");
+  return chart = ctx.createPattern(tile, "repeat");
 };
 
 // Where each borough's name is lettered: middle, slant, and span in grid units.
@@ -260,7 +243,7 @@ const draw = (now, dt) => {
     if (b?.covered) continue;
     if (!b) continue;
     if (alarm.has(b.id)) {
-      const decay = alarm.get(b.id).kind === "decay", tape = decay ? rotten() : taped();
+      const tape = alarm.get(b.id).kind === "medical" ? charted() : taped();
       tape.setTransform(new DOMMatrix().translate(d.at[0], d.at[1]).scale(px * clamp(0.7 + k * 5, 0.8, 2.4)));
       ctx.globalAlpha = ramp(age, 1.2, 2.2);
       ctx.fillStyle = tape;
@@ -304,7 +287,7 @@ const draw = (now, dt) => {
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   letter(age, k);
   for (const b of covered) plate(b, age, place, px);
-  for (const [id, w] of alarm) (w.kind === "decay" ? blight : hazard)(byId.get(id), age, t, place, px);
+  for (const [id, w] of alarm) (w.kind === "medical" ? medical : hazard)(byId.get(id), age, t, place, px);
   marks(dt);
 };
 
@@ -420,46 +403,44 @@ const hazard = (b, age, t, place, px) => {
   ctx.fillRect(x - r * 0.1, y + r * 0.18, r * 0.2, r * 0.2);
 };
 
-// A biohazard placard, a failing glow round the district, and spores rising.
-const badge = biohazard(192, soot);
-const blight = (b, age, t, place, px) => {
+// The trace runs across the district and goes flat, over and over. A heart
+// beats on a placard, and the border with it.
+const badge = heart(192, "#fff", scarlet);
+const medical = (b, age, t, place, px) => {
   const seen = ramp(age, 1.8, 2.6), { k } = cam, path = fills.get(b.cd);
   if (seen <= 0) return;
+  const still = calm.matches, run = still ? 1 : t / 6 % 1.25, thump = still ? 0 : Math.exp(-(t * 1.1 % 1) * 5);
+  const [x, y] = core.screen(cam, view, ...b.at), r = clamp(10 + k * 62, 13, 46) + lens.get(b.id) * 2;
+  const [left] = core.screen(cam, view, b.box[0], b.box[1]), [right] = core.screen(cam, view, b.box[2], b.box[3]);
+  place(0, 0);
+  ctx.save();
+  ctx.clip(path, "evenodd");
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const wide = right - left, tall = r * 1.9, line = y + r * 0.35, head = Math.min(run, 1) * wide;
+  const at = d => { const u = d / wide; return line - tall * beat(u * 5 % 1) * (u < 0.4 ? 1 : u < 0.6 ? 0.4 : 0); };
+  ctx.beginPath();
+  for (let d = 0; d <= head; d += 1) ctx.lineTo(left + d, at(d));
+  ctx.strokeStyle = scarlet;
+  ctx.lineWidth = clamp(r / 9, 1.6, 4);
+  ctx.globalAlpha = seen * (1 - ramp(run, 1.12, 1.25));
+  ctx.stroke();
+  if (run < 1) { ctx.fillStyle = scarlet; ctx.beginPath(); ctx.arc(left + head, at(head), ctx.lineWidth * 1.6, 0, 7); ctx.fill(); }
+  ctx.restore();
   place(0, 0);
   ctx.lineJoin = "round";
-  const glow = calm.matches ? 0.5 : 0.25 + 0.75 * Math.max(0, Math.sin(t * 1.9 + b.cd) * Math.sin(t * 0.7));
-  ctx.strokeStyle = acid;
-  ctx.globalAlpha = seen * 0.45 * glow;
-  ctx.lineWidth = px * 11;
-  ctx.stroke(path);
+  ctx.strokeStyle = scarlet;
+  if (thump > 0.02) { ctx.globalAlpha = seen * 0.45 * thump; ctx.lineWidth = px * (16 - 9 * thump); ctx.stroke(path); }
   ctx.globalAlpha = seen;
-  ctx.strokeStyle = soot;
-  ctx.lineWidth = px * 4;
+  ctx.strokeStyle = "#fff";
+  ctx.lineWidth = px * 5;
   ctx.stroke(path);
-  ctx.strokeStyle = acid;
-  ctx.lineWidth = px * 1.6;
+  ctx.strokeStyle = scarlet;
+  ctx.lineWidth = px * 2.8;
   ctx.stroke(path);
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  const [x, y] = core.screen(cam, view, ...b.at), r = clamp(12 + k * 70, 15, 52) + lens.get(b.id) * 2;
-  if (!calm.matches) for (let i = 0; i < 9; i++) {
-    const u = (t * 0.11 + i * 0.381) % 1, side = Math.sin(i * 2.4) * r * 1.7 + Math.sin(t * 0.8 + i) * 4;
-    ctx.globalAlpha = seen * 0.9 * Math.sin(u * Math.PI);
-    ctx.fillStyle = acid;
-    ctx.beginPath(); ctx.arc(x + side, y + r * 1.2 - u * r * 3.4, 1.1 + i % 3 * 0.6, 0, 7); ctx.fill();
-  }
-  ctx.globalAlpha = seen;
-  ctx.save();
-  ctx.translate(x, y);
-  ctx.rotate(-0.09);
-  for (const [color, by] of [[soot, 1], [acid, 0.9]]) {
-    ctx.fillStyle = color;
-    ctx.beginPath();
-    for (const [a, c] of [[0, -1], [1, 0], [0, 1], [-1, 0]]) ctx.lineTo(a * r * 1.25 * by, c * r * 1.25 * by);
-    ctx.closePath();
-    ctx.fill();
-  }
-  ctx.drawImage(badge, -r * 0.62, -r * 0.66, r * 1.24, r * 1.24);
-  ctx.restore();
+  for (const [color, by] of [["#fff", 1.16], [scarlet, 1]]) { ctx.fillStyle = color; ctx.beginPath(); ctx.roundRect(x - r * by, y - r * by, 2 * r * by, 2 * r * by, r * 0.36); ctx.fill(); }
+  const h = r * (1.5 + 0.14 * thump);
+  ctx.drawImage(badge, x - h / 2, y - h * 0.48, h, h);
 };
 
 // Corner marks frame what is picked or pointed at, and slide between boards.
@@ -601,7 +582,7 @@ const card = () => {
     body.append(list, el("p", { className: "soft", style: "margin-top:12px", textContent: `Checked ${short(c.checked)}. Confirm with the board before you travel${c.phone ? `: ${c.phone}` : ""}.` }));
   }
   const kept = panel.scrollTop, same = panel.dataset.id === b.id;
-  panel.replaceChildren(...[sign, w && el("div", { className: `band ${w.kind}` }, el("b", {}, w.kind === "decay" && biohazard(56, acid), w.tag)), body].filter(Boolean));
+  panel.replaceChildren(...[sign, w && el("div", { className: `band ${w.kind}` }, el("b", {}, w.kind === "medical" && heart(56, "#fff", scarlet), w.tag)), body].filter(Boolean));
   panel.scrollTop = same ? kept : 0;
   panel.dataset.id = b.id;
 };

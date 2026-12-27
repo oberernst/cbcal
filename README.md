@@ -39,7 +39,7 @@ the rest are sketched, with a link to the board's own site. Four carry a
 warning, written in `core.js`. Manhattan 5 and 11, whose calendars programs are
 kept from reading, are taped off, with the sections of the Open Meetings Law on
 public notice. Bronx 12 and Brooklyn 12, whose calendar pages have no dates, are
-condemned. A board loses its warning when it is covered.
+medical emergencies. A board loses its warning when it is covered.
 
 What the reconciler holds to:
 
