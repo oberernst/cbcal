@@ -1,0 +1,30 @@
+{
+  "id": "bronx-2",
+  "name": "Bronx Community Board 2",
+  "url": "https://www.nyc.gov/site/bronxcb2/index.page",
+  "email": "brxcb2@optonline.net",
+  "phone": "718-328-9125",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Bronx CB2 Office", "address": "1029 East 163rd Street, Suite 202, Bronx, NY 10459", "at": [-73.892064, 40.82126], "match": ["1029 east 163"]},
+    {"id": "arms", "name": "Open Arms", "address": "858 Westchester Avenue, Bronx, NY 10459", "at": [-73.900709, 40.819712], "match": ["858 westchester"]},
+    {"id": "casita", "name": "Casita Maria", "address": "928 Simpson Street, Bronx, NY 10459", "at": [-73.892962, 40.820399], "match": ["928 simpson"]},
+    {"id": "school", "name": "PS 333", "address": "888 Rev. James A. Polite Avenue, Bronx, NY 10459", "at": [-73.898565, 40.820117], "match": ["ps 333", "888 rev"]},
+    {"id": "point", "name": "The Point CDC", "address": "940 Garrison Avenue, Bronx, NY 10474", "at": [-73.890544, 40.818197], "match": ["940 garrison"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Full Board Meeting", "match": ["full board"]},
+    {"id": "economic", "name": "Economic Development & Municipal Services Committee", "match": ["economic development"]},
+    {"id": "licensing", "name": "Franchise, Licensing & Permits Committee", "match": ["franchise"]},
+    {"id": "health", "name": "Health & Human Services Committee", "match": ["health"]},
+    {"id": "housing", "name": "Housing & Land Use Committee", "match": ["housing"]},
+    {"id": "events", "name": "Special Events & Public Relations Committee", "match": ["special events"]},
+    {"id": "youth", "name": "Youth & Education Committee", "match": ["education", "youth"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee", "cmte"]}
+  ],
+  "ignore": ["closed", "precinct"],
+  "sources": [
+    {"id": "events", "url": "https://www.nyc.gov/assets/bronxcb2/js/calendar-events.js", "page": "https://www.nyc.gov/site/bronxcb2/calendar/calendar.page", "parser": "nyc-calevents"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

@@ -44,10 +44,12 @@ type Body struct {
 }
 
 // Source is something to read. One with From is found among the links of
-// another source, matched by Link, and the newest Latest of them are read.
+// another source, matched by Link, and the newest Latest of them are read. Page
+// is what people are sent to where URL is only the data behind it.
 type Source struct {
 	ID     string `json:"id"`
 	URL    string `json:"url"`
+	Page   string `json:"page"`
 	From   string `json:"from"`
 	Link   string `json:"link"`
 	Latest int    `json:"latest"`

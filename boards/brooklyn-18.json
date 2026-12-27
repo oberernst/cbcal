@@ -1,0 +1,27 @@
+{
+  "id": "brooklyn-18",
+  "name": "Brooklyn Community Board 18",
+  "url": "https://www.nyc.gov/site/brooklyncb18/index.page",
+  "email": "bk18@cb.nyc.gov",
+  "phone": "718-241-0422",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Brooklyn CB18 Office", "address": "1097 Bergen Avenue, Brooklyn, NY 11234", "at": [-73.916312, 40.629359], "match": ["1097 bergen", "community board office"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Monthly Board Meeting", "match": ["monthly board"]},
+    {"id": "planning", "name": "Planning & Zoning Committee", "match": ["planning & zoning"]},
+    {"id": "sla", "name": "SLA & Cannabis Committee", "match": ["sla/cannabis"]},
+    {"id": "transportation", "name": "Transportation Committee", "match": ["transportation"]},
+    {"id": "parks", "name": "Parks Committee", "match": ["parks"]},
+    {"id": "budget", "name": "Capital & Expense Budget Committee", "match": ["budget"]},
+    {"id": "bylaws", "name": "Bylaws & Policies Committee", "match": ["bylaws"]},
+    {"id": "landmarks", "name": "Landmarks & Street Co-Naming Committee", "match": ["landmarks"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee"]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "events", "url": "https://www.nyc.gov/assets/brooklyncb18/js/calendar-events.js", "page": "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page", "parser": "nyc-calevents"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "brooklyn-9",
+  "name": "Brooklyn Community Board 9",
+  "url": "https://www.nyc.gov/site/brooklyncb9/index.page",
+  "email": "infobk09@cb.nyc.gov",
+  "phone": "718-778-9279",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Brooklyn CB9 Office", "address": "890 Nostrand Avenue, Brooklyn, NY 11225", "at": [-73.950993, 40.667621], "match": ["890 nostrand ave"]},
+    {"id": "empire", "name": "400 Empire Boulevard", "address": "400 Empire Boulevard, Brooklyn, NY 11225", "at": [-73.949421, 40.663674], "match": ["400 empire boulevard, bk", "400 empire blvd", "400 empire"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "General Board Meeting", "match": ["general board"]},
+    {"id": "executive", "name": "Executive Committee", "match": ["executive"]},
+    {"id": "economic", "name": "Economic Development Committee", "match": ["economic development"]},
+    {"id": "environment", "name": "Environmental Protection Committee", "match": ["environmental protection"]},
+    {"id": "health", "name": "Health & Social Services Committee", "match": ["health and social"]},
+    {"id": "housing", "name": "Housing Committee", "match": ["housing"]},
+    {"id": "land", "name": "ULURP & Land Use Committee", "match": ["land use"]},
+    {"id": "parks", "name": "Parks, Recreation & Culture Committee", "match": ["parks"]},
+    {"id": "safety", "name": "Public Safety Committee", "match": ["public safety"]},
+    {"id": "transportation", "name": "Transportation Committee", "match": ["transportation"]},
+    {"id": "youth", "name": "Youth Services, Education & Libraries Committee", "match": ["youth services"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee"]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "events", "url": "https://www.nyc.gov/assets/brooklyncb9/data/calendar.csv", "page": "https://www.nyc.gov/site/brooklyncb9/calendar/calendar.page", "parser": "nyc-csv"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

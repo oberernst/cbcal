@@ -4,8 +4,9 @@ Reads community boards' meeting calendars, in whatever form each board posts
 them, and publishes them as feeds people can subscribe to. GitHub Actions runs
 it; nothing else has to stay up.
 
-Fourteen of the city's 59 boards are covered: Bronx 4, 6 and 8, Brooklyn 6, 7,
-10, 11, 14 and 17, Manhattan 1, 2, 4 and 10, and Queens 3.
+Twenty-two of the city's 59 boards are covered: Bronx 2, 4, 6 and 8, Brooklyn 1,
+4, 6, 7, 9, 10, 11, 14, 17 and 18, Manhattan 1, 2, 4, 8, 10 and 12, and Queens 3
+and 5.
 
 ## How it works
 
@@ -151,9 +152,11 @@ it, such as `queens-7` or `staten-island-2`.
   place that says more than the file knows keeps its own words, and one with
   another street number gets no address.
 - `sources` are what to read: an address, or with `from` and `link` the newest
-  documents another source links to.
+  documents another source links to. `page` is where to send people when the
+  address holds only the data behind a page.
 
-For a board on The Events Calendar, copy `boards/manhattan-4.json` instead.
+For a board on The Events Calendar, copy `boards/manhattan-4.json` instead, and
+for an nyc.gov calendar drawn from a script, `boards/bronx-2.json`.
 There a body with no `name`, listed last, takes in what no other body matches
 and shows it under the title it was posted with; `ignore` lists what to leave
 out, such as days the office is closed. A meeting several bodies hold goes under
@@ -171,12 +174,11 @@ the address for each.
 
 | Boards | They post | What it takes |
 |---|---|---|
-| Bronx 2, Brooklyn 1 and 18, Queens 5 | the script behind an nyc.gov calendar | a board file each: `nyc-calevents` reads it |
 | Bronx 1, 3, 5, 7, 9 and 10, Queens 8 and 12, Staten Island 3 | PDFs | a board file each, and Claude for every new PDF |
 | Staten Island 1 and 2 | scans | the same, less legible |
-| Brooklyn 2, 3, 5 and 8, Manhattan 7, 8 and 9, Queens 2, 6 and 13 | a Google Calendar | a new parser and a Google API key |
-| Brooklyn 13, 15 and 16, Manhattan 3, 6 and 12, Queens 1, 7, 9, 11 and 14 | a web page | a look at each page: no two are laid out alike |
+| Brooklyn 2, 3, 5 and 8, Manhattan 7 and 9, Queens 2, 6 and 13 | a Google Calendar | a new parser and a Google API key |
+| Brooklyn 13, 15 and 16, Manhattan 3 and 6, Queens 1, 7, 9, 11 and 14 | a web page | a look at each page: no two are laid out alike |
 | Manhattan 11 | an Airtable | a parser for one board |
-| Bronx 11, Brooklyn 9, Queens 10 | agendas only | reading dates out of agendas |
-| Bronx 12, Brooklyn 4 and 12, Queens 4 | nothing current | asking the board |
+| Bronx 11, Queens 10 | agendas only | reading dates out of agendas |
+| Bronx 12, Brooklyn 12, Queens 4 | nothing current | asking the board |
 | Manhattan 5 | a site behind Cloudflare's browser check, which turns every program away | asking the board to let the calendar through |

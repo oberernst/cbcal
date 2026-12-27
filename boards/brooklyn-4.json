@@ -1,0 +1,25 @@
+{
+  "id": "brooklyn-4",
+  "name": "Brooklyn Community Board 4",
+  "url": "https://www.nyc.gov/site/brooklyncb4/index.page",
+  "email": "bk04@cb.nyc.gov",
+  "phone": "718-628-8400",
+  "timezone": "America/New_York",
+  "places": [],
+  "bodies": [
+    {"id": "board", "name": "Full Board Meeting", "match": ["full board"]},
+    {"id": "executive", "name": "Executive Board", "match": ["executive board"]},
+    {"id": "licenses", "name": "Permits & Licenses Committee", "match": ["permits and licenses"]},
+    {"id": "environment", "name": "Environmental Protection, Transportation & Sanitation and Parks & Recreation Committees", "match": ["environmental protection"]},
+    {"id": "economic", "name": "Economic Development and Housing & Land Use Committees", "match": ["economic development"]},
+    {"id": "arts", "name": "Arts, Culture & Technology and Youth & Education Committees", "match": ["arts/culture"]},
+    {"id": "civic", "name": "Civic, Public Safety & Religious and Health, Human Services, Senior Citizens & Veterans Committees", "match": ["civic/public safety"]},
+    {"id": "budget", "name": "Ad Hoc Budget Committee", "match": ["ad hoc budget"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee"]}
+  ],
+  "ignore": ["closed", "remotely"],
+  "sources": [
+    {"id": "events", "url": "https://www.nyc.gov/assets/brooklyncb4/js/calendar-events.js", "page": "https://www.nyc.gov/site/brooklyncb4/calendar/calendar.page", "parser": "nyc-calevents"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

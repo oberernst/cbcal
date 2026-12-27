@@ -1,0 +1,31 @@
+{
+  "id": "queens-5",
+  "name": "Queens Community Board 5",
+  "url": "https://www.nyc.gov/site/queenscb5/index.page",
+  "email": "qn05@cb.nyc.gov",
+  "phone": "718-366-1834",
+  "timezone": "America/New_York",
+  "places": [],
+  "bodies": [
+    {"id": "board", "name": "Board Meeting", "match": ["board meeting"]},
+    {"id": "executive", "name": "Executive Committee", "match": ["executive"]},
+    {"id": "safety", "name": "Public Safety Services Committee", "match": ["public safety"]},
+    {"id": "transportation", "name": "Transportation & Public Transit Services Committees", "match": ["transportation"]},
+    {"id": "zoning", "name": "Zoning & Land Use Review Committee", "match": ["zoning"]},
+    {"id": "housing", "name": "Housing Services Committee", "match": ["housing"]},
+    {"id": "sanitation", "name": "Sanitation Services Committee", "match": ["sanitation"]},
+    {"id": "parks", "name": "Parks Services Committee", "match": ["parks"]},
+    {"id": "environment", "name": "Environmental Services Committee", "match": ["environmental"]},
+    {"id": "health", "name": "Health & Human Services Committee", "match": ["health"]},
+    {"id": "homeless", "name": "Homeless Services Committee", "match": ["homeless"]},
+    {"id": "library", "name": "Library Services Committee", "match": ["library"]},
+    {"id": "education", "name": "Education Services Committee", "match": ["education"]},
+    {"id": "youth", "name": "Youth Services Planning Committee", "match": ["youth"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee"]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "events", "url": "https://www.nyc.gov/assets/queenscb5/js/calendar_events.js", "page": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page", "parser": "nyc-calevents"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

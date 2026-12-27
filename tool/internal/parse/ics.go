@@ -12,59 +12,57 @@ import (
 
 var unescape = strings.NewReplacer(`\\`, `\`, `\,`, `,`, `\;`, `;`, `\n`, "\n", `\N`, "\n")
 
-// ICS reads an iCalendar feed, such as the public address of a Google
-// Calendar, from the month before the day it was read. Only the first day of
-// an event that repeats is read, and it is marked.
+// ICS reads an iCalendar feed. Only the first day of an event that repeats is
+// read, and it is marked.
 func ICS(_ context.Context, board meeting.Board, d Document) ([]meeting.Observation, error) {
 	if !bytes.HasPrefix(bytes.TrimSpace(d.Body), []byte("BEGIN:VCALENDAR")) {
 		return nil, errors.New("not an iCalendar feed")
 	}
-	zone, err := time.LoadLocation(board.Timezone)
+	from, zone, err := since(board, d)
 	if err != nil {
 		return nil, err
 	}
-	since := meeting.DateOf(d.Fetched.In(zone).AddDate(0, -1, 0))
 	text := strings.ReplaceAll(string(d.Body), "\r\n", "\n")
 	text = strings.NewReplacer("\n ", "", "\n\t", "").Replace(text)
 
 	var found []meeting.Observation
-	var o meeting.Observation
-	var title string
+	var p posting
+	var tentative bool
 	for line := range strings.SplitSeq(text, "\n") {
 		name, value, _ := strings.Cut(line, ":")
 		name, params, _ := strings.Cut(name, ";")
 		switch name {
 		case "BEGIN":
 			if value == "VEVENT" {
-				o, title = meeting.Observation{URL: d.URL, Status: meeting.Confirmed}, ""
+				p, tentative = posting{url: d.URL}, false
 			}
 		case "SUMMARY":
-			title = unescape.Replace(value)
+			p.title = unescape.Replace(value)
+		case "DESCRIPTION":
+			p.about = unescape.Replace(value)
+		case "URL":
+			p.url = value
 		case "LOCATION":
-			o.Location = unescape.Replace(value)
+			p.location, p.address = printed(board, strip(unescape.Replace(value)))
 		case "DTSTART":
-			o.Date, o.Start = moment(value, params, zone)
-			o.Month = o.Date.Month()
+			p.date, p.start = moment(value, params, zone)
 		case "DTEND":
-			_, o.End = moment(value, params, zone)
+			_, p.end = moment(value, params, zone)
 		case "RRULE":
-			o.Problem = "The board lists this as repeating; only its first day is shown"
+			p.problem = "The board lists this as repeating; only its first day is shown"
 		case "STATUS":
-			switch value {
-			case "CANCELLED":
-				o.Status = meeting.Cancelled
-			case "TENTATIVE":
-				o.Status = meeting.Tentative
-			}
+			p.cancelled, tentative = value == "CANCELLED", value == "TENTATIVE"
 		case "END":
-			body, ok := board.Body(title)
-			if value != "VEVENT" || !ok || o.Date < since {
+			if value != "VEVENT" || p.date < from {
 				continue
 			}
-			if cancelled.MatchString(title) {
-				o.Status = meeting.Cancelled
+			o, ok := p.observe(board)
+			if !ok {
+				continue
 			}
-			o.Body = body.ID
+			if tentative && o.Status == meeting.Confirmed {
+				o.Status = meeting.Tentative
+			}
 			found = append(found, o)
 		}
 	}

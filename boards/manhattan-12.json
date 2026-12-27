@@ -1,0 +1,31 @@
+{
+  "id": "manhattan-12",
+  "name": "Manhattan Community Board 12",
+  "url": "https://cb12m.org/",
+  "phone": "212-568-8500",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "CB12M District Office", "address": "530 West 166th Street, 6th Floor, New York, NY 10032", "at": [-73.939578, 40.839195], "match": ["district office, 530 west 166th"]},
+    {"id": "conference", "name": "CB12M Conference Room", "address": "530 West 166th Street, Suite 6B, New York, NY 10032", "at": [-73.939578, 40.839195], "match": ["conference room, 530 west 166th"]}
+  ],
+  "bodies": [
+    {"id": "general", "name": "General Board Meeting", "match": ["general board"]},
+    {"id": "executive", "name": "Executive Committee", "match": ["executive committee"]},
+    {"id": "aging", "name": "Concerns of the Aging Committee", "match": ["aging committee"]},
+    {"id": "business", "name": "Business Development Committee", "match": ["business development committee"]},
+    {"id": "health", "name": "Health & Environment Committee", "match": ["health & environment committee"]},
+    {"id": "housing", "name": "Housing & Human Services Committee", "match": ["housing & human services committee"]},
+    {"id": "land", "name": "Land Use Committee", "match": ["land use committee"]},
+    {"id": "licensing", "name": "Licensing Committee", "match": ["licensing committee"]},
+    {"id": "parks", "name": "Parks & Cultural Affairs Committee", "match": ["parks & cultural affairs committee"]},
+    {"id": "safety", "name": "Public Safety Committee", "match": ["public safety committee"]},
+    {"id": "traffic", "name": "Traffic & Transportation Committee", "match": ["traffic & transportation committee"]},
+    {"id": "youth", "name": "Youth & Education Committee", "match": ["youth & education committee"]},
+    {"id": "other", "match": ["hearing", "town hall"]}
+  ],
+  "ignore": ["service cabinet"],
+  "sources": [
+    {"id": "calendar", "url": "https://cb12m.org/api/calendar", "parser": "ics"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

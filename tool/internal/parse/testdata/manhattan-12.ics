@@ -1,0 +1,1005 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CB12M//Meetings Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CB12M Meetings & Events
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:2026-10-01-housing@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261001T223000Z
+DTEND:20261002T003000Z
+SUMMARY:Housing & Human Services Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:https://cb12m.org/en/calendar/2026-10-01-housing
+URL:https://cb12m.org/en/calendar/2026-10-01-housing
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-01-health@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261001T230000Z
+DTEND:20261002T010000Z
+SUMMARY:Health & Environment Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:https://cb12m.org/en/calendar/2026-10-01-health
+URL:https://cb12m.org/en/calendar/2026-10-01-health
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-03-gwec-wellness-fair@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261003T120000Z
+DTEND:20261003T140000Z
+SUMMARY:GWEC Wellness Fair
+LOCATION:George Washington Educational Campus\, 549 Audubon Ave
+DESCRIPTION:https://cb12m.org/en/calendar/2026-10-03-gwec-wellness-fair
+URL:https://cb12m.org/en/calendar/2026-10-03-gwec-wellness-fair
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-03-donetta-riley-street-co-naming@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261003T160000Z
+DTEND:20261003T180000Z
+SUMMARY:Donetta Riley Way Street Co-Naming Ceremony
+LOCATION:West 185th Street & Fort Washington Avenue\, Washington Heights
+DESCRIPTION:https://cb12m.org/en/calendar/2026-10-03-donetta-riley-street-
+ co-naming
+URL:https://cb12m.org/en/calendar/2026-10-03-donetta-riley-street-co-namin
+ g
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-03-little-red-lighthouse-festival@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261003T160000Z
+DTEND:20261003T200000Z
+SUMMARY:Annual Little Red Lighthouse Festival
+LOCATION:Little Red Lighthouse\, Fort Washington Park (enter at West 158th
+  or West 181st Street)
+DESCRIPTION:https://cb12m.org/en/calendar/2026-10-03-little-red-lighthouse
+ -festival
+URL:https://cb12m.org/en/calendar/2026-10-03-little-red-lighthouse-festiva
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-05-traffic@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261005T230000Z
+DTEND:20261006T010000Z
+SUMMARY:Traffic & Transportation Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_hBqPQkC
+ pSY-3NJZDnnTozw\nhttps://cb12m.org/en/calendar/2026-10-05-traffic
+URL:https://cb12m.org/en/calendar/2026-10-05-traffic
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-06-business@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261006T230000Z
+DTEND:20261007T010000Z
+SUMMARY:Business Development Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_LW5OeZz
+ rTIeg_buLIV-jDg\nhttps://cb12m.org/en/calendar/2026-10-06-business
+URL:https://cb12m.org/en/calendar/2026-10-06-business
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-07-public-safety@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261007T223000Z
+DTEND:20261008T003000Z
+SUMMARY:Public Safety Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_jzxcVhv
+ qRD2kKUNs5mIu8w\nhttps://cb12m.org/en/calendar/2026-10-07-public-safety
+URL:https://cb12m.org/en/calendar/2026-10-07-public-safety
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-07-land-use@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261007T230000Z
+DTEND:20261008T010000Z
+SUMMARY:Land Use Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_rDBIGn4
+ pQ2ShOUroBWSfDw\nhttps://cb12m.org/en/calendar/2026-10-07-land-use
+URL:https://cb12m.org/en/calendar/2026-10-07-land-use
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-10-community-recycling-event@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261010T140000Z
+DTEND:20261010T180000Z
+SUMMARY:Community Recycling Event
+LOCATION:Inwood Hill Park\, Seaman Avenue & Isham Street\, Inwood
+DESCRIPTION:https://cb12m.org/en/calendar/2026-10-10-community-recycling-e
+ vent
+URL:https://cb12m.org/en/calendar/2026-10-10-community-recycling-event
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-13-parks@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261013T223000Z
+DTEND:20261014T003000Z
+SUMMARY:Parks & Cultural Affairs Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_CoAG1AX
+ WT9OpY6s_tkcRaQ\nhttps://cb12m.org/en/calendar/2026-10-13-parks
+URL:https://cb12m.org/en/calendar/2026-10-13-parks
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-14-licensing@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261014T223000Z
+DTEND:20261015T003000Z
+SUMMARY:Licensing Committee
+LOCATION:CB12M Conference Room\, 530 West 166th Street\, Suite 6B\, New Yo
+ rk\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_W4WdqEA
+ TTt2TQnCKQu3NsQ\nhttps://cb12m.org/en/calendar/2026-10-14-licensing
+URL:https://cb12m.org/en/calendar/2026-10-14-licensing
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-15-aging@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261015T143000Z
+DTEND:20261015T163000Z
+SUMMARY:Concerns of the Aging Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_1Btbl4Y
+ MSzW29-qktJz4tQ\nhttps://cb12m.org/en/calendar/2026-10-15-aging
+URL:https://cb12m.org/en/calendar/2026-10-15-aging
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-15-youth@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261015T223000Z
+DTEND:20261016T003000Z
+SUMMARY:Youth & Education Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_yYXe54-
+ _S1WlD6wE9swDNA\nhttps://cb12m.org/en/calendar/2026-10-15-youth
+URL:https://cb12m.org/en/calendar/2026-10-15-youth
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-19-district-service-cabinet@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261019T140000Z
+DTEND:20261019T160000Z
+SUMMARY:October 2026 District Service Cabinet
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:https://cb12m.org/en/calendar/2026-10-19-district-service-cabi
+ net
+URL:https://cb12m.org/en/calendar/2026-10-19-district-service-cabinet
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-19-executive-committee@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261019T223000Z
+DTEND:20261020T003000Z
+SUMMARY:October 2026 Executive Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:https://cb12m.org/en/calendar/2026-10-19-executive-committee
+URL:https://cb12m.org/en/calendar/2026-10-19-executive-committee
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-21-parking-town-hall@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261021T220000Z
+DTEND:20261022T000000Z
+SUMMARY:Residential Parking Town Hall
+LOCATION:United Palace\, 4140 Broadway (at West 175th Street)\, New York\,
+  NY 10033
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_igfs0bH
+ 5TDezkw4enueIiw\nhttps://cb12m.org/en/calendar/2026-10-21-parking-town-ha
+ ll
+URL:https://cb12m.org/en/calendar/2026-10-21-parking-town-hall
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-27-budget-hearing@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261027T220000Z
+DTEND:20261027T230000Z
+SUMMARY:Public Hearing on the District Budget
+LOCATION:Holy Trinity Episcopal Church\, 20 Cumming Street\, New York\, NY
+  10034
+DESCRIPTION:https://cb12m.org/en/calendar/2026-10-27-budget-hearing
+URL:https://cb12m.org/en/calendar/2026-10-27-budget-hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-27-general-board@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261027T230000Z
+DTEND:20261028T010000Z
+SUMMARY:October 2026 General Board Meeting
+LOCATION:Holy Trinity Episcopal Church\, 20 Cumming Street\, New York\, NY
+  10034
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_XUN8JVB
+ 9SJaMkOl_JniDrg\nAgenda: https://cdn.sanity.io/files/urzkb9zm/production/
+ 2450ec7edb0213913571799ed2ed1656622b90e0.pdf\nhttps://cb12m.org/en/calend
+ ar/2026-10-27-general-board
+URL:https://cb12m.org/en/calendar/2026-10-27-general-board
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-28-cafecito-commerce-connections@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261028T210000Z
+DTEND:20261028T230000Z
+SUMMARY:Cafecito\, Commerce & Connections
+LOCATION:Ponce Bank\, 3876 9th Avenue\, Inwood
+DESCRIPTION:https://cb12m.org/en/calendar/2026-10-28-cafecito-commerce-con
+ nections
+URL:https://cb12m.org/en/calendar/2026-10-28-cafecito-commerce-connections
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-30-dia-de-muertos-concert@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261030T233000Z
+DTEND:20261031T013000Z
+SUMMARY:Día de Muertos Concert: A Celebration of Life and Remembrance
+LOCATION:Inwood Art Works Studio\, 112 Seaman Avenue (at West 204th Street
+ )\, New York\, NY 10034
+DESCRIPTION:https://cb12m.org/en/calendar/2026-10-30-dia-de-muertos-concer
+ t
+URL:https://cb12m.org/en/calendar/2026-10-30-dia-de-muertos-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-02-traffic@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261103T000000Z
+DTEND:20261103T020000Z
+SUMMARY:Traffic & Transportation Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_hBqPQkC
+ pSY-3NJZDnnTozw\nhttps://cb12m.org/en/calendar/2026-11-02-traffic
+URL:https://cb12m.org/en/calendar/2026-11-02-traffic
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-04-public-safety@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261104T233000Z
+DTEND:20261105T013000Z
+SUMMARY:Public Safety Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_jzxcVhv
+ qRD2kKUNs5mIu8w\nhttps://cb12m.org/en/calendar/2026-11-04-public-safety
+URL:https://cb12m.org/en/calendar/2026-11-04-public-safety
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-04-land-use@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261105T000000Z
+DTEND:20261105T020000Z
+SUMMARY:Land Use Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_rDBIGn4
+ pQ2ShOUroBWSfDw\nhttps://cb12m.org/en/calendar/2026-11-04-land-use
+URL:https://cb12m.org/en/calendar/2026-11-04-land-use
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-05-aging@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261105T153000Z
+DTEND:20261105T173000Z
+SUMMARY:Concerns of the Aging Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_1Btbl4Y
+ MSzW29-qktJz4tQ\nhttps://cb12m.org/en/calendar/2026-11-05-aging
+URL:https://cb12m.org/en/calendar/2026-11-05-aging
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-05-health@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261106T000000Z
+DTEND:20261106T020000Z
+SUMMARY:Health & Environment Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_wS5AAP8
+ NQ863sESplr30dQ\nhttps://cb12m.org/en/calendar/2026-11-05-health
+URL:https://cb12m.org/en/calendar/2026-11-05-health
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-06-saint-spyridon-greek-food-festival-day1@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261106T170000Z
+DTEND:20261106T210000Z
+SUMMARY:Saint Spyridon Greek Food Festival
+LOCATION:Saint Spyridon Greek Orthodox Church\, 124 Wadsworth Ave at West 
+ 179th Street
+DESCRIPTION:https://cb12m.org/en/calendar/2026-11-06-saint-spyridon-greek-
+ food-festival
+URL:https://cb12m.org/en/calendar/2026-11-06-saint-spyridon-greek-food-fes
+ tival
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-06-saint-spyridon-greek-food-festival-day2@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261107T170000Z
+DTEND:20261107T220000Z
+SUMMARY:Saint Spyridon Greek Food Festival
+LOCATION:Saint Spyridon Greek Orthodox Church\, 124 Wadsworth Ave at West 
+ 179th Street
+DESCRIPTION:https://cb12m.org/en/calendar/2026-11-06-saint-spyridon-greek-
+ food-festival
+URL:https://cb12m.org/en/calendar/2026-11-06-saint-spyridon-greek-food-fes
+ tival
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-06-saint-spyridon-greek-food-festival-day3@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261108T170000Z
+DTEND:20261108T200000Z
+SUMMARY:Saint Spyridon Greek Food Festival
+LOCATION:Saint Spyridon Greek Orthodox Church\, 124 Wadsworth Ave at West 
+ 179th Street
+DESCRIPTION:https://cb12m.org/en/calendar/2026-11-06-saint-spyridon-greek-
+ food-festival
+URL:https://cb12m.org/en/calendar/2026-11-06-saint-spyridon-greek-food-fes
+ tival
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-09-district-service-cabinet@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261109T150000Z
+DTEND:20261109T170000Z
+SUMMARY:November 2026 District Service Cabinet
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:https://cb12m.org/en/calendar/2026-11-09-district-service-cabi
+ net
+URL:https://cb12m.org/en/calendar/2026-11-09-district-service-cabinet
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-05-housing@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261109T233000Z
+DTEND:20261110T013000Z
+SUMMARY:Housing & Human Services Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_cRKHpOg
+ PRmCySAohXLOybA\nhttps://cb12m.org/en/calendar/2026-11-05-housing
+URL:https://cb12m.org/en/calendar/2026-11-05-housing
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-10-accessing-public-funds-discretionary-funding@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261110T150000Z
+DTEND:20261110T160000Z
+SUMMARY:Accessing Public Funds: Discretionary Funding (Sold out)
+LOCATION:Online
+DESCRIPTION:https://cb12m.org/en/calendar/2026-11-10-accessing-public-fund
+ s-discretionary-funding
+URL:https://cb12m.org/en/calendar/2026-11-10-accessing-public-funds-discre
+ tionary-funding
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-10-parks@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261110T233000Z
+DTEND:20261111T013000Z
+SUMMARY:Parks & Cultural Affairs Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_CoAG1AX
+ WT9OpY6s_tkcRaQ\nhttps://cb12m.org/en/calendar/2026-11-10-parks
+URL:https://cb12m.org/en/calendar/2026-11-10-parks
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-10-business@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261111T000000Z
+DTEND:20261111T020000Z
+SUMMARY:Business Development Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_WYRnop5
+ uSTyQhlaz1qPNqw\nhttps://cb12m.org/en/calendar/2026-11-10-business
+URL:https://cb12m.org/en/calendar/2026-11-10-business
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-12-licensing@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261112T233000Z
+DTEND:20261113T013000Z
+SUMMARY:Licensing Committee
+LOCATION:CB12M Conference Room\, 530 West 166th Street\, Suite 6B\, New Yo
+ rk\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_W4WdqEA
+ TTt2TQnCKQu3NsQ\nhttps://cb12m.org/en/calendar/2026-11-12-licensing
+URL:https://cb12m.org/en/calendar/2026-11-12-licensing
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-12-youth@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261112T233000Z
+DTEND:20261113T013000Z
+SUMMARY:Youth & Education Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/j/96036659182\nhttps://cb12
+ m.org/en/calendar/2026-11-12-youth
+URL:https://cb12m.org/en/calendar/2026-11-12-youth
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-16-executive-committee@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261116T233000Z
+DTEND:20261117T013000Z
+SUMMARY:November 2026 Executive Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:https://cb12m.org/en/calendar/2026-11-16-executive-committee
+URL:https://cb12m.org/en/calendar/2026-11-16-executive-committee
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-17-navigating-uncertainty-strengthening-nonprofit-financial-re
+ silience@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261117T190000Z
+DTEND:20261117T203000Z
+SUMMARY:Navigating Uncertainty: Strengthening Nonprofit Financial Resilien
+ ce
+LOCATION:Online
+DESCRIPTION:https://cb12m.org/en/calendar/2026-11-17-navigating-uncertaint
+ y-strengthening-nonprofit-financial-resilience
+URL:https://cb12m.org/en/calendar/2026-11-17-navigating-uncertainty-streng
+ thening-nonprofit-financial-resilience
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-23-general-board@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261123T233000Z
+DTEND:20261124T013000Z
+SUMMARY:November 2026 General Board Meeting
+LOCATION:P.S. 28 (Wright Brothers School)\, 475 West 155th Street\, New Yo
+ rk\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_XUN8JVB
+ 9SJaMkOl_JniDrg\nhttps://cb12m.org/en/calendar/2026-11-23-general-board
+URL:https://cb12m.org/en/calendar/2026-11-23-general-board
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-01-business@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261202T000000Z
+DTEND:20261202T020000Z
+SUMMARY:Business Development Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_LW5OeZz
+ rTIeg_buLIV-jDg\nhttps://cb12m.org/en/calendar/2026-12-01-business
+URL:https://cb12m.org/en/calendar/2026-12-01-business
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-02-public-safety@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261202T233000Z
+DTEND:20261203T013000Z
+SUMMARY:Public Safety Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_jzxcVhv
+ qRD2kKUNs5mIu8w\nhttps://cb12m.org/en/calendar/2026-12-02-public-safety
+URL:https://cb12m.org/en/calendar/2026-12-02-public-safety
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-02-land-use@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261203T000000Z
+DTEND:20261203T020000Z
+SUMMARY:Land Use Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_rDBIGn4
+ pQ2ShOUroBWSfDw\nhttps://cb12m.org/en/calendar/2026-12-02-land-use
+URL:https://cb12m.org/en/calendar/2026-12-02-land-use
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-03-aging@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261203T153000Z
+DTEND:20261203T173000Z
+SUMMARY:Concerns of the Aging Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_1Btbl4Y
+ MSzW29-qktJz4tQ\nhttps://cb12m.org/en/calendar/2026-12-03-aging
+URL:https://cb12m.org/en/calendar/2026-12-03-aging
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-03-accessing-public-funds-discretionary-funding@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261203T190000Z
+DTEND:20261203T200000Z
+SUMMARY:Accessing Public Funds: Discretionary Funding
+LOCATION:Online
+DESCRIPTION:https://cb12m.org/en/calendar/2026-12-03-accessing-public-fund
+ s-discretionary-funding
+URL:https://cb12m.org/en/calendar/2026-12-03-accessing-public-funds-discre
+ tionary-funding
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-03-housing@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261203T233000Z
+DTEND:20261204T013000Z
+SUMMARY:Housing & Human Services Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_cRKHpOg
+ PRmCySAohXLOybA\nhttps://cb12m.org/en/calendar/2026-12-03-housing
+URL:https://cb12m.org/en/calendar/2026-12-03-housing
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-03-health@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261204T000000Z
+DTEND:20261204T020000Z
+SUMMARY:Health & Environment Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_wS5AAP8
+ NQ863sESplr30dQ\nhttps://cb12m.org/en/calendar/2026-12-03-health
+URL:https://cb12m.org/en/calendar/2026-12-03-health
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-07-traffic@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261208T000000Z
+DTEND:20261208T020000Z
+SUMMARY:Traffic & Transportation Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_hBqPQkC
+ pSY-3NJZDnnTozw\nhttps://cb12m.org/en/calendar/2026-12-07-traffic
+URL:https://cb12m.org/en/calendar/2026-12-07-traffic
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-08-parks@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261208T233000Z
+DTEND:20261209T013000Z
+SUMMARY:Parks & Cultural Affairs Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_CoAG1AX
+ WT9OpY6s_tkcRaQ\nhttps://cb12m.org/en/calendar/2026-12-08-parks
+URL:https://cb12m.org/en/calendar/2026-12-08-parks
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-09-licensing@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261209T233000Z
+DTEND:20261210T013000Z
+SUMMARY:Licensing Committee
+LOCATION:CB12M Conference Room\, 530 West 166th Street\, Suite 6B\, New Yo
+ rk\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_W4WdqEA
+ TTt2TQnCKQu3NsQ\nhttps://cb12m.org/en/calendar/2026-12-09-licensing
+URL:https://cb12m.org/en/calendar/2026-12-09-licensing
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-youth@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261210T233000Z
+DTEND:20261211T013000Z
+SUMMARY:Youth & Education Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_yYXe54-
+ _S1WlD6wE9swDNA\nhttps://cb12m.org/en/calendar/2026-12-10-youth
+URL:https://cb12m.org/en/calendar/2026-12-10-youth
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-14-district-service-cabinet@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261214T150000Z
+DTEND:20261214T170000Z
+SUMMARY:December 2026 District Service Cabinet
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:https://cb12m.org/en/calendar/2026-12-14-district-service-cabi
+ net
+URL:https://cb12m.org/en/calendar/2026-12-14-district-service-cabinet
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-14-december-2026-executive-committee@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261214T233000Z
+DTEND:20261215T013000Z
+SUMMARY:December 2026 Executive Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:https://cb12m.org/en/calendar/2026-12-14-december-2026-executi
+ ve-committee
+URL:https://cb12m.org/en/calendar/2026-12-14-december-2026-executive-commi
+ ttee
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-16-pork-shoulder-pernil-giveaway@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261216T190000Z
+DTEND:20261216T210000Z
+SUMMARY:Pork Shoulder (Pernil) Giveaway
+LOCATION:457 West 162nd Street\, New York\, NY 10032
+DESCRIPTION:https://cb12m.org/en/calendar/2026-12-16-pork-shoulder-pernil-
+ giveaway
+URL:https://cb12m.org/en/calendar/2026-12-16-pork-shoulder-pernil-giveaway
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-16-december-2026-general-board-meeting@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20261216T233000Z
+DTEND:20261217T013000Z
+SUMMARY:December 2026 General Board Meeting
+LOCATION:Hammer Health Sciences\, 701 W 168th\, 3rd Floor\, New York\, NY 
+ 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_XUN8JVB
+ 9SJaMkOl_JniDrg\nhttps://cb12m.org/en/calendar/2026-12-16-december-2026-g
+ eneral-board-meeting
+URL:https://cb12m.org/en/calendar/2026-12-16-december-2026-general-board-m
+ eeting
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-traffic@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270105T000000Z
+DTEND:20270105T020000Z
+SUMMARY:Traffic & Transportation Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_hBqPQkC
+ pSY-3NJZDnnTozw\nhttps://cb12m.org/en/calendar/2027-01-04-traffic
+URL:https://cb12m.org/en/calendar/2027-01-04-traffic
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-business@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270106T000000Z
+DTEND:20270106T020000Z
+SUMMARY:Business Development Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_LW5OeZz
+ rTIeg_buLIV-jDg\nhttps://cb12m.org/en/calendar/2027-01-05-business
+URL:https://cb12m.org/en/calendar/2027-01-05-business
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-public-safety@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270106T233000Z
+DTEND:20270107T013000Z
+SUMMARY:Public Safety Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_jzxcVhv
+ qRD2kKUNs5mIu8w\nhttps://cb12m.org/en/calendar/2027-01-06-public-safety
+URL:https://cb12m.org/en/calendar/2027-01-06-public-safety
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-land-use@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270107T000000Z
+DTEND:20270107T020000Z
+SUMMARY:Land Use Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_rDBIGn4
+ pQ2ShOUroBWSfDw\nhttps://cb12m.org/en/calendar/2027-01-06-land-use
+URL:https://cb12m.org/en/calendar/2027-01-06-land-use
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-aging@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270107T153000Z
+DTEND:20270107T173000Z
+SUMMARY:Concerns of the Aging Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_1Btbl4Y
+ MSzW29-qktJz4tQ\nhttps://cb12m.org/en/calendar/2027-01-07-aging
+URL:https://cb12m.org/en/calendar/2027-01-07-aging
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-housing@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270107T233000Z
+DTEND:20270108T013000Z
+SUMMARY:Housing & Human Services Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_cRKHpOg
+ PRmCySAohXLOybA\nhttps://cb12m.org/en/calendar/2027-01-07-housing
+URL:https://cb12m.org/en/calendar/2027-01-07-housing
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-health@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270108T000000Z
+DTEND:20270108T020000Z
+SUMMARY:Health & Environment Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_wS5AAP8
+ NQ863sESplr30dQ\nhttps://cb12m.org/en/calendar/2027-01-07-health
+URL:https://cb12m.org/en/calendar/2027-01-07-health
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-manhattan-community-input-session-ejnyc-plan@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270109T160000Z
+DTEND:20270109T190000Z
+SUMMARY:Manhattan Community Input Session on the EJNYC Plan
+LOCATION:Henry Street Settlement Early Childhood Education Center\, 301 He
+ nry Street\, Lower East Side
+DESCRIPTION:https://cb12m.org/en/calendar/2027-01-09-manhattan-community-i
+ nput-session-ejnyc-plan
+URL:https://cb12m.org/en/calendar/2027-01-09-manhattan-community-input-ses
+ sion-ejnyc-plan
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-district-service-cabinet@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270111T150000Z
+DTEND:20270111T170000Z
+SUMMARY:January 2027 District Service Cabinet
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:https://cb12m.org/en/calendar/2027-01-11-district-service-cabi
+ net
+URL:https://cb12m.org/en/calendar/2027-01-11-district-service-cabinet
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-day-one-teen-art-writing-contest@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270112T044500Z
+DTEND:20270112T064500Z
+SUMMARY:Day One Teen Art & Writing Contest: Entries Due
+LOCATION:Online
+DESCRIPTION:https://cb12m.org/en/calendar/2027-01-11-day-one-teen-art-writ
+ ing-contest
+URL:https://cb12m.org/en/calendar/2027-01-11-day-one-teen-art-writing-cont
+ est
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-12-parks@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270112T233000Z
+DTEND:20270113T013000Z
+SUMMARY:Parks & Cultural Affairs Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_CoAG1AX
+ WT9OpY6s_tkcRaQ\nhttps://cb12m.org/en/calendar/2027-01-12-parks
+URL:https://cb12m.org/en/calendar/2027-01-12-parks
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-13-licensing@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270113T233000Z
+DTEND:20270114T013000Z
+SUMMARY:Licensing Committee
+LOCATION:CB12M Conference Room\, 530 West 166th Street\, Suite 6B\, New Yo
+ rk\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_W4WdqEA
+ TTt2TQnCKQu3NsQ\nhttps://cb12m.org/en/calendar/2027-01-13-licensing
+URL:https://cb12m.org/en/calendar/2027-01-13-licensing
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-youth@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270114T233000Z
+DTEND:20270115T013000Z
+SUMMARY:Youth & Education Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_yYXe54-
+ _S1WlD6wE9swDNA\nhttps://cb12m.org/en/calendar/2027-01-14-youth
+URL:https://cb12m.org/en/calendar/2027-01-14-youth
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16-weact-community-membership-meeting@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270116T144500Z
+DTEND:20270116T174500Z
+SUMMARY:WE ACT Community Membership Meeting
+LOCATION:Location to be announced
+DESCRIPTION:https://cb12m.org/en/calendar/2027-01-16-weact-community-membe
+ rship-meeting
+URL:https://cb12m.org/en/calendar/2027-01-16-weact-community-membership-me
+ eting
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-19-executive-committee@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270119T233000Z
+DTEND:20270120T013000Z
+SUMMARY:January 2027 Executive Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:https://cb12m.org/en/calendar/2027-01-19-executive-committee
+URL:https://cb12m.org/en/calendar/2027-01-19-executive-committee
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-26-general-board@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270126T233000Z
+DTEND:20270127T013000Z
+SUMMARY:January 2027 General Board Meeting
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_XUN8JVB
+ 9SJaMkOl_JniDrg\nhttps://cb12m.org/en/calendar/2027-01-26-general-board
+URL:https://cb12m.org/en/calendar/2027-01-26-general-board
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-traffic@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270202T000000Z
+DTEND:20270202T020000Z
+SUMMARY:Traffic & Transportation Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_hBqPQkC
+ pSY-3NJZDnnTozw\nhttps://cb12m.org/en/calendar/2027-02-01-traffic
+URL:https://cb12m.org/en/calendar/2027-02-01-traffic
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-02-business@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270203T000000Z
+DTEND:20270203T020000Z
+SUMMARY:Business Development Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_LW5OeZz
+ rTIeg_buLIV-jDg\nhttps://cb12m.org/en/calendar/2027-02-02-business
+URL:https://cb12m.org/en/calendar/2027-02-02-business
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-03-public-safety@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270203T233000Z
+DTEND:20270204T013000Z
+SUMMARY:Public Safety Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_jzxcVhv
+ qRD2kKUNs5mIu8w\nhttps://cb12m.org/en/calendar/2027-02-03-public-safety
+URL:https://cb12m.org/en/calendar/2027-02-03-public-safety
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-03-land-use@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270204T000000Z
+DTEND:20270204T020000Z
+SUMMARY:Land Use Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_rDBIGn4
+ pQ2ShOUroBWSfDw\nhttps://cb12m.org/en/calendar/2027-02-03-land-use
+URL:https://cb12m.org/en/calendar/2027-02-03-land-use
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-04-aging@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270204T153000Z
+DTEND:20270204T173000Z
+SUMMARY:Concerns of the Aging Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_1Btbl4Y
+ MSzW29-qktJz4tQ\nhttps://cb12m.org/en/calendar/2027-02-04-aging
+URL:https://cb12m.org/en/calendar/2027-02-04-aging
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-04-housing@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270204T233000Z
+DTEND:20270205T013000Z
+SUMMARY:Housing & Human Services Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_cRKHpOg
+ PRmCySAohXLOybA\nhttps://cb12m.org/en/calendar/2027-02-04-housing
+URL:https://cb12m.org/en/calendar/2027-02-04-housing
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-04-health@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270205T000000Z
+DTEND:20270205T020000Z
+SUMMARY:Health & Environment Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_wS5AAP8
+ NQ863sESplr30dQ\nhttps://cb12m.org/en/calendar/2027-02-04-health
+URL:https://cb12m.org/en/calendar/2027-02-04-health
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-district-service-cabinet@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270208T150000Z
+DTEND:20270208T170000Z
+SUMMARY:February 2027 District Service Cabinet
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:https://cb12m.org/en/calendar/2027-02-08-district-service-cabi
+ net
+URL:https://cb12m.org/en/calendar/2027-02-08-district-service-cabinet
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-parks@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270209T233000Z
+DTEND:20270210T013000Z
+SUMMARY:Parks & Cultural Affairs Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_CoAG1AX
+ WT9OpY6s_tkcRaQ\nhttps://cb12m.org/en/calendar/2027-02-09-parks
+URL:https://cb12m.org/en/calendar/2027-02-09-parks
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-licensing@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270210T233000Z
+DTEND:20270211T013000Z
+SUMMARY:Licensing Committee
+LOCATION:CB12M Conference Room\, 530 West 166th Street\, Suite 6B\, New Yo
+ rk\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_W4WdqEA
+ TTt2TQnCKQu3NsQ\nhttps://cb12m.org/en/calendar/2027-02-10-licensing
+URL:https://cb12m.org/en/calendar/2027-02-10-licensing
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-youth@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270211T233000Z
+DTEND:20270212T013000Z
+SUMMARY:Youth & Education Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_yYXe54-
+ _S1WlD6wE9swDNA\nhttps://cb12m.org/en/calendar/2027-02-11-youth
+URL:https://cb12m.org/en/calendar/2027-02-11-youth
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-executive-committee@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270216T233000Z
+DTEND:20270217T013000Z
+SUMMARY:February 2027 Executive Committee
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:https://cb12m.org/en/calendar/2027-02-16-executive-committee
+URL:https://cb12m.org/en/calendar/2027-02-16-executive-committee
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-general-board@cb12m
+DTSTAMP:20261227T034834Z
+DTSTART:20270223T233000Z
+DTEND:20270224T013000Z
+SUMMARY:February 2027 General Board Meeting
+LOCATION:CB12M District Office\, 530 West 166th Street\, 6th Floor\, New Y
+ ork\, NY 10032
+DESCRIPTION:Register for Zoom: https://zoom.us/webinar/register/WN_XUN8JVB
+ 9SJaMkOl_JniDrg\nhttps://cb12m.org/en/calendar/2027-02-23-general-board
+URL:https://cb12m.org/en/calendar/2027-02-23-general-board
+END:VEVENT
+END:VCALENDAR

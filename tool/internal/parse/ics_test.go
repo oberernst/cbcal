@@ -43,7 +43,7 @@ END:VCALENDAR
 	if len(got) != 3 {
 		t.Fatalf("got %+v", got)
 	}
-	if g := got[0]; g.Body != "housing" || g.Date != "2027-01-04" || g.Start != "18:30" || g.End != "20:00" || g.Location != "1650 Grand Concourse, Bronx" {
+	if g := got[0]; g.Body != "housing" || g.Date != "2027-01-04" || g.Start != "18:30" || g.End != "20:00" || g.Location != "BronxCare, Murray Cohen Auditorium" {
 		t.Errorf("got %+v", g)
 	}
 	if g := got[1]; g.Status != meeting.Cancelled || g.Start != "19:00" || g.Date != "2027-01-13" {

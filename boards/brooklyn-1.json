@@ -1,0 +1,36 @@
+{
+  "id": "brooklyn-1",
+  "name": "Brooklyn Community Board 1",
+  "url": "https://www.nyc.gov/site/brooklyncb1/index.page",
+  "email": "bk01@cb.nyc.gov",
+  "phone": "718-389-0009",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Brooklyn CB1 District Office", "address": "435 Graham Avenue, Brooklyn, NY 11211", "at": [-73.945226, 40.718164], "match": ["435 graham"]},
+    {"id": "borinquen", "name": "Borinquen Plaza Senior Center", "address": "80 Seigel Street, Brooklyn, NY 11206", "at": [-73.943304, 40.704057], "match": ["80 seigel", "80 siegel"]},
+    {"id": "slavic", "name": "Polish & Slavic Center", "address": "176 Java Street, Brooklyn, NY 11222", "at": [-73.953509, 40.731493], "match": ["176 java"]},
+    {"id": "inlet", "name": "Bushwick Inlet Park Office", "address": "86 Kent Avenue, Brooklyn, NY 11249", "at": [-73.960567, 40.721939], "match": ["86 kent"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Combined Public Hearing and Board Meeting", "match": ["hearing and board meeting"]},
+    {"id": "executive", "name": "Executive Committee", "match": ["executive"]},
+    {"id": "land", "name": "Land Use, ULURP & Landmarks Committee", "match": ["land use"]},
+    {"id": "economic", "name": "Economic Development Committee", "match": ["economic development"]},
+    {"id": "environment", "name": "Environmental Protection Committee", "match": ["environmental protection"]},
+    {"id": "housing", "name": "Housing & Public Housing Committee", "match": ["housing"]},
+    {"id": "parks", "name": "Parks & Waterfront Committee", "match": ["parks"]},
+    {"id": "safety", "name": "Public Safety & Human Services Committee", "match": ["public safety"]},
+    {"id": "sla", "name": "SLA Review & DCA Committee", "match": ["sla review"]},
+    {"id": "transportation", "name": "Transportation Committee", "match": ["transportation"]},
+    {"id": "cannabis", "name": "Cannabis Committee", "match": ["cannabis"]},
+    {"id": "capital", "name": "Capital Budget Committee", "match": ["capital budget"]},
+    {"id": "youth", "name": "Education & Youth Committee", "match": ["youth"]},
+    {"id": "women", "name": "Women’s Issues Committee", "match": ["women"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee"]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "events", "url": "https://www.nyc.gov/assets/brooklyncb1/js/calendar-events.js", "page": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page", "parser": "nyc-calevents"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "manhattan-8",
+  "name": "Manhattan Community Board 8",
+  "url": "https://cb8m.com/",
+  "email": "info@cb8m.com",
+  "phone": "212-758-4340",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "mezzanine", "name": "The Mezzanine, Northeastern University", "address": "221 East 71st Street, New York, NY 10021", "at": [-73.959786, 40.768745], "match": ["the mezzanine"]},
+    {"id": "peruggi", "name": "Regina Peruggi Room, Marymount Manhattan College", "address": "221 East 71st Street, New York, NY 10021", "at": [-73.959786, 40.768745], "match": ["regina peruggi"]},
+    {"id": "office", "name": "Manhattan CB8 Office", "address": "505 Park Avenue, Suite 620, New York, NY 10022", "at": [-73.969274, 40.762947], "match": ["505 park"]},
+    {"id": "caspary", "name": "Caspary Auditorium, The Rockefeller University", "address": "1230 York Avenue, New York, NY 10065", "at": [-73.956374, 40.762916], "match": ["1230 york", "caspary"]},
+    {"id": "cornell", "name": "Cornell Tech Bloomberg Center", "address": "2 West Loop Road, New York, NY 10044", "at": [-73.956266, 40.755686], "match": ["cornell tech"]},
+    {"id": "courtyard", "name": "Courtyard by Marriott, Upper East Side", "address": "410 East 92nd Street, New York, NY 10128", "at": [-73.946053, 40.780182], "match": ["courtyard by marriott"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Full Board Meeting", "match": ["full board"]},
+    {"id": "land", "name": "Land Use Committee", "match": ["land use"]},
+    {"id": "landmarks", "name": "Landmarks Committee", "match": ["landmarks"]},
+    {"id": "parks", "name": "Parks & Waterfront Committee", "match": ["parks and waterfront"]},
+    {"id": "roosevelt", "name": "Roosevelt Island Committee", "match": ["roosevelt island"]},
+    {"id": "street", "name": "Street Life Committee", "match": ["street life"]},
+    {"id": "transportation", "name": "Transportation Committee", "match": ["transportation"]},
+    {"id": "zoning", "name": "Zoning, Development & Housing Committee", "match": ["zoning, development"]},
+    {"id": "sanitation", "name": "Sanitation & Environment Committee", "match": ["sanitation and environment"]},
+    {"id": "health", "name": "Health, Seniors & Social Services Committee", "match": ["health, seniors"]},
+    {"id": "justice", "name": "Social Justice Committee", "match": ["social justice"]},
+    {"id": "budget", "name": "Budget Committee", "match": ["budget committee"]},
+    {"id": "youth", "name": "Youth, Education & Libraries Committee", "match": ["youth, education"]},
+    {"id": "business", "name": "Small Business Committee", "match": ["small business"]},
+    {"id": "women", "name": "Women & Families Committee", "match": ["women and families"]},
+    {"id": "veterans", "name": "Veterans Committee", "match": ["veterans committee"]},
+    {"id": "other", "match": [""]}
+  ],
+  "sources": [
+    {"id": "meetings", "url": "https://cb8m.com/data/meetings.json", "parser": "cb8m"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

@@ -64,6 +64,8 @@ func run(ctx context.Context, boards, data, site string) error {
 			"ics":               parse.ICS,
 			"tribe":             parse.Tribe,
 			"nyc-calevents":     parse.CalEvents,
+			"nyc-csv":           parse.CSV,
+			"cb8m":              parse.CB8M,
 			parse.PatternSource: parse.Pattern,
 			"claude-document":   reader(),
 		},

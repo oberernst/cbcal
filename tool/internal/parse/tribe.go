@@ -6,8 +6,6 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
-	"html"
-	"regexp"
 	"slices"
 	"strings"
 	"time"
@@ -35,26 +33,6 @@ type tribeEvent struct {
 	End         string `json:"end_date"`
 	Whole       bool   `json:"all_day"`
 	Venue       venue  `json:"venue"`
-}
-
-const online = "Online"
-
-var (
-	inline    = regexp.MustCompile(`(?i)</?(?:a|b|em|font|i|span|strong|sup|u)\b[^>]*>`)
-	off       = regexp.MustCompile(`(?i)\b(cancell?ed|postponed)\b`)
-	offFirst  = regexp.MustCompile(`(?i)^\W*(?:this meeting (?:is|has been) )?(cancell?ed|postponed)\b`)
-	standing  = regexp.MustCompile(`(?i)^\W*(?:meeting )?(?:cancell?ed|postponed)\W*|\W+(?:cancell?ed|postponed)\W*$`)
-	telling   = regexp.MustCompile(`(?i)\b(amended|hearings?|joint|only|rescheduled|session|tbd)\b`)
-	undecided = regexp.MustCompile(`(?i)\b(tbd|to be determined)\b`)
-	remote    = regexp.MustCompile(`(?i)\bvirtual(ly)? only\b|\bvirtual meeting only\b|\bno in[- ]person\b|\b(completely|entirely|fully) (remote|virtual)\b`)
-	present   = regexp.MustCompile(`(?i)\bin[- ]person\b`)
-	joining   = regexp.MustCompile(`(?i)\b(webex\.com|zoom\.us|zoomgov\.com|teams\.microsoft\.com)/`)
-)
-
-// plain is the text of a piece of HTML. A tag within a word leaves it whole.
-func plain(s string) string {
-	s = tag.ReplaceAllString(inline.ReplaceAllString(s, ""), " ")
-	return strings.Join(strings.Fields(html.UnescapeString(s)), " ")
 }
 
 // Tribe reads the REST answer of The Events Calendar, a WordPress plugin:
@@ -107,45 +85,17 @@ func Tribe(_ context.Context, board meeting.Board, d Document) ([]meeting.Observ
 }
 
 func (e tribeEvent) read(board meeting.Board) (o meeting.Observation, ok bool, err error) {
-	title, about := plain(e.Title), plain(e.Description)
-	bodies := board.Named(title)
-	if len(bodies) == 0 {
-		return o, false, nil
-	}
 	start, err := time.Parse(time.DateTime, e.Start)
 	if err != nil {
-		return o, false, fmt.Errorf("%s: %w", title, err)
+		return o, false, fmt.Errorf("%s: %w", plain(e.Title), err)
 	}
-	body := bodies[0]
-	o = meeting.Observation{URL: e.URL, Body: body.ID, Date: meeting.DateOf(start), Month: meeting.DateOf(start).Month(), Status: meeting.Confirmed}
-	if body.Name == "" {
-		o.Title = standing.ReplaceAllString(title, "")
-	}
+	p := posting{url: e.URL, title: e.Title, about: e.Description, date: meeting.DateOf(start)}
 	if !e.Whole {
-		o.Start, o.End, o.Problem = hours(start, e.End)
+		p.start, p.end, p.problem = hours(start, e.End)
 	}
-	o.Location, o.Address = e.where(board, title, about)
-	var notes []string
-	if o.Location == "" && !present.MatchString(about) && joining.MatchString(e.Description) {
-		o.Location = online
-		notes = append(notes, "The board posted a link to join and no room")
-	}
-
-	said := off.FindString(title)
-	if first := offFirst.FindStringSubmatch(about); said == "" && first != nil {
-		said = first[1]
-	}
-	if said != "" {
-		o.Status = meeting.Cancelled
-		if strings.EqualFold(said, "postponed") {
-			notes = append(notes, "Postponed by the board")
-		}
-	}
-	if o.Title == "" && !strings.EqualFold(title, body.Name) && (len(bodies) > 1 || telling.MatchString(title)) {
-		notes = append(notes, fmt.Sprintf("Posted as “%s”", title))
-	}
-	o.Note = strings.Join(notes, ". ")
-	return o, true, nil
+	p.location, p.address = e.Venue.where(board)
+	o, ok = p.observe(board)
+	return o, ok, nil
 }
 
 // hours gives a meeting's clock times, and what is doubtful in them. An
@@ -170,36 +120,26 @@ func hours(start time.Time, until string) (from, to, problem string) {
 	return from, to, ""
 }
 
-// where gives the place and address of an event. Boards that leave its venue
-// out often write the place in its description.
-func (e tribeEvent) where(board meeting.Board, title, about string) (name, address string) {
-	if remote.MatchString(title) {
-		return online, ""
+// where gives a venue's name and address.
+func (v venue) where(board meeting.Board) (name, address string) {
+	name = plain(v.Venue)
+	street := plain(v.Address)
+	if undecided.MatchString(name) || name+street == "" {
+		return "", ""
 	}
-	name = plain(e.Venue.Venue)
-	street := plain(e.Venue.Address)
-	if !undecided.MatchString(name) && name+street != "" {
-		if p, ok := board.Find(name + ", " + street); ok {
-			return p.Name, p.Address
-		}
-		if street == "" || undecided.MatchString(street) {
-			return name, ""
-		}
-		address = street
-		if city := plain(e.Venue.City); city != "" {
-			address += ", " + city
-		}
-		address = strings.TrimSpace(address + ", NY " + plain(e.Venue.Zip))
-		if name == "" {
-			name = street
-		}
-		return name, address
-	}
-	if remote.MatchString(about) {
-		return online, ""
-	}
-	if p, ok := board.Find(about); ok {
+	if p, ok := board.Find(name + ", " + street); ok {
 		return p.Name, p.Address
 	}
-	return "", ""
+	if street == "" || undecided.MatchString(street) {
+		return name, ""
+	}
+	address = street
+	if city := plain(v.City); city != "" {
+		address += ", " + city
+	}
+	address = strings.TrimSpace(address + ", NY " + plain(v.Zip))
+	if name == "" {
+		name = street
+	}
+	return name, address
 }

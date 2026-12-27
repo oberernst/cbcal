@@ -160,6 +160,9 @@ func (e Engine) read(ctx context.Context, board meeting.Board, held State, s mee
 	}
 	for i := range seen {
 		seen[i].Source = s.ID
+		if s.Page != "" && seen[i].URL == address {
+			seen[i].URL = s.Page
+		}
 	}
 	doc := Document{Source: s.ID, Read: today, Seen: seen}
 	if s.From != "" {
