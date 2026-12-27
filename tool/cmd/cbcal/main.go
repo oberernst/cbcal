@@ -23,9 +23,6 @@ import (
 	"cbcal/internal/parse"
 	"cbcal/internal/publish"
 	"cbcal/internal/sync"
-
-	"github.com/anthropics/anthropic-sdk-go/v2"
-	"github.com/anthropics/anthropic-sdk-go/v2/option"
 )
 
 func main() {
@@ -65,7 +62,7 @@ func run(ctx context.Context, boards, data, site string) error {
 			"tribe":             parse.Tribe,
 			"nyc-calevents":     parse.CalEvents,
 			parse.PatternSource: parse.Pattern,
-			"claude-document":   parse.Claude(claude()),
+			"claude-document":   reader(),
 		},
 		Log: func(format string, args ...any) { fmt.Println(warning(fmt.Sprintf(format, args...))) },
 	}
@@ -222,25 +219,6 @@ func output(changed, failed bool, message string) error {
 		err = os.WriteFile(filepath.Join(os.Getenv("RUNNER_TEMP"), "message"), []byte(message+"\n"), 0o644)
 	}
 	return err
-}
-
-// claude signs in with the job's own identity where a federation rule is
-// set, and otherwise with whatever the environment holds.
-func claude() *anthropic.Client {
-	var options []option.RequestOption
-	if rule := os.Getenv("ANTHROPIC_FEDERATION_RULE_ID"); rule != "" {
-		options = append(options, option.WithFederationTokenProvider(
-			func(ctx context.Context) (string, error) {
-				return identity.FromEnv().IdentityToken(ctx, "https://api.anthropic.com")
-			},
-			option.FederationOptions{
-				FederationRuleID: rule,
-				OrganizationID:   os.Getenv("ANTHROPIC_ORGANIZATION_ID"),
-				WorkspaceID:      os.Getenv("ANTHROPIC_WORKSPACE_ID"),
-			}))
-	}
-	c := anthropic.NewClient(options...)
-	return &c
 }
 
 func googleToken(ctx context.Context) (string, error) {

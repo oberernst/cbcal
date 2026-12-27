@@ -49,9 +49,10 @@ cd tool && go test ./internal/parse          # one package
 cd tool && go build -o ../cbcal ./cmd/cbcal && cd .. && ./cbcal
 ```
 
-It writes `data/` and `site/`. Reading PDFs needs a Claude sign-in:
-`ant auth login   # or set ANTHROPIC_API_KEY, ant CLI: https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart`.
-Without one the PDFs are listed as failing and the rest is published.
+It writes `data/` and `site/`. PDFs are read through
+Claude Code with the sign-in it has, or through the Claude API when
+`ANTHROPIC_API_KEY` is set. Without either the PDFs are listed as failing and
+the rest is published.
 
 ## The workflows
 
@@ -74,11 +75,22 @@ clock start `sync.yml` through `workflow_dispatch`.
 
 The repository has to be public for free Pages and runners. In its settings,
 set **Pages → Source** to **GitHub Actions**, and turn on immutable releases.
-Everything below is optional, and no key is stored.
+Everything below is optional.
 
 ### Claude, to read PDFs
 
-In the Claude Console, add `https://token.actions.githubusercontent.com` as a
+With a Claude subscription, make a token and store it as a secret:
+
+```sh
+claude setup-token
+gh secret set CLAUDE_CODE_OAUTH_TOKEN
+```
+
+The job then installs Claude Code, on runs that have a new document to read,
+and gives it the document with no tools. The token lasts a year.
+
+With a Claude Console account instead, nothing has to be stored. Add
+`https://token.actions.githubusercontent.com` as a
 federation issuer, and a rule for a service account with the audience
 `https://api.anthropic.com` that matches these claims:
 
@@ -89,10 +101,11 @@ federation issuer, and a rule for a service account with the audience
 
 Set the repository variables `ANTHROPIC_FEDERATION_RULE_ID`,
 `ANTHROPIC_ORGANIZATION_ID` and, if the rule covers several workspaces,
-`ANTHROPIC_WORKSPACE_ID`. An `ANTHROPIC_API_KEY` secret works instead.
+`ANTHROPIC_WORKSPACE_ID`. An `ANTHROPIC_API_KEY` secret works
+too. Either is used ahead of the subscription.
 
-The model is Claude Opus 5.6, which keeps requests for 30 days. A request it
-declines is retried on another model.
+The model is Claude Opus 5.6, which keeps requests for 30 days. Through the
+API, a request it declines is retried on another model.
 
 ### Google Calendar
 

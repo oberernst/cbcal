@@ -60,13 +60,12 @@ func Claude(client *anthropic.Client) Func {
 			return nil, err
 		}
 		var read reading
-		ask := fmt.Sprintf(instructions, board.Name, d.Fetched.Format("January 2, 2006"))
 		answer, err := client.Beta.Messages.New(ctx, anthropic.BetaMessageNewParams{
 			Model:     model,
 			MaxTokens: 16000,
 			Betas:     []anthropic.AnthropicBeta{anthropic.AnthropicBetaServerSideFallback2026_07_01},
 			Fallbacks: anthropic.BetaFallbacksParamOfDefault(),
-			Messages:  []anthropic.BetaMessageParam{anthropic.NewBetaUserMessage(page, anthropic.NewBetaTextBlock(ask))},
+			Messages:  []anthropic.BetaMessageParam{anthropic.NewBetaUserMessage(page, anthropic.NewBetaTextBlock(ask(board, d)))},
 			OutputConfig: anthropic.BetaOutputConfigParam{
 				Effort: anthropic.BetaOutputConfigEffortMedium,
 				Format: anthropic.BetaJSONOutputFormatParam{Schema: &read},
@@ -82,17 +81,32 @@ func Claude(client *anthropic.Client) Func {
 	}
 }
 
-func block(body []byte) (anthropic.BetaContentBlockParamUnion, error) {
-	data := base64.StdEncoding.EncodeToString(body)
+func ask(board meeting.Board, d Document) string {
+	return fmt.Sprintf(instructions, board.Name, d.Fetched.Format("January 2, 2006"))
+}
+
+// kindOf gives a document's media type and the form a model takes it in.
+func kindOf(body []byte) (kind, form string, err error) {
 	if bytes.HasPrefix(body, []byte("%PDF-")) {
+		return "application/pdf", "document", nil
+	}
+	switch kind = http.DetectContentType(body); kind {
+	case "image/png", "image/jpeg", "image/gif", "image/webp":
+		return kind, "image", nil
+	}
+	return "", "", fmt.Errorf("cannot read a document of type %s", kind)
+}
+
+func block(body []byte) (anthropic.BetaContentBlockParamUnion, error) {
+	kind, form, err := kindOf(body)
+	if err != nil {
+		return anthropic.BetaContentBlockParamUnion{}, err
+	}
+	data := base64.StdEncoding.EncodeToString(body)
+	if form == "document" {
 		return anthropic.NewBetaDocumentBlock(anthropic.BetaBase64PDFSourceParam{Data: data}), nil
 	}
-	switch kind := http.DetectContentType(body); kind {
-	case "image/png", "image/jpeg", "image/gif", "image/webp":
-		return anthropic.NewBetaImageBlock(anthropic.BetaBase64ImageSourceParam{Data: data, MediaType: anthropic.BetaBase64ImageSourceMediaType(kind)}), nil
-	default:
-		return anthropic.BetaContentBlockParamUnion{}, fmt.Errorf("cannot read a document of type %s", kind)
-	}
+	return anthropic.NewBetaImageBlock(anthropic.BetaBase64ImageSourceParam{Data: data, MediaType: anthropic.BetaBase64ImageSourceMediaType(kind)}), nil
 }
 
 func check(board meeting.Board, d Document, entries []entry) ([]meeting.Observation, error) {
