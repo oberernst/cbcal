@@ -134,14 +134,11 @@
    "start": "19:00",
    "end": "20:30",
    "status": "cancelled",
-   "problems": [
-    "The board has not posted a time, so this is its usual one"
-   ],
    "sources": [
     "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T02:24:25Z"
+   "sequence": 1,
+   "updated": "2026-12-27T02:29:39Z"
   },
   {
    "id": "bronx-4-executive-2026-11-1",
