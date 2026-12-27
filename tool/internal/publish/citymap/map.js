@@ -25,8 +25,7 @@ const parks = {
 const posts = {
   pdf: "The board posts its calendar as a PDF.", scan: "The board posts its calendar as a scanned page.", page: "The board lists its meetings on a web page.",
   events: "The board keeps an online events calendar.", script: "The board uses nyc.gov’s calendar tool.", google: "The board keeps a Google Calendar.",
-  table: "The board keeps its calendar in an online table.", agendas: "The board posts agendas for its meetings, not a calendar.",
-  none: "No current calendar was on its site when we last looked.", refused: "The board’s site turns away automated visits, so covering it will take its help.",
+  agendas: "The board posts agendas for its meetings, not a calendar.", none: "No current calendar was on its site when we last looked.",
 };
 const paint = (e, b) => { const [plate, letter] = signs[b.borough]; e.style.setProperty("--plate", plate); e.style.setProperty("--letter", letter); return e; };
 
@@ -162,6 +161,64 @@ const taped = () => {
   return tape = ctx.createPattern(tile, "repeat");
 };
 
+// The biohazard sign, drawn to its standard proportions.
+const biohazard = (size, color) => {
+  const e = el("canvas", { width: size, height: size }), c = e.getContext("2d"), blades = [-90, 30, 150].map(a => a * Math.PI / 180);
+  const disc = (d, a, r) => { c.beginPath(); c.arc(d * Math.cos(a), d * Math.sin(a), r, 0, 7); c.fill(); };
+  c.translate(size / 2, size * 0.54);
+  c.scale(size / 54, size / 54);
+  c.fillStyle = c.strokeStyle = color;
+  for (const a of blades) disc(11, a, 15);
+  c.globalCompositeOperation = "destination-out";
+  for (const a of blades) disc(15, a, 10.5);
+  disc(0, 0, 3);
+  for (const a of blades) { c.save(); c.rotate(a); c.fillRect(0, -0.5, 7, 1); c.fillRect(22, -2, 6, 4); c.restore(); }
+  c.globalCompositeOperation = "source-over";
+  for (const a of blades) { c.save(); c.beginPath(); c.arc(15 * Math.cos(a), 15 * Math.sin(a), 9.5, 0, 7); c.clip(); c.lineWidth = 3.5; c.beginPath(); c.arc(0, 0, 11.75, 0, 7); c.stroke(); c.restore(); }
+  return e;
+};
+const acid = "#b9d936", soot = "#171a14";
+
+// Stained and cracked concrete, for a calendar left to go stale.
+let rot = null;
+const rotten = () => {
+  if (rot) return rot;
+  const size = 256, tile = el("canvas", { width: size, height: size }), c = tile.getContext("2d");
+  const around = paint => { for (const x of [-size, 0, size]) for (const y of [-size, 0, size]) { c.save(); c.translate(x, y); paint(); c.restore(); } };
+  c.fillStyle = "#5b5d50";
+  c.fillRect(0, 0, size, size);
+  seed = 23;
+  for (const [color, count, least, most] of [["35,37,30", 12, 26, 64], ["124,62,26", 11, 14, 44], ["104,128,34", 9, 12, 36]]) for (let i = 0; i < count; i++) {
+    const x = chance() * size, y = chance() * size, r = least + chance() * (most - least), tall = 1 + chance() * 0.9, deep = 0.45 + chance() * 0.4;
+    around(() => {
+      c.translate(x, y);
+      c.scale(1, tall);
+      const stain = c.createRadialGradient(0, 0, 0, 0, 0, r);
+      stain.addColorStop(0, `rgba(${color},${deep})`);
+      stain.addColorStop(0.7, `rgba(${color},${deep * 0.7})`);
+      stain.addColorStop(1, `rgba(${color},0)`);
+      c.fillStyle = stain;
+      c.fillRect(-r, -r, 2 * r, 2 * r);
+    });
+  }
+  for (let i = 0; i < 700; i++) { c.fillStyle = chance() < 0.6 ? "rgba(18,20,15,.4)" : "rgba(205,206,186,.28)"; c.fillRect(chance() * size, chance() * size, 1 + chance() * 1.6, 1 + chance() * 1.6); }
+  c.lineCap = c.lineJoin = "round";
+  const crack = (x, y, turn, steps, width) => {
+    const line = [[x, y]], arms = [];
+    for (let i = 0; i < steps; i++) {
+      turn += (chance() - 0.5) * 1.3;
+      x += Math.cos(turn) * 11;
+      y += Math.sin(turn) * 11;
+      line.push([x, y]);
+      if (width > 1 && chance() < 0.3) arms.push([x, y, turn + (chance() < 0.5 ? 1 : -1) * 0.9]);
+    }
+    around(() => { for (const [color, off] of [["rgba(196,198,178,.35)", 1.2], [soot, 0]]) { c.strokeStyle = color; c.lineWidth = width; c.beginPath(); for (const [a, b] of line) c.lineTo(a + off, b + off); c.stroke(); } });
+    for (const [a, b, way] of arms) crack(a, b, way, 4, width * 0.55);
+  };
+  for (let i = 0; i < 5; i++) crack(chance() * size, chance() * size, chance() * 7, 13, 1.9);
+  return rot = ctx.createPattern(tile, "repeat");
+};
+
 // Where each borough's name is lettered: middle, slant, and span in grid units.
 const names = [["MANHATTAN", 6320, 4830, -1.03, 3300], ["THE BRONX", 9200, 760, 0.08, 2200], ["QUEENS", 13180, 6250, 1.5, 2300], ["BROOKLYN", 6350, 11330, 0, 1700], ["STATEN ISLAND", 4150, 12200, -0.72, 2500]];
 
@@ -203,7 +260,7 @@ const draw = (now, dt) => {
     if (b?.covered) continue;
     if (!b) continue;
     if (alarm.has(b.id)) {
-      const tape = taped();
+      const decay = alarm.get(b.id).kind === "decay", tape = decay ? rotten() : taped();
       tape.setTransform(new DOMMatrix().translate(d.at[0], d.at[1]).scale(px * clamp(0.7 + k * 5, 0.8, 2.4)));
       ctx.globalAlpha = ramp(age, 1.2, 2.2);
       ctx.fillStyle = tape;
@@ -247,7 +304,7 @@ const draw = (now, dt) => {
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   letter(age, k);
   for (const b of covered) plate(b, age, place, px);
-  for (const id of alarm.keys()) hazard(byId.get(id), age, t, place, px);
+  for (const [id, w] of alarm) (w.kind === "decay" ? blight : hazard)(byId.get(id), age, t, place, px);
   marks(dt);
 };
 
@@ -363,6 +420,48 @@ const hazard = (b, age, t, place, px) => {
   ctx.fillRect(x - r * 0.1, y + r * 0.18, r * 0.2, r * 0.2);
 };
 
+// A biohazard placard, a failing glow round the district, and spores rising.
+const badge = biohazard(192, soot);
+const blight = (b, age, t, place, px) => {
+  const seen = ramp(age, 1.8, 2.6), { k } = cam, path = fills.get(b.cd);
+  if (seen <= 0) return;
+  place(0, 0);
+  ctx.lineJoin = "round";
+  const glow = calm.matches ? 0.5 : 0.25 + 0.75 * Math.max(0, Math.sin(t * 1.9 + b.cd) * Math.sin(t * 0.7));
+  ctx.strokeStyle = acid;
+  ctx.globalAlpha = seen * 0.45 * glow;
+  ctx.lineWidth = px * 11;
+  ctx.stroke(path);
+  ctx.globalAlpha = seen;
+  ctx.strokeStyle = soot;
+  ctx.lineWidth = px * 4;
+  ctx.stroke(path);
+  ctx.strokeStyle = acid;
+  ctx.lineWidth = px * 1.6;
+  ctx.stroke(path);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const [x, y] = core.screen(cam, view, ...b.at), r = clamp(12 + k * 70, 15, 52) + lens.get(b.id) * 2;
+  if (!calm.matches) for (let i = 0; i < 9; i++) {
+    const u = (t * 0.11 + i * 0.381) % 1, side = Math.sin(i * 2.4) * r * 1.7 + Math.sin(t * 0.8 + i) * 4;
+    ctx.globalAlpha = seen * 0.9 * Math.sin(u * Math.PI);
+    ctx.fillStyle = acid;
+    ctx.beginPath(); ctx.arc(x + side, y + r * 1.2 - u * r * 3.4, 1.1 + i % 3 * 0.6, 0, 7); ctx.fill();
+  }
+  ctx.globalAlpha = seen;
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.rotate(-0.09);
+  for (const [color, by] of [[soot, 1], [acid, 0.9]]) {
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    for (const [a, c] of [[0, -1], [1, 0], [0, 1], [-1, 0]]) ctx.lineTo(a * r * 1.25 * by, c * r * 1.25 * by);
+    ctx.closePath();
+    ctx.fill();
+  }
+  ctx.drawImage(badge, -r * 0.62, -r * 0.66, r * 1.24, r * 1.24);
+  ctx.restore();
+};
+
 // Corner marks frame what is picked or pointed at, and slide between boards.
 let marked = null;
 const marks = dt => {
@@ -448,8 +547,8 @@ const roster = () => {
   for (const borough of ["Bronx", "Manhattan", "Queens", "Brooklyn", "Staten Island"]) {
     const grid = el("div");
     for (const b of boards.filter(b => b.borough === borough)) {
-      const cell = paint(el("button", { className: b.covered ? "cell done" : alarm.has(b.id) ? "cell shut" : "cell", type: "button", textContent: b.number, onclick: () => pick(b) }), b);
-      cell.setAttribute("aria-label", `${b.label}, ${b.name}, ${b.covered ? "covered" : alarm.has(b.id) ? "calendar blocked" : "not covered yet"}`);
+      const cell = paint(el("button", { className: b.covered ? "cell done" : alarm.has(b.id) ? `cell ${alarm.get(b.id).kind}` : "cell", type: "button", textContent: b.number, onclick: () => pick(b) }), b);
+      cell.setAttribute("aria-label", `${b.label}, ${b.name}, ${b.covered ? "covered" : alarm.get(b.id)?.title.toLowerCase() ?? "not covered yet"}`);
       cell.onpointerenter = cell.onfocus = () => { over = b.cd; soon(); };
       cell.onpointerleave = cell.onblur = () => { over = null; soon(); };
       cells.set(b.id, cell);
@@ -470,8 +569,8 @@ const card = () => {
   if (w) {
     body.append(
       el("div", { className: "next" }, el("strong", { textContent: w.title }), el("p", { textContent: w.why })),
-      el("h3", { textContent: "State law on public notice" }),
-      el("ul", { className: "law" }, ...w.law.map(l => el("li", {}, el("a", { href: l.href, textContent: l.name }), el("p", { textContent: l.says })))),
+      ...(w.law.length ? [el("h3", { textContent: "State law on public notice" }),
+        el("ul", { className: "law" }, ...w.law.map(l => el("li", {}, el("a", { href: l.href, textContent: l.name }), el("p", { textContent: l.says }))))] : []),
       el("div", { className: "do" }, el("a", { href: b.url, textContent: "See the board’s own site" })));
   } else if (!c) {
     body.append(
@@ -502,7 +601,7 @@ const card = () => {
     body.append(list, el("p", { className: "soft", style: "margin-top:12px", textContent: `Checked ${short(c.checked)}. Confirm with the board before you travel${c.phone ? `: ${c.phone}` : ""}.` }));
   }
   const kept = panel.scrollTop, same = panel.dataset.id === b.id;
-  panel.replaceChildren(...[sign, w && el("div", { className: "tape" }, el("b", { textContent: "Warning" })), body].filter(Boolean));
+  panel.replaceChildren(...[sign, w && el("div", { className: `band ${w.kind}` }, el("b", {}, w.kind === "decay" && biohazard(56, acid), w.tag)), body].filter(Boolean));
   panel.scrollTop = same ? kept : 0;
   panel.dataset.id = b.id;
 };

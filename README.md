@@ -35,9 +35,11 @@ boards/<id>.json   what to read, how to read it, where to publish
 
 `index.html` is a map of all 59 boards. The ones with a file in `boards/` and
 `site` among their publishers are filled in with their streets and meetings;
-the rest are sketched, with a link to the board's own site. One `found.json`
-calls `refused` is taped off, with a warning and the sections of the Open
-Meetings Law on public notice.
+the rest are sketched, with a link to the board's own site. Four carry a
+warning, written in `core.js`. Manhattan 5 and 11, whose calendars programs are
+kept from reading, are taped off, with the sections of the Open Meetings Law on
+public notice. Bronx 12 and Brooklyn 12, whose calendar pages have no dates, are
+condemned. A board loses its warning when it is covered.
 
 What the reconciler holds to:
 
@@ -182,6 +184,7 @@ the address for each.
 | Boards | They post | What it takes |
 |---|---|---|
 | Brooklyn 2, 3, 5 and 8, Manhattan 7 and 9, Queens 2, 6 and 13 | a Google Calendar | a new parser and a Google API key |
-| Manhattan 11 | an Airtable | a parser for one board |
-| Bronx 12, Brooklyn 12 | nothing current | asking the board |
+| Manhattan 11 | an Airtable, whose `robots.txt` bars programs from shared tables | asking the board for a feed |
+| Bronx 12 | no dates | asking the board |
+| Brooklyn 12 | its next meetings, on its home page only | a parser for that page |
 | Manhattan 5 | a site behind Cloudflare's browser check, which turns every program away | asking the board to let the calendar through |

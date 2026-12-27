@@ -42,10 +42,13 @@ nav div{display:grid;grid-template-columns:repeat(9,1fr);gap:4px}
 .body{padding:14px 16px 18px}
 .body h3{font-size:17px;font-weight:650;line-height:1.3}
 .soft{color:var(--soft);font-size:14.5px}
-.tape{padding:9px 0;text-align:center;background:repeating-linear-gradient(-45deg,#14191b 0 14px,#ffc72c 14px 28px)}
-.tape b{display:inline-block;padding:5px 14px 4px;background:#14191b;color:#ffc72c;font:400 21px/1 Lettering,Text,sans-serif;letter-spacing:.06em}
+.band{padding:9px 0;text-align:center}.band.tape{background:repeating-linear-gradient(-45deg,#14191b 0 14px,#ffc72c 14px 28px)}
+.band b{display:inline-flex;gap:9px;align-items:center;padding:5px 14px 4px;background:#14191b;color:#ffc72c;font:400 21px/1 Lettering,Text,sans-serif;letter-spacing:.06em}
+.band.decay{padding:13px 0;background:radial-gradient(60px 26px at 12% 10%,#7c3e1acc,#7c3e1a00),radial-gradient(46px 34px at 88% 96%,#7c3e1acc,#7c3e1a00),radial-gradient(54px 20px at 30% 100%,#68802299,#68802200),radial-gradient(40px 22px at 72% 0,#23251ecc,#23251e00),#5b5d50}
+.band.decay b{padding:6px 14px 5px 10px;background:#171a14;color:#b9d936;transform:rotate(-2.5deg)}.band canvas{position:static;width:28px;height:28px;cursor:auto}
 .law{list-style:none;margin:6px 0 14px;padding:0}.law li{margin-top:9px}.law a{font-weight:600}.law p{margin-top:2px}
-.cell.shut{color:#14191b;border:1px solid #14191b;font-size:17px;background:radial-gradient(circle,#ffc72c 9px,transparent 9.5px),repeating-linear-gradient(-45deg,#14191b 0 5px,#ffc72c 5px 10px)}
+.cell.decay{color:#171a14;border:1px solid #b9d936;font-size:15px;background:linear-gradient(45deg,transparent 24%,#b9d936 0 76%,transparent 0),linear-gradient(-45deg,transparent 24%,#5b5d50 0),radial-gradient(circle at 0 0,#7c3e1a 30%,transparent 31%),#3c3e34}
+.cell.tape{color:#14191b;border:1px solid #14191b;font-size:17px;background:radial-gradient(circle,#ffc72c 9px,transparent 9.5px),repeating-linear-gradient(-45deg,#14191b 0 5px,#ffc72c 5px 10px)}
 .next{margin:14px 0;padding:12px 0;border-block:1px solid var(--rule)}
 .next strong{display:block;font:400 25px/1.1 Lettering,Text,sans-serif;margin:3px 0 5px}
 .next .no{text-decoration:line-through}.bad{color:var(--bad);font-weight:600}

@@ -77,10 +77,25 @@ test("the page's script is one a browser takes", () => {
   assert.doesNotThrow(() => new Function(read("core.js") + read("map.js")));
 });
 
-test("only a board whose site turns programs away carries the warning", () => {
-  assert.deepEqual(boards.filter(b => core.warning(b)).map(b => b.id), ["manhattan-5"]);
-  assert.equal(core.warning({ ...board("manhattan-5"), covered: {} }), null);
-  assert.deepEqual(core.warning(board("manhattan-5")).law.map(l => l.href), ["https://www.nysenate.gov/legislation/laws/PBO/104", "https://www.nysenate.gov/legislation/laws/PBO/103-A"]);
+test("a board whose calendar programs cannot read is taped off, and one left to go stale is condemned", () => {
+  const of = kind => boards.filter(b => core.warning(b)?.kind === kind).map(b => b.id);
+  assert.deepEqual(of("tape"), ["manhattan-5", "manhattan-11"]);
+  assert.deepEqual(of("decay"), ["bronx-12", "brooklyn-12"]);
+  assert.equal(boards.filter(b => core.warning(b)).length, 4);
+  const [five, eleven] = ["manhattan-5", "manhattan-11"].map(id => core.warning(board(id)));
+  assert.deepEqual(five.law.map(l => l.href), ["https://www.nysenate.gov/legislation/laws/PBO/104", "https://www.nysenate.gov/legislation/laws/PBO/103-A"]);
+  assert.deepEqual(eleven.law, five.law);
+  assert.notEqual(eleven.why, five.why);
+});
+
+test("a condemned calendar is told apart from its neighborhood, and says where any dates are", () => {
+  for (const id of ["bronx-12", "brooklyn-12"]) assert.match(core.warning(board(id)).why, /not the neighborhood/);
+  assert.match(core.warning(board("brooklyn-12")).why, /home page/);
+  assert.match(board("brooklyn-12").url, /index\.page$/);
+});
+
+test("a covered board carries no warning", () => {
+  for (const b of boards) assert.equal(core.warning({ ...b, covered: {} }), null);
 });
 
 test("only an end the board posted is shown", () => {
