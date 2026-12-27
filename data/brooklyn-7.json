@@ -1,0 +1,126 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://cbbrooklyn.cityofnewyork.us/cb7/wp-json/tribe/events/v1/events?per_page=50\u0026start_date=first+day+of+this+month": {
+   "source": "events",
+   "seen": [
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb7/event/cb7-education-and-youth-committee-meeting-december-10/",
+     "body": "youth",
+     "month": "2026-12",
+     "date": "2026-12-10",
+     "start": "18:30",
+     "end": "20:00",
+     "location": "Brooklyn CB7 Office, 43rd Street entrance",
+     "address": "4201 4th Avenue, Brooklyn, NY 11232",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb7/event/cb7-public-safety-committee-meeting-december-14/",
+     "body": "safety",
+     "month": "2026-12",
+     "date": "2026-12-14",
+     "start": "18:30",
+     "end": "20:00",
+     "location": "Brooklyn CB7 Office, 43rd Street entrance",
+     "address": "4201 4th Avenue, Brooklyn, NY 11232",
+     "note": "Postponed by the board",
+     "status": "cancelled"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb7/event/cb7-monthly-board-meeting-december-16/",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-16",
+     "start": "18:30",
+     "end": "20:00",
+     "location": "Brooklyn CB7 Office, 43rd Street entrance",
+     "address": "4201 4th Avenue, Brooklyn, NY 11232",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb7/event/cb7-economic-development-small-businesses-committee-meeting-december-22/",
+     "body": "economic",
+     "month": "2026-12",
+     "date": "2026-12-22",
+     "start": "18:30",
+     "end": "19:30",
+     "location": "Brooklyn CB7 Office, 43rd Street entrance",
+     "address": "4201 4th Avenue, Brooklyn, NY 11232",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "brooklyn-7-youth-2026-12-1",
+   "body": "youth",
+   "title": "Education \u0026 Youth Committee",
+   "date": "2026-12-10",
+   "start": "18:30",
+   "end": "20:00",
+   "location": "Brooklyn CB7 Office, 43rd Street entrance",
+   "address": "4201 4th Avenue, Brooklyn, NY 11232",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb7/event/cb7-education-and-youth-committee-meeting-december-10/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-7-safety-2026-12-1",
+   "body": "safety",
+   "title": "Public Safety Committee",
+   "date": "2026-12-14",
+   "start": "18:30",
+   "end": "20:00",
+   "location": "Brooklyn CB7 Office, 43rd Street entrance",
+   "address": "4201 4th Avenue, Brooklyn, NY 11232",
+   "note": "Postponed by the board",
+   "status": "cancelled",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb7/event/cb7-public-safety-committee-meeting-december-14/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-7-board-2026-12-1",
+   "body": "board",
+   "title": "Monthly Board Meeting",
+   "date": "2026-12-16",
+   "start": "18:30",
+   "end": "20:00",
+   "location": "Brooklyn CB7 Office, 43rd Street entrance",
+   "address": "4201 4th Avenue, Brooklyn, NY 11232",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb7/event/cb7-monthly-board-meeting-december-16/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-7-economic-2026-12-1",
+   "body": "economic",
+   "title": "Economic Development \u0026 Small Businesses Committee",
+   "date": "2026-12-22",
+   "start": "18:30",
+   "end": "19:30",
+   "location": "Brooklyn CB7 Office, 43rd Street entrance",
+   "address": "4201 4th Avenue, Brooklyn, NY 11232",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb7/event/cb7-economic-development-small-businesses-committee-meeting-december-22/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  }
+ ]
+}

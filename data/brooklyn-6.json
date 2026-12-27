@@ -1,0 +1,152 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://brooklyncb6.cityofnewyork.us/wp-json/tribe/events/v1/events?per_page=50\u0026start_date=first+day+of+this+month\u0026categories=full-board-meetings,upcoming-meetings,cb6-meetings": {
+   "source": "events",
+   "seen": [
+    {
+     "source": "events",
+     "url": "https://brooklyncb6.cityofnewyork.us/event/cb6-committee-meeting-landmarks-land-use-housing-5/",
+     "body": "landmarks",
+     "month": "2026-12",
+     "date": "2026-12-03",
+     "start": "18:30",
+     "end": "20:00",
+     "location": "Cobble Hill Community Room",
+     "address": "250 Baltic Street, Brooklyn, NY 11201",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://brooklyncb6.cityofnewyork.us/event/cb6-full-board-meeting-3-14/",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-09",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Van Alen Institute",
+     "address": "303 Bond Street, Brooklyn, NY 11231",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://brooklyncb6.cityofnewyork.us/event/cb6-committee-meeting-business-affairs-and-licenses-3/",
+     "body": "business",
+     "month": "2026-12",
+     "date": "2026-12-21",
+     "start": "18:30",
+     "end": "20:00",
+     "location": "Cobble Hill Community Room",
+     "address": "250 Baltic Street, Brooklyn, NY 11201",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://brooklyncb6.cityofnewyork.us/event/cb6-committee-meeting-landmarks-land-use-housing-7/",
+     "body": "landmarks",
+     "month": "2027-01",
+     "date": "2027-01-07",
+     "start": "18:30",
+     "end": "20:00",
+     "location": "Cobble Hill Community Room",
+     "address": "250 Baltic Street, Brooklyn, NY 11201",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://brooklyncb6.cityofnewyork.us/event/cb6-full-board-meeting-4/",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-13",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Van Alen Institute",
+     "address": "303 Bond Street, Brooklyn, NY 11231",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "brooklyn-6-landmarks-2026-12-1",
+   "body": "landmarks",
+   "title": "Landmarks, Land Use \u0026 Housing Committee",
+   "date": "2026-12-03",
+   "start": "18:30",
+   "end": "20:00",
+   "location": "Cobble Hill Community Room",
+   "address": "250 Baltic Street, Brooklyn, NY 11201",
+   "status": "confirmed",
+   "sources": [
+    "https://brooklyncb6.cityofnewyork.us/event/cb6-committee-meeting-landmarks-land-use-housing-5/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-6-board-2026-12-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2026-12-09",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Van Alen Institute",
+   "address": "303 Bond Street, Brooklyn, NY 11231",
+   "status": "confirmed",
+   "sources": [
+    "https://brooklyncb6.cityofnewyork.us/event/cb6-full-board-meeting-3-14/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-6-business-2026-12-1",
+   "body": "business",
+   "title": "Business Affairs \u0026 Licenses Committee",
+   "date": "2026-12-21",
+   "start": "18:30",
+   "end": "20:00",
+   "location": "Cobble Hill Community Room",
+   "address": "250 Baltic Street, Brooklyn, NY 11201",
+   "status": "confirmed",
+   "sources": [
+    "https://brooklyncb6.cityofnewyork.us/event/cb6-committee-meeting-business-affairs-and-licenses-3/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-6-landmarks-2027-01-1",
+   "body": "landmarks",
+   "title": "Landmarks, Land Use \u0026 Housing Committee",
+   "date": "2027-01-07",
+   "start": "18:30",
+   "end": "20:00",
+   "location": "Cobble Hill Community Room",
+   "address": "250 Baltic Street, Brooklyn, NY 11201",
+   "status": "confirmed",
+   "sources": [
+    "https://brooklyncb6.cityofnewyork.us/event/cb6-committee-meeting-landmarks-land-use-housing-7/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-6-board-2027-01-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-01-13",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Van Alen Institute",
+   "address": "303 Bond Street, Brooklyn, NY 11231",
+   "status": "confirmed",
+   "sources": [
+    "https://brooklyncb6.cityofnewyork.us/event/cb6-full-board-meeting-4/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  }
+ ]
+}

@@ -1,0 +1,764 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://cbbronx.cityofnewyork.us/cb8/wp-json/tribe/events/v1/events?per_page=50\u0026start_date=first+day+of+this+month": {
+   "source": "events",
+   "seen": [
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/full-board/2026-12-08/",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-08",
+     "start": "19:00",
+     "end": "20:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/health-hospitals-social-services/2026-12-09/",
+     "body": "health",
+     "month": "2026-12",
+     "date": "2026-12-09",
+     "start": "19:00",
+     "end": "20:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/aging/2026-12-14/",
+     "body": "aging",
+     "month": "2026-12",
+     "date": "2026-12-14",
+     "start": "16:00",
+     "end": "17:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/law-rules-ethics-2/2026-12-14/",
+     "body": "law",
+     "month": "2026-12",
+     "date": "2026-12-14",
+     "start": "19:00",
+     "end": "20:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/executive-2-2/2026-12-14/",
+     "body": "executive",
+     "month": "2026-12",
+     "date": "2026-12-14",
+     "start": "19:00",
+     "end": "20:30",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/environment-sanitation-2/2026-12-16/",
+     "body": "environment",
+     "month": "2026-12",
+     "date": "2026-12-16",
+     "start": "19:00",
+     "end": "20:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/education-libraries-cultural-affairs/2026-12-22/",
+     "body": "education",
+     "month": "2026-12",
+     "date": "2026-12-22",
+     "start": "19:30",
+     "end": "20:30",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/aging/2027-01-11/",
+     "body": "aging",
+     "month": "2027-01",
+     "date": "2027-01-11",
+     "start": "16:00",
+     "end": "17:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/law-rules-ethics-2/2027-01-11/",
+     "body": "law",
+     "month": "2027-01",
+     "date": "2027-01-11",
+     "start": "19:00",
+     "end": "20:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/executive-2-2/2027-01-11/",
+     "body": "executive",
+     "month": "2027-01",
+     "date": "2027-01-11",
+     "start": "19:00",
+     "end": "20:30",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/full-board/2027-01-12/",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-12",
+     "start": "19:00",
+     "end": "20:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/health-hospitals-social-services/2027-01-13/",
+     "body": "health",
+     "month": "2027-01",
+     "date": "2027-01-13",
+     "start": "19:00",
+     "end": "20:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/environment-sanitation-2/2027-01-20/",
+     "body": "environment",
+     "month": "2027-01",
+     "date": "2027-01-20",
+     "start": "19:00",
+     "end": "20:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/education-libraries-cultural-affairs/2027-01-26/",
+     "body": "education",
+     "month": "2027-01",
+     "date": "2027-01-26",
+     "start": "19:30",
+     "end": "20:30",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/aging/2027-02-08/",
+     "body": "aging",
+     "month": "2027-02",
+     "date": "2027-02-08",
+     "start": "16:00",
+     "end": "17:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/law-rules-ethics-2/2027-02-08/",
+     "body": "law",
+     "month": "2027-02",
+     "date": "2027-02-08",
+     "start": "19:00",
+     "end": "20:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/executive-2-2/2027-02-08/",
+     "body": "executive",
+     "month": "2027-02",
+     "date": "2027-02-08",
+     "start": "19:00",
+     "end": "20:30",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/full-board/2027-02-09/",
+     "body": "board",
+     "month": "2027-02",
+     "date": "2027-02-09",
+     "start": "19:00",
+     "end": "20:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/health-hospitals-social-services/2027-02-10/",
+     "body": "health",
+     "month": "2027-02",
+     "date": "2027-02-10",
+     "start": "19:00",
+     "end": "20:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/environment-sanitation-2/2027-02-17/",
+     "body": "environment",
+     "month": "2027-02",
+     "date": "2027-02-17",
+     "start": "19:00",
+     "end": "20:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/education-libraries-cultural-affairs/2027-02-23/",
+     "body": "education",
+     "month": "2027-02",
+     "date": "2027-02-23",
+     "start": "19:30",
+     "end": "20:30",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/aging/2027-03-08/",
+     "body": "aging",
+     "month": "2027-03",
+     "date": "2027-03-08",
+     "start": "16:00",
+     "end": "17:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/law-rules-ethics-2/2027-03-08/",
+     "body": "law",
+     "month": "2027-03",
+     "date": "2027-03-08",
+     "start": "19:00",
+     "end": "20:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/executive-2-2/2027-03-08/",
+     "body": "executive",
+     "month": "2027-03",
+     "date": "2027-03-08",
+     "start": "19:00",
+     "end": "20:30",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/full-board/2027-03-09/",
+     "body": "board",
+     "month": "2027-03",
+     "date": "2027-03-09",
+     "start": "19:00",
+     "end": "20:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/health-hospitals-social-services/2027-03-10/",
+     "body": "health",
+     "month": "2027-03",
+     "date": "2027-03-10",
+     "start": "19:00",
+     "end": "20:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/environment-sanitation-2/2027-03-17/",
+     "body": "environment",
+     "month": "2027-03",
+     "date": "2027-03-17",
+     "start": "19:00",
+     "end": "20:30",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb8/event/education-libraries-cultural-affairs/2027-03-23/",
+     "body": "education",
+     "month": "2027-03",
+     "date": "2027-03-23",
+     "start": "19:30",
+     "end": "20:30",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "bronx-8-board-2026-12-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2026-12-08",
+   "start": "19:00",
+   "end": "20:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/full-board/2026-12-08/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-health-2026-12-1",
+   "body": "health",
+   "title": "Health, Hospitals \u0026 Social Services Committee",
+   "date": "2026-12-09",
+   "start": "19:00",
+   "end": "20:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/health-hospitals-social-services/2026-12-09/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-aging-2026-12-1",
+   "body": "aging",
+   "title": "Aging Committee",
+   "date": "2026-12-14",
+   "start": "16:00",
+   "end": "17:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/aging/2026-12-14/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-executive-2026-12-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2026-12-14",
+   "start": "19:00",
+   "end": "20:30",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/executive-2-2/2026-12-14/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-law-2026-12-1",
+   "body": "law",
+   "title": "Law, Rules \u0026 Ethics Committee",
+   "date": "2026-12-14",
+   "start": "19:00",
+   "end": "20:00",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/law-rules-ethics-2/2026-12-14/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-environment-2026-12-1",
+   "body": "environment",
+   "title": "Environment \u0026 Sanitation Committee",
+   "date": "2026-12-16",
+   "start": "19:00",
+   "end": "20:30",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/environment-sanitation-2/2026-12-16/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-education-2026-12-1",
+   "body": "education",
+   "title": "Education, Libraries \u0026 Cultural Affairs Committee",
+   "date": "2026-12-22",
+   "start": "19:30",
+   "end": "20:30",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/education-libraries-cultural-affairs/2026-12-22/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-aging-2027-01-1",
+   "body": "aging",
+   "title": "Aging Committee",
+   "date": "2027-01-11",
+   "start": "16:00",
+   "end": "17:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/aging/2027-01-11/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-executive-2027-01-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2027-01-11",
+   "start": "19:00",
+   "end": "20:30",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/executive-2-2/2027-01-11/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-law-2027-01-1",
+   "body": "law",
+   "title": "Law, Rules \u0026 Ethics Committee",
+   "date": "2027-01-11",
+   "start": "19:00",
+   "end": "20:00",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/law-rules-ethics-2/2027-01-11/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-board-2027-01-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-01-12",
+   "start": "19:00",
+   "end": "20:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/full-board/2027-01-12/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-health-2027-01-1",
+   "body": "health",
+   "title": "Health, Hospitals \u0026 Social Services Committee",
+   "date": "2027-01-13",
+   "start": "19:00",
+   "end": "20:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/health-hospitals-social-services/2027-01-13/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-environment-2027-01-1",
+   "body": "environment",
+   "title": "Environment \u0026 Sanitation Committee",
+   "date": "2027-01-20",
+   "start": "19:00",
+   "end": "20:30",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/environment-sanitation-2/2027-01-20/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-education-2027-01-1",
+   "body": "education",
+   "title": "Education, Libraries \u0026 Cultural Affairs Committee",
+   "date": "2027-01-26",
+   "start": "19:30",
+   "end": "20:30",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/education-libraries-cultural-affairs/2027-01-26/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-aging-2027-02-1",
+   "body": "aging",
+   "title": "Aging Committee",
+   "date": "2027-02-08",
+   "start": "16:00",
+   "end": "17:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/aging/2027-02-08/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-executive-2027-02-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2027-02-08",
+   "start": "19:00",
+   "end": "20:30",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/executive-2-2/2027-02-08/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-law-2027-02-1",
+   "body": "law",
+   "title": "Law, Rules \u0026 Ethics Committee",
+   "date": "2027-02-08",
+   "start": "19:00",
+   "end": "20:00",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/law-rules-ethics-2/2027-02-08/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-board-2027-02-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-02-09",
+   "start": "19:00",
+   "end": "20:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/full-board/2027-02-09/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-health-2027-02-1",
+   "body": "health",
+   "title": "Health, Hospitals \u0026 Social Services Committee",
+   "date": "2027-02-10",
+   "start": "19:00",
+   "end": "20:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/health-hospitals-social-services/2027-02-10/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-environment-2027-02-1",
+   "body": "environment",
+   "title": "Environment \u0026 Sanitation Committee",
+   "date": "2027-02-17",
+   "start": "19:00",
+   "end": "20:30",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/environment-sanitation-2/2027-02-17/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-education-2027-02-1",
+   "body": "education",
+   "title": "Education, Libraries \u0026 Cultural Affairs Committee",
+   "date": "2027-02-23",
+   "start": "19:30",
+   "end": "20:30",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/education-libraries-cultural-affairs/2027-02-23/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-aging-2027-03-1",
+   "body": "aging",
+   "title": "Aging Committee",
+   "date": "2027-03-08",
+   "start": "16:00",
+   "end": "17:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/aging/2027-03-08/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-executive-2027-03-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2027-03-08",
+   "start": "19:00",
+   "end": "20:30",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/executive-2-2/2027-03-08/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-law-2027-03-1",
+   "body": "law",
+   "title": "Law, Rules \u0026 Ethics Committee",
+   "date": "2027-03-08",
+   "start": "19:00",
+   "end": "20:00",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/law-rules-ethics-2/2027-03-08/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-board-2027-03-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-03-09",
+   "start": "19:00",
+   "end": "20:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/full-board/2027-03-09/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-health-2027-03-1",
+   "body": "health",
+   "title": "Health, Hospitals \u0026 Social Services Committee",
+   "date": "2027-03-10",
+   "start": "19:00",
+   "end": "20:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/health-hospitals-social-services/2027-03-10/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-environment-2027-03-1",
+   "body": "environment",
+   "title": "Environment \u0026 Sanitation Committee",
+   "date": "2027-03-17",
+   "start": "19:00",
+   "end": "20:30",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/environment-sanitation-2/2027-03-17/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-8-education-2027-03-1",
+   "body": "education",
+   "title": "Education, Libraries \u0026 Cultural Affairs Committee",
+   "date": "2027-03-23",
+   "start": "19:30",
+   "end": "20:30",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb8/event/education-libraries-cultural-affairs/2027-03-23/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  }
+ ]
+}

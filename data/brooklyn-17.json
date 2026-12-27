@@ -1,0 +1,1087 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://cbbrooklyn.cityofnewyork.us/cb17/wp-json/tribe/events/v1/events?per_page=50\u0026start_date=first+day+of+this+month": {
+   "source": "events",
+   "seen": [
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/parks-beautification-committee-meeting-5-2/2026-12-01/",
+     "body": "parks",
+     "month": "2026-12",
+     "date": "2026-12-01",
+     "start": "19:30",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/housing-block-association-committee-2/2026-12-02/",
+     "body": "housing",
+     "month": "2026-12",
+     "date": "2026-12-02",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/land-use-rezoning-committee-meeting-5-2/2026-12-03/",
+     "body": "land",
+     "month": "2026-12",
+     "date": "2026-12-03",
+     "start": "19:30",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/youth-education-committee-meeting-6-2-5/2026-12-09/",
+     "body": "youth",
+     "month": "2026-12",
+     "date": "2026-12-09",
+     "start": "19:30",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/commerce-committee-meeting-9/2026-12-15/",
+     "body": "commerce",
+     "month": "2026-12",
+     "date": "2026-12-15",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/general-board-public-hearing-meeting-4-2-2/2026-12-16/",
+     "body": "general",
+     "month": "2026-12",
+     "date": "2026-12-16",
+     "start": "19:00",
+     "end": "21:30",
+     "location": "SUNY Downstate Medical Center Auditorium",
+     "address": "395 Lenox Road, Brooklyn, NY 11203",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/cb17-parks-beautification-committee-winter-wonderland/",
+     "body": "other",
+     "month": "2026-12",
+     "date": "2026-12-19",
+     "start": "15:00",
+     "end": "17:00",
+     "title": "CB17 Parks \u0026 Beautification Committee: Winter Wonderland",
+     "location": "Shirley Chisholm Recreation Center",
+     "address": "3105 Farragut Pl., Brooklyn, NY",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/sanitation-dep-committee-meeting-3/2026-12-21/",
+     "body": "sanitation",
+     "month": "2026-12",
+     "date": "2026-12-21",
+     "start": "19:30",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/public-safety-transportation-committee-meeting-7-2-2/2026-12-23/",
+     "body": "safety",
+     "month": "2026-12",
+     "date": "2026-12-23",
+     "start": "19:30",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/social-health-services-committee-meeting-3/2026-12-28/",
+     "body": "social",
+     "month": "2026-12",
+     "date": "2026-12-28",
+     "start": "19:30",
+     "end": "21:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/parks-beautification-committee-meeting-5-2/2027-01-05/",
+     "body": "parks",
+     "month": "2027-01",
+     "date": "2027-01-05",
+     "start": "19:30",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/housing-block-association-committee-2/2027-01-06/",
+     "body": "housing",
+     "month": "2027-01",
+     "date": "2027-01-06",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/land-use-rezoning-committee-meeting-5-2/2027-01-07/",
+     "body": "land",
+     "month": "2027-01",
+     "date": "2027-01-07",
+     "start": "19:30",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/cb17-commerce-committee-avenue-d-business-corridor-walkthrough/",
+     "body": "other",
+     "month": "2027-01",
+     "date": "2027-01-12",
+     "start": "14:00",
+     "title": "CB17 Commerce Committee | Avenue D Business Corridor Walkthrough",
+     "location": "Avenue D Business Corridor (Albany Ave to East 51st St)",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/youth-education-committee-meeting-6-2-4/2027-01-13/",
+     "body": "youth",
+     "month": "2027-01",
+     "date": "2027-01-13",
+     "start": "19:30",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/sanitation-dep-committee-meeting-3/2027-01-18/",
+     "body": "sanitation",
+     "month": "2027-01",
+     "date": "2027-01-18",
+     "start": "19:30",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/commerce-committee-meeting-9/2027-01-19/",
+     "body": "commerce",
+     "month": "2027-01",
+     "date": "2027-01-19",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/general-board-public-hearing-meeting-4-2-2/2027-01-20/",
+     "body": "general",
+     "month": "2027-01",
+     "date": "2027-01-20",
+     "start": "19:00",
+     "end": "21:30",
+     "location": "SUNY Downstate Medical Center Auditorium",
+     "address": "395 Lenox Road, Brooklyn, NY 11203",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/social-health-services-committee-meeting-3/2027-01-25/",
+     "body": "social",
+     "month": "2027-01",
+     "date": "2027-01-25",
+     "start": "19:30",
+     "end": "21:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/cb17-commerce-committee-small-business-mixer-6/",
+     "body": "other",
+     "month": "2027-01",
+     "date": "2027-01-26",
+     "start": "18:30",
+     "end": "20:30",
+     "title": "CB17 Commerce Committee | Small Business Mixer",
+     "location": "Aunts et Uncles",
+     "address": "1407 Nostrand Ave, Brooklyn, NY 11226",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/public-safety-transportation-committee-meeting-7-2-2/2027-01-27/",
+     "body": "safety",
+     "month": "2027-01",
+     "date": "2027-01-27",
+     "start": "19:30",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/parks-beautification-committee-meeting-5-2/2027-02-02/",
+     "body": "parks",
+     "month": "2027-02",
+     "date": "2027-02-02",
+     "start": "19:30",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/housing-block-association-committee-2/2027-02-03/",
+     "body": "housing",
+     "month": "2027-02",
+     "date": "2027-02-03",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/land-use-rezoning-committee-meeting-5-2/2027-02-04/",
+     "body": "land",
+     "month": "2027-02",
+     "date": "2027-02-04",
+     "start": "19:30",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/youth-education-committee-meeting-6-2-4/2027-02-10/",
+     "body": "youth",
+     "month": "2027-02",
+     "date": "2027-02-10",
+     "start": "19:30",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/sanitation-dep-committee-meeting-3/2027-02-15/",
+     "body": "sanitation",
+     "month": "2027-02",
+     "date": "2027-02-15",
+     "start": "19:30",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/commerce-committee-meeting-9/2027-02-16/",
+     "body": "commerce",
+     "month": "2027-02",
+     "date": "2027-02-16",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/general-board-public-hearing-meeting-4-2-2/2027-02-17/",
+     "body": "general",
+     "month": "2027-02",
+     "date": "2027-02-17",
+     "start": "19:00",
+     "end": "21:30",
+     "location": "SUNY Downstate Medical Center Auditorium",
+     "address": "395 Lenox Road, Brooklyn, NY 11203",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/social-health-services-committee-meeting-3/2027-02-22/",
+     "body": "social",
+     "month": "2027-02",
+     "date": "2027-02-22",
+     "start": "19:30",
+     "end": "21:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/public-safety-transportation-committee-meeting-7-2-2/2027-02-24/",
+     "body": "safety",
+     "month": "2027-02",
+     "date": "2027-02-24",
+     "start": "19:30",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/parks-beautification-committee-meeting-5-2/2027-03-02/",
+     "body": "parks",
+     "month": "2027-03",
+     "date": "2027-03-02",
+     "start": "19:30",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/housing-block-association-committee-2/2027-03-03/",
+     "body": "housing",
+     "month": "2027-03",
+     "date": "2027-03-03",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/land-use-rezoning-committee-meeting-5-2/2027-03-04/",
+     "body": "land",
+     "month": "2027-03",
+     "date": "2027-03-04",
+     "start": "19:30",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/youth-education-committee-meeting-6-2-4/2027-03-10/",
+     "body": "youth",
+     "month": "2027-03",
+     "date": "2027-03-10",
+     "start": "19:30",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/sanitation-dep-committee-meeting-3/2027-03-15/",
+     "body": "sanitation",
+     "month": "2027-03",
+     "date": "2027-03-15",
+     "start": "19:30",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/commerce-committee-meeting-9/2027-03-16/",
+     "body": "commerce",
+     "month": "2027-03",
+     "date": "2027-03-16",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/general-board-public-hearing-meeting-4-2-2/2027-03-17/",
+     "body": "general",
+     "month": "2027-03",
+     "date": "2027-03-17",
+     "start": "19:00",
+     "end": "21:30",
+     "location": "SUNY Downstate Medical Center Auditorium",
+     "address": "395 Lenox Road, Brooklyn, NY 11203",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/social-health-services-committee-meeting-3/2027-03-22/",
+     "body": "social",
+     "month": "2027-03",
+     "date": "2027-03-22",
+     "start": "19:30",
+     "end": "21:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb17/event/public-safety-transportation-committee-meeting-7-2-2/2027-03-24/",
+     "body": "safety",
+     "month": "2027-03",
+     "date": "2027-03-24",
+     "start": "19:30",
+     "end": "21:00",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "brooklyn-17-parks-2026-12-1",
+   "body": "parks",
+   "title": "Parks \u0026 Beautification Committee",
+   "date": "2026-12-01",
+   "start": "19:30",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/parks-beautification-committee-meeting-5-2/2026-12-01/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-housing-2026-12-1",
+   "body": "housing",
+   "title": "Housing \u0026 Block Association Committee",
+   "date": "2026-12-02",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/housing-block-association-committee-2/2026-12-02/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-land-2026-12-1",
+   "body": "land",
+   "title": "Land Use/ReZoning Committee",
+   "date": "2026-12-03",
+   "start": "19:30",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/land-use-rezoning-committee-meeting-5-2/2026-12-03/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-youth-2026-12-1",
+   "body": "youth",
+   "title": "Youth \u0026 Education Committee",
+   "date": "2026-12-09",
+   "start": "19:30",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/youth-education-committee-meeting-6-2-5/2026-12-09/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-commerce-2026-12-1",
+   "body": "commerce",
+   "title": "Commerce Committee",
+   "date": "2026-12-15",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/commerce-committee-meeting-9/2026-12-15/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-general-2026-12-1",
+   "body": "general",
+   "title": "General Board/Public Hearing Meeting",
+   "date": "2026-12-16",
+   "start": "19:00",
+   "end": "21:30",
+   "location": "SUNY Downstate Medical Center Auditorium",
+   "address": "395 Lenox Road, Brooklyn, NY 11203",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/general-board-public-hearing-meeting-4-2-2/2026-12-16/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-other-2026-12-1",
+   "body": "other",
+   "title": "CB17 Parks \u0026 Beautification Committee: Winter Wonderland",
+   "date": "2026-12-19",
+   "start": "15:00",
+   "end": "17:00",
+   "location": "Shirley Chisholm Recreation Center",
+   "address": "3105 Farragut Pl., Brooklyn, NY",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/cb17-parks-beautification-committee-winter-wonderland/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-sanitation-2026-12-1",
+   "body": "sanitation",
+   "title": "Sanitation/DEP Committee",
+   "date": "2026-12-21",
+   "start": "19:30",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/sanitation-dep-committee-meeting-3/2026-12-21/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-safety-2026-12-1",
+   "body": "safety",
+   "title": "Public Safety/Transportation Committee",
+   "date": "2026-12-23",
+   "start": "19:30",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/public-safety-transportation-committee-meeting-7-2-2/2026-12-23/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-social-2026-12-1",
+   "body": "social",
+   "title": "Social \u0026 Health Services Committee",
+   "date": "2026-12-28",
+   "start": "19:30",
+   "end": "21:00",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/social-health-services-committee-meeting-3/2026-12-28/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-parks-2027-01-1",
+   "body": "parks",
+   "title": "Parks \u0026 Beautification Committee",
+   "date": "2027-01-05",
+   "start": "19:30",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/parks-beautification-committee-meeting-5-2/2027-01-05/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-housing-2027-01-1",
+   "body": "housing",
+   "title": "Housing \u0026 Block Association Committee",
+   "date": "2027-01-06",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/housing-block-association-committee-2/2027-01-06/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-land-2027-01-1",
+   "body": "land",
+   "title": "Land Use/ReZoning Committee",
+   "date": "2027-01-07",
+   "start": "19:30",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/land-use-rezoning-committee-meeting-5-2/2027-01-07/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-other-2027-01-1",
+   "body": "other",
+   "title": "CB17 Commerce Committee | Avenue D Business Corridor Walkthrough",
+   "date": "2027-01-12",
+   "start": "14:00",
+   "location": "Avenue D Business Corridor (Albany Ave to East 51st St)",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/cb17-commerce-committee-avenue-d-business-corridor-walkthrough/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-youth-2027-01-1",
+   "body": "youth",
+   "title": "Youth \u0026 Education Committee",
+   "date": "2027-01-13",
+   "start": "19:30",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/youth-education-committee-meeting-6-2-4/2027-01-13/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-sanitation-2027-01-1",
+   "body": "sanitation",
+   "title": "Sanitation/DEP Committee",
+   "date": "2027-01-18",
+   "start": "19:30",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/sanitation-dep-committee-meeting-3/2027-01-18/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-commerce-2027-01-1",
+   "body": "commerce",
+   "title": "Commerce Committee",
+   "date": "2027-01-19",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/commerce-committee-meeting-9/2027-01-19/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-general-2027-01-1",
+   "body": "general",
+   "title": "General Board/Public Hearing Meeting",
+   "date": "2027-01-20",
+   "start": "19:00",
+   "end": "21:30",
+   "location": "SUNY Downstate Medical Center Auditorium",
+   "address": "395 Lenox Road, Brooklyn, NY 11203",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/general-board-public-hearing-meeting-4-2-2/2027-01-20/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-social-2027-01-1",
+   "body": "social",
+   "title": "Social \u0026 Health Services Committee",
+   "date": "2027-01-25",
+   "start": "19:30",
+   "end": "21:00",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/social-health-services-committee-meeting-3/2027-01-25/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-other-2027-01-2",
+   "body": "other",
+   "title": "CB17 Commerce Committee | Small Business Mixer",
+   "date": "2027-01-26",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Aunts et Uncles",
+   "address": "1407 Nostrand Ave, Brooklyn, NY 11226",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/cb17-commerce-committee-small-business-mixer-6/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-safety-2027-01-1",
+   "body": "safety",
+   "title": "Public Safety/Transportation Committee",
+   "date": "2027-01-27",
+   "start": "19:30",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/public-safety-transportation-committee-meeting-7-2-2/2027-01-27/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-parks-2027-02-1",
+   "body": "parks",
+   "title": "Parks \u0026 Beautification Committee",
+   "date": "2027-02-02",
+   "start": "19:30",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/parks-beautification-committee-meeting-5-2/2027-02-02/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-housing-2027-02-1",
+   "body": "housing",
+   "title": "Housing \u0026 Block Association Committee",
+   "date": "2027-02-03",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/housing-block-association-committee-2/2027-02-03/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-land-2027-02-1",
+   "body": "land",
+   "title": "Land Use/ReZoning Committee",
+   "date": "2027-02-04",
+   "start": "19:30",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/land-use-rezoning-committee-meeting-5-2/2027-02-04/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-youth-2027-02-1",
+   "body": "youth",
+   "title": "Youth \u0026 Education Committee",
+   "date": "2027-02-10",
+   "start": "19:30",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/youth-education-committee-meeting-6-2-4/2027-02-10/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-sanitation-2027-02-1",
+   "body": "sanitation",
+   "title": "Sanitation/DEP Committee",
+   "date": "2027-02-15",
+   "start": "19:30",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/sanitation-dep-committee-meeting-3/2027-02-15/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-commerce-2027-02-1",
+   "body": "commerce",
+   "title": "Commerce Committee",
+   "date": "2027-02-16",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/commerce-committee-meeting-9/2027-02-16/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-general-2027-02-1",
+   "body": "general",
+   "title": "General Board/Public Hearing Meeting",
+   "date": "2027-02-17",
+   "start": "19:00",
+   "end": "21:30",
+   "location": "SUNY Downstate Medical Center Auditorium",
+   "address": "395 Lenox Road, Brooklyn, NY 11203",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/general-board-public-hearing-meeting-4-2-2/2027-02-17/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-social-2027-02-1",
+   "body": "social",
+   "title": "Social \u0026 Health Services Committee",
+   "date": "2027-02-22",
+   "start": "19:30",
+   "end": "21:00",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/social-health-services-committee-meeting-3/2027-02-22/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-safety-2027-02-1",
+   "body": "safety",
+   "title": "Public Safety/Transportation Committee",
+   "date": "2027-02-24",
+   "start": "19:30",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/public-safety-transportation-committee-meeting-7-2-2/2027-02-24/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-parks-2027-03-1",
+   "body": "parks",
+   "title": "Parks \u0026 Beautification Committee",
+   "date": "2027-03-02",
+   "start": "19:30",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/parks-beautification-committee-meeting-5-2/2027-03-02/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-housing-2027-03-1",
+   "body": "housing",
+   "title": "Housing \u0026 Block Association Committee",
+   "date": "2027-03-03",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/housing-block-association-committee-2/2027-03-03/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-land-2027-03-1",
+   "body": "land",
+   "title": "Land Use/ReZoning Committee",
+   "date": "2027-03-04",
+   "start": "19:30",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/land-use-rezoning-committee-meeting-5-2/2027-03-04/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-youth-2027-03-1",
+   "body": "youth",
+   "title": "Youth \u0026 Education Committee",
+   "date": "2027-03-10",
+   "start": "19:30",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/youth-education-committee-meeting-6-2-4/2027-03-10/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-sanitation-2027-03-1",
+   "body": "sanitation",
+   "title": "Sanitation/DEP Committee",
+   "date": "2027-03-15",
+   "start": "19:30",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/sanitation-dep-committee-meeting-3/2027-03-15/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-commerce-2027-03-1",
+   "body": "commerce",
+   "title": "Commerce Committee",
+   "date": "2027-03-16",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/commerce-committee-meeting-9/2027-03-16/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-general-2027-03-1",
+   "body": "general",
+   "title": "General Board/Public Hearing Meeting",
+   "date": "2027-03-17",
+   "start": "19:00",
+   "end": "21:30",
+   "location": "SUNY Downstate Medical Center Auditorium",
+   "address": "395 Lenox Road, Brooklyn, NY 11203",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/general-board-public-hearing-meeting-4-2-2/2027-03-17/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-social-2027-03-1",
+   "body": "social",
+   "title": "Social \u0026 Health Services Committee",
+   "date": "2027-03-22",
+   "start": "19:30",
+   "end": "21:00",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/social-health-services-committee-meeting-3/2027-03-22/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-17-safety-2027-03-1",
+   "body": "safety",
+   "title": "Public Safety/Transportation Committee",
+   "date": "2027-03-24",
+   "start": "19:30",
+   "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb17/event/public-safety-transportation-committee-meeting-7-2-2/2027-03-24/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  }
+ ]
+}

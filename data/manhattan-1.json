@@ -1,0 +1,628 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://manhattancb1.cityofnewyork.us/wp-json/tribe/events/v1/events?per_page=50\u0026start_date=first+day+of+this+month": {
+   "source": "events",
+   "seen": [
+    {
+     "source": "events",
+     "url": "https://manhattancb1.cityofnewyork.us/event/transportation-street-activity-permits-committee-16/",
+     "body": "transportation",
+     "month": "2026-12",
+     "date": "2026-12-02",
+     "start": "18:00",
+     "end": "21:00",
+     "location": "Manhattan CB1 Office, Conference Room",
+     "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://manhattancb1.cityofnewyork.us/event/battery-park-city-committee-15/",
+     "body": "battery",
+     "month": "2026-12",
+     "date": "2026-12-03",
+     "start": "18:00",
+     "end": "21:00",
+     "location": "Manhattan CB1 Office, Conference Room",
+     "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://manhattancb1.cityofnewyork.us/event/environmental-protection-committee-16/",
+     "body": "environment",
+     "month": "2026-12",
+     "date": "2026-12-07",
+     "start": "18:00",
+     "end": "21:00",
+     "location": "Manhattan CB1 Office, Conference Room",
+     "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+     "status": "cancelled"
+    },
+    {
+     "source": "events",
+     "url": "https://manhattancb1.cityofnewyork.us/event/youth-education-committee-13/",
+     "body": "education",
+     "month": "2026-12",
+     "date": "2026-12-08",
+     "start": "18:00",
+     "end": "21:00",
+     "location": "Manhattan CB1 Office, Conference Room",
+     "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://manhattancb1.cityofnewyork.us/event/licensing-permits-committee-16/",
+     "body": "licensing",
+     "month": "2026-12",
+     "date": "2026-12-09",
+     "start": "18:00",
+     "end": "21:00",
+     "location": "Manhattan CB1 Office, Conference Room",
+     "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://manhattancb1.cityofnewyork.us/event/landmarks-preservation-committee-16/",
+     "body": "landmarks",
+     "month": "2026-12",
+     "date": "2026-12-10",
+     "start": "18:00",
+     "end": "21:00",
+     "location": "Manhattan CB1 Office, Conference Room",
+     "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+     "status": "cancelled"
+    },
+    {
+     "source": "events",
+     "url": "https://manhattancb1.cityofnewyork.us/event/land-use-zoning-economic-development-committee-16/",
+     "body": "land",
+     "month": "2026-12",
+     "date": "2026-12-14",
+     "start": "18:00",
+     "end": "21:00",
+     "location": "Manhattan CB1 Office, Conference Room",
+     "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+     "status": "cancelled"
+    },
+    {
+     "source": "events",
+     "url": "https://manhattancb1.cityofnewyork.us/event/waterfront-parks-cultural-committee-16/",
+     "body": "parks",
+     "month": "2026-12",
+     "date": "2026-12-15",
+     "start": "18:00",
+     "end": "21:00",
+     "location": "Manhattan CB1 Office, Conference Room",
+     "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://manhattancb1.cityofnewyork.us/event/quality-of-life-health-housing-human-services-committee-15/",
+     "body": "quality",
+     "month": "2026-12",
+     "date": "2026-12-16",
+     "start": "17:30",
+     "end": "18:30",
+     "location": "Manhattan CB1 Office, Conference Room",
+     "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+     "status": "cancelled"
+    },
+    {
+     "source": "events",
+     "url": "https://manhattancb1.cityofnewyork.us/event/executive-committee-16/",
+     "body": "executive",
+     "month": "2026-12",
+     "date": "2026-12-16",
+     "start": "18:00",
+     "end": "21:00",
+     "location": "Manhattan CB1 Office, Conference Room",
+     "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://manhattancb1.cityofnewyork.us/event/december-2026-cb-1s-monthly-board-meeting/",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-17",
+     "start": "18:00",
+     "end": "21:00",
+     "location": "Manhattan CB1 Office, Conference Room",
+     "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://manhattancb1.cityofnewyork.us/event/transportation-street-activity-permits-committee-12/",
+     "body": "transportation",
+     "month": "2027-01",
+     "date": "2027-01-06",
+     "start": "18:00",
+     "end": "21:00",
+     "location": "Manhattan CB1 Office, Conference Room",
+     "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://manhattancb1.cityofnewyork.us/event/world-trade-center-battery-park-city-committee/",
+     "body": "battery",
+     "month": "2027-01",
+     "date": "2027-01-07",
+     "start": "18:00",
+     "end": "21:00",
+     "location": "Manhattan CB1 Office, Conference Room",
+     "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://manhattancb1.cityofnewyork.us/event/land-use-zoning-economic-development-committee-17/",
+     "body": "land",
+     "month": "2027-01",
+     "date": "2027-01-11",
+     "start": "18:00",
+     "end": "21:00",
+     "location": "Manhattan CB1 Office, Conference Room",
+     "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://manhattancb1.cityofnewyork.us/event/education-culture-committee/",
+     "body": "education",
+     "month": "2027-01",
+     "date": "2027-01-12",
+     "start": "18:00",
+     "end": "21:00",
+     "location": "Manhattan CB1 Office, Conference Room",
+     "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://manhattancb1.cityofnewyork.us/event/licensing-permits-committee-17/",
+     "body": "licensing",
+     "month": "2027-01",
+     "date": "2027-01-13",
+     "start": "18:00",
+     "end": "21:00",
+     "location": "Manhattan CB1 Office, Conference Room",
+     "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://manhattancb1.cityofnewyork.us/event/landmarks-preservation-committee-17/",
+     "body": "landmarks",
+     "month": "2027-01",
+     "date": "2027-01-14",
+     "start": "18:00",
+     "end": "21:00",
+     "location": "Manhattan CB1 Office, Conference Room",
+     "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://manhattancb1.cityofnewyork.us/event/parks-plazas-open-space-committee/",
+     "body": "parks",
+     "month": "2027-01",
+     "date": "2027-01-19",
+     "start": "18:00",
+     "end": "21:00",
+     "location": "Manhattan CB1 Office, Conference Room",
+     "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://manhattancb1.cityofnewyork.us/event/quality-of-life-health-housing-human-services-committee-16/",
+     "body": "quality",
+     "month": "2027-01",
+     "date": "2027-01-20",
+     "start": "18:00",
+     "end": "21:00",
+     "location": "Manhattan CB1 Office, Conference Room",
+     "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://manhattancb1.cityofnewyork.us/event/executive-committee-17/",
+     "body": "executive",
+     "month": "2027-01",
+     "date": "2027-01-21",
+     "start": "18:00",
+     "end": "21:00",
+     "location": "Manhattan CB1 Office, Conference Room",
+     "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://manhattancb1.cityofnewyork.us/event/environmental-protection-climate-resiliency-committee/",
+     "body": "environment",
+     "month": "2027-01",
+     "date": "2027-01-25",
+     "start": "18:00",
+     "end": "21:00",
+     "location": "Manhattan CB1 Office, Conference Room",
+     "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://manhattancb1.cityofnewyork.us/event/january-2027-cb-1s-monthly-board-meeting/",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-26",
+     "start": "18:00",
+     "end": "21:00",
+     "location": "Manhattan CB1 Office, Conference Room",
+     "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "manhattan-1-transportation-2026-12-1",
+   "body": "transportation",
+   "title": "Transportation \u0026 Street Activity Permits Committee",
+   "date": "2026-12-02",
+   "start": "18:00",
+   "end": "21:00",
+   "location": "Manhattan CB1 Office, Conference Room",
+   "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+   "status": "confirmed",
+   "sources": [
+    "https://manhattancb1.cityofnewyork.us/event/transportation-street-activity-permits-committee-16/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-1-battery-2026-12-1",
+   "body": "battery",
+   "title": "World Trade Center \u0026 Battery Park City Committee",
+   "date": "2026-12-03",
+   "start": "18:00",
+   "end": "21:00",
+   "location": "Manhattan CB1 Office, Conference Room",
+   "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+   "status": "confirmed",
+   "sources": [
+    "https://manhattancb1.cityofnewyork.us/event/battery-park-city-committee-15/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-1-environment-2026-12-1",
+   "body": "environment",
+   "title": "Environmental Protection \u0026 Climate Resiliency Committee",
+   "date": "2026-12-07",
+   "start": "18:00",
+   "end": "21:00",
+   "location": "Manhattan CB1 Office, Conference Room",
+   "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+   "status": "cancelled",
+   "sources": [
+    "https://manhattancb1.cityofnewyork.us/event/environmental-protection-committee-16/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-1-education-2026-12-1",
+   "body": "education",
+   "title": "Education \u0026 Culture Committee",
+   "date": "2026-12-08",
+   "start": "18:00",
+   "end": "21:00",
+   "location": "Manhattan CB1 Office, Conference Room",
+   "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+   "status": "confirmed",
+   "sources": [
+    "https://manhattancb1.cityofnewyork.us/event/youth-education-committee-13/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-1-licensing-2026-12-1",
+   "body": "licensing",
+   "title": "Licensing \u0026 Permits Committee",
+   "date": "2026-12-09",
+   "start": "18:00",
+   "end": "21:00",
+   "location": "Manhattan CB1 Office, Conference Room",
+   "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+   "status": "confirmed",
+   "sources": [
+    "https://manhattancb1.cityofnewyork.us/event/licensing-permits-committee-16/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-1-landmarks-2026-12-1",
+   "body": "landmarks",
+   "title": "Landmarks \u0026 Preservation Committee",
+   "date": "2026-12-10",
+   "start": "18:00",
+   "end": "21:00",
+   "location": "Manhattan CB1 Office, Conference Room",
+   "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+   "status": "cancelled",
+   "sources": [
+    "https://manhattancb1.cityofnewyork.us/event/landmarks-preservation-committee-16/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-1-land-2026-12-1",
+   "body": "land",
+   "title": "Land Use, Zoning \u0026 Economic Development Committee",
+   "date": "2026-12-14",
+   "start": "18:00",
+   "end": "21:00",
+   "location": "Manhattan CB1 Office, Conference Room",
+   "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+   "status": "cancelled",
+   "sources": [
+    "https://manhattancb1.cityofnewyork.us/event/land-use-zoning-economic-development-committee-16/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-1-parks-2026-12-1",
+   "body": "parks",
+   "title": "Parks, Plazas \u0026 Open Space Committee",
+   "date": "2026-12-15",
+   "start": "18:00",
+   "end": "21:00",
+   "location": "Manhattan CB1 Office, Conference Room",
+   "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+   "status": "confirmed",
+   "sources": [
+    "https://manhattancb1.cityofnewyork.us/event/waterfront-parks-cultural-committee-16/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-1-quality-2026-12-1",
+   "body": "quality",
+   "title": "Quality of Life, Health, Housing \u0026 Human Services Committee",
+   "date": "2026-12-16",
+   "start": "17:30",
+   "end": "18:30",
+   "location": "Manhattan CB1 Office, Conference Room",
+   "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+   "status": "cancelled",
+   "sources": [
+    "https://manhattancb1.cityofnewyork.us/event/quality-of-life-health-housing-human-services-committee-15/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-1-executive-2026-12-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2026-12-16",
+   "start": "18:00",
+   "end": "21:00",
+   "location": "Manhattan CB1 Office, Conference Room",
+   "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+   "status": "confirmed",
+   "sources": [
+    "https://manhattancb1.cityofnewyork.us/event/executive-committee-16/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-1-board-2026-12-1",
+   "body": "board",
+   "title": "Monthly Board Meeting",
+   "date": "2026-12-17",
+   "start": "18:00",
+   "end": "21:00",
+   "location": "Manhattan CB1 Office, Conference Room",
+   "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+   "status": "confirmed",
+   "sources": [
+    "https://manhattancb1.cityofnewyork.us/event/december-2026-cb-1s-monthly-board-meeting/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-1-transportation-2027-01-1",
+   "body": "transportation",
+   "title": "Transportation \u0026 Street Activity Permits Committee",
+   "date": "2027-01-06",
+   "start": "18:00",
+   "end": "21:00",
+   "location": "Manhattan CB1 Office, Conference Room",
+   "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+   "status": "confirmed",
+   "sources": [
+    "https://manhattancb1.cityofnewyork.us/event/transportation-street-activity-permits-committee-12/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-1-battery-2027-01-1",
+   "body": "battery",
+   "title": "World Trade Center \u0026 Battery Park City Committee",
+   "date": "2027-01-07",
+   "start": "18:00",
+   "end": "21:00",
+   "location": "Manhattan CB1 Office, Conference Room",
+   "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+   "status": "confirmed",
+   "sources": [
+    "https://manhattancb1.cityofnewyork.us/event/world-trade-center-battery-park-city-committee/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-1-land-2027-01-1",
+   "body": "land",
+   "title": "Land Use, Zoning \u0026 Economic Development Committee",
+   "date": "2027-01-11",
+   "start": "18:00",
+   "end": "21:00",
+   "location": "Manhattan CB1 Office, Conference Room",
+   "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+   "status": "confirmed",
+   "sources": [
+    "https://manhattancb1.cityofnewyork.us/event/land-use-zoning-economic-development-committee-17/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-1-education-2027-01-1",
+   "body": "education",
+   "title": "Education \u0026 Culture Committee",
+   "date": "2027-01-12",
+   "start": "18:00",
+   "end": "21:00",
+   "location": "Manhattan CB1 Office, Conference Room",
+   "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+   "status": "confirmed",
+   "sources": [
+    "https://manhattancb1.cityofnewyork.us/event/education-culture-committee/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-1-licensing-2027-01-1",
+   "body": "licensing",
+   "title": "Licensing \u0026 Permits Committee",
+   "date": "2027-01-13",
+   "start": "18:00",
+   "end": "21:00",
+   "location": "Manhattan CB1 Office, Conference Room",
+   "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+   "status": "confirmed",
+   "sources": [
+    "https://manhattancb1.cityofnewyork.us/event/licensing-permits-committee-17/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-1-landmarks-2027-01-1",
+   "body": "landmarks",
+   "title": "Landmarks \u0026 Preservation Committee",
+   "date": "2027-01-14",
+   "start": "18:00",
+   "end": "21:00",
+   "location": "Manhattan CB1 Office, Conference Room",
+   "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+   "status": "confirmed",
+   "sources": [
+    "https://manhattancb1.cityofnewyork.us/event/landmarks-preservation-committee-17/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-1-parks-2027-01-1",
+   "body": "parks",
+   "title": "Parks, Plazas \u0026 Open Space Committee",
+   "date": "2027-01-19",
+   "start": "18:00",
+   "end": "21:00",
+   "location": "Manhattan CB1 Office, Conference Room",
+   "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+   "status": "confirmed",
+   "sources": [
+    "https://manhattancb1.cityofnewyork.us/event/parks-plazas-open-space-committee/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-1-quality-2027-01-1",
+   "body": "quality",
+   "title": "Quality of Life, Health, Housing \u0026 Human Services Committee",
+   "date": "2027-01-20",
+   "start": "18:00",
+   "end": "21:00",
+   "location": "Manhattan CB1 Office, Conference Room",
+   "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+   "status": "confirmed",
+   "sources": [
+    "https://manhattancb1.cityofnewyork.us/event/quality-of-life-health-housing-human-services-committee-16/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-1-executive-2027-01-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2027-01-21",
+   "start": "18:00",
+   "end": "21:00",
+   "location": "Manhattan CB1 Office, Conference Room",
+   "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+   "status": "confirmed",
+   "sources": [
+    "https://manhattancb1.cityofnewyork.us/event/executive-committee-17/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-1-environment-2027-01-1",
+   "body": "environment",
+   "title": "Environmental Protection \u0026 Climate Resiliency Committee",
+   "date": "2027-01-25",
+   "start": "18:00",
+   "end": "21:00",
+   "location": "Manhattan CB1 Office, Conference Room",
+   "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+   "status": "confirmed",
+   "sources": [
+    "https://manhattancb1.cityofnewyork.us/event/environmental-protection-climate-resiliency-committee/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-1-board-2027-01-1",
+   "body": "board",
+   "title": "Monthly Board Meeting",
+   "date": "2027-01-26",
+   "start": "18:00",
+   "end": "21:00",
+   "location": "Manhattan CB1 Office, Conference Room",
+   "address": "1 Centre Street, Room 2202A North, New York, NY 10007",
+   "status": "confirmed",
+   "sources": [
+    "https://manhattancb1.cityofnewyork.us/event/january-2027-cb-1s-monthly-board-meeting/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  }
+ ]
+}

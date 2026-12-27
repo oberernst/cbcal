@@ -1,0 +1,258 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://cb14brooklyn.com/wp-json/tribe/events/v1/events?per_page=50\u0026start_date=first+day+of+this+month": {
+   "source": "events",
+   "seen": [
+    {
+     "source": "events",
+     "url": "https://cb14brooklyn.com/meeting/human-services-committee-meeting-december-2026/",
+     "body": "human",
+     "month": "2026-12",
+     "date": "2026-12-01",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Brooklyn CB14 District Office",
+     "address": "810 East 16th Street, Brooklyn, NY 11230",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cb14brooklyn.com/meeting/december-2026-board-meeting/",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-14",
+     "start": "19:00",
+     "end": "20:30",
+     "location": "East Midwood Jewish Center",
+     "address": "1625 Ocean Avenue, Brooklyn, NY 11230",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cb14brooklyn.com/meeting/transportation-committee-meeting-december-2026/",
+     "body": "transportation",
+     "month": "2026-12",
+     "date": "2026-12-17",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online via Webex",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cb14brooklyn.com/meeting/youth-services-education-and-libraries-committee-meeting-december-2026/",
+     "body": "youth",
+     "month": "2026-12",
+     "date": "2026-12-21",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online via Webex",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cb14brooklyn.com/meeting/housing-and-land-use-committee-meeting-january-2027/",
+     "body": "housing",
+     "month": "2027-01",
+     "date": "2027-01-07",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online via Webex",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cb14brooklyn.com/meeting/january-2027-board-meeting/",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-11",
+     "start": "18:45",
+     "end": "20:30",
+     "location": "East Midwood Jewish Center",
+     "address": "1625 Ocean Avenue, Brooklyn, NY 11230",
+     "note": "Posted as “January 2027 Board Meeting and Public Hearing on the Citywide Statement of Needs”",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cb14brooklyn.com/meeting/community-safety-committee-meeting-january-2027/",
+     "body": "safety",
+     "month": "2027-01",
+     "date": "2027-01-14",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Brooklyn CB14 District Office",
+     "address": "810 East 16th Street, Brooklyn, NY 11230",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cb14brooklyn.com/meeting/community-environment-cultural-affairs-and-economic-development-committee-meeting-january-2027/",
+     "body": "environment",
+     "month": "2027-01",
+     "date": "2027-01-20",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Brooklyn CB14 District Office",
+     "address": "810 East 16th Street, Brooklyn, NY 11230",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cb14brooklyn.com/meeting/youth-services-education-and-libraries-committee-meeting-january-2027/",
+     "body": "youth",
+     "month": "2027-01",
+     "date": "2027-01-26",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Online via Webex",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "brooklyn-14-human-2026-12-1",
+   "body": "human",
+   "title": "Human Services Committee",
+   "date": "2026-12-01",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Brooklyn CB14 District Office",
+   "address": "810 East 16th Street, Brooklyn, NY 11230",
+   "status": "confirmed",
+   "sources": [
+    "https://cb14brooklyn.com/meeting/human-services-committee-meeting-december-2026/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-14-board-2026-12-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2026-12-14",
+   "start": "19:00",
+   "end": "20:30",
+   "location": "East Midwood Jewish Center",
+   "address": "1625 Ocean Avenue, Brooklyn, NY 11230",
+   "status": "confirmed",
+   "sources": [
+    "https://cb14brooklyn.com/meeting/december-2026-board-meeting/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-14-transportation-2026-12-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2026-12-17",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online via Webex",
+   "status": "confirmed",
+   "sources": [
+    "https://cb14brooklyn.com/meeting/transportation-committee-meeting-december-2026/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-14-youth-2026-12-1",
+   "body": "youth",
+   "title": "Youth Services, Education \u0026 Libraries Committee",
+   "date": "2026-12-21",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online via Webex",
+   "status": "confirmed",
+   "sources": [
+    "https://cb14brooklyn.com/meeting/youth-services-education-and-libraries-committee-meeting-december-2026/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-14-housing-2027-01-1",
+   "body": "housing",
+   "title": "Housing \u0026 Land Use Committee",
+   "date": "2027-01-07",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online via Webex",
+   "status": "confirmed",
+   "sources": [
+    "https://cb14brooklyn.com/meeting/housing-and-land-use-committee-meeting-january-2027/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-14-board-2027-01-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-01-11",
+   "start": "18:45",
+   "end": "20:30",
+   "location": "East Midwood Jewish Center",
+   "address": "1625 Ocean Avenue, Brooklyn, NY 11230",
+   "note": "Posted as “January 2027 Board Meeting and Public Hearing on the Citywide Statement of Needs”",
+   "status": "confirmed",
+   "sources": [
+    "https://cb14brooklyn.com/meeting/january-2027-board-meeting/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-14-safety-2027-01-1",
+   "body": "safety",
+   "title": "Community Safety Committee",
+   "date": "2027-01-14",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Brooklyn CB14 District Office",
+   "address": "810 East 16th Street, Brooklyn, NY 11230",
+   "status": "confirmed",
+   "sources": [
+    "https://cb14brooklyn.com/meeting/community-safety-committee-meeting-january-2027/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-14-environment-2027-01-1",
+   "body": "environment",
+   "title": "Community Environment, Cultural Affairs \u0026 Economic Development Committee",
+   "date": "2027-01-20",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Brooklyn CB14 District Office",
+   "address": "810 East 16th Street, Brooklyn, NY 11230",
+   "status": "confirmed",
+   "sources": [
+    "https://cb14brooklyn.com/meeting/community-environment-cultural-affairs-and-economic-development-committee-meeting-january-2027/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-14-youth-2027-01-1",
+   "body": "youth",
+   "title": "Youth Services, Education \u0026 Libraries Committee",
+   "date": "2027-01-26",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Online via Webex",
+   "status": "confirmed",
+   "sources": [
+    "https://cb14brooklyn.com/meeting/youth-services-education-and-libraries-committee-meeting-january-2027/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  }
+ ]
+}

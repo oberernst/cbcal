@@ -1,0 +1,1058 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://cbmanhattan.cityofnewyork.us/cb10/wp-json/tribe/events/v1/events?per_page=50\u0026start_date=first+day+of+this+month": {
+   "source": "events",
+   "seen": [
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/general-board-meeting-12-3-2-2-2-8-2/",
+     "body": "general",
+     "month": "2026-12",
+     "date": "2026-12-02",
+     "start": "18:00",
+     "end": "20:30",
+     "location": "State Office Building, 2nd Floor",
+     "address": "163 West 125th Street, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-arts-and-culture-14-2-6-2-3-2/",
+     "body": "arts",
+     "month": "2026-12",
+     "date": "2026-12-07",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-transportation-landmarks-and-historic-preservation-15-5-2-2-2-3-2-2-2/",
+     "body": "transportation",
+     "month": "2026-12",
+     "date": "2026-12-08",
+     "start": "18:30",
+     "end": "21:00",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/parks-recreation-committee-3-3-3-2-5/",
+     "body": "parks",
+     "month": "2026-12",
+     "date": "2026-12-09",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-economic-development-technologies-and-communications-14-9-2/",
+     "body": "economic",
+     "month": "2026-12",
+     "date": "2026-12-10",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-health-and-human-services-10-2-2-2-2-2-5-5-2-2/",
+     "body": "health",
+     "month": "2026-12",
+     "date": "2026-12-14",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed",
+     "problem": "The board posted 6:30 AM to 8:30 PM, taken to mean 6:30 PM"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-education-youth-libraries-03-21-23-5-6/",
+     "body": "education",
+     "month": "2026-12",
+     "date": "2026-12-15",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-public-safety-18-2-5-2/",
+     "body": "safety",
+     "month": "2026-12",
+     "date": "2026-12-16",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/senior-task-force-3/",
+     "body": "senior",
+     "month": "2026-12",
+     "date": "2026-12-17",
+     "start": "10:00",
+     "end": "12:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-land-use-housing-2-3/",
+     "body": "land",
+     "month": "2026-12",
+     "date": "2026-12-17",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-executive-2023-02-28-5-3-2-2-4/",
+     "body": "executive",
+     "month": "2026-12",
+     "date": "2026-12-23",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-housing-17-6-2-3-4-2-2-7/",
+     "body": "government",
+     "month": "2026-12",
+     "date": "2026-12-28",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/general-board-meeting-12-3-2-2-2-3-2-6/2027-01-06/",
+     "body": "general",
+     "month": "2027-01",
+     "date": "2027-01-06",
+     "start": "18:00",
+     "end": "20:30",
+     "location": "State Office Building, 2nd Floor",
+     "address": "163 West 125th Street, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-health-and-human-services-10-2-2-2-2-2-5-5-2-3/",
+     "body": "health",
+     "month": "2027-01",
+     "date": "2027-01-07",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-arts-and-culture-14-2-6-2-3/2027-01-11/",
+     "body": "arts",
+     "month": "2027-01",
+     "date": "2027-01-11",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-transportation-landmarks-and-historic-preservation-15-5-2-2-2-3-2-2-2-2/2027-01-12/",
+     "body": "transportation",
+     "month": "2027-01",
+     "date": "2027-01-12",
+     "start": "18:30",
+     "end": "21:00",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/parks-recreation-committee-3-3-3-2/2027-01-13/",
+     "body": "parks",
+     "month": "2027-01",
+     "date": "2027-01-13",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-economic-development-technologies-and-communications-14-9/2027-01-14/",
+     "body": "economic",
+     "month": "2027-01",
+     "date": "2027-01-14",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-education-youth-libraries-03-21-23-5-5/2027-01-19/",
+     "body": "education",
+     "month": "2027-01",
+     "date": "2027-01-19",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-public-safety-18-2-5/2027-01-20/",
+     "body": "safety",
+     "month": "2027-01",
+     "date": "2027-01-20",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/senior-task-force-2/2027-01-21/",
+     "body": "senior",
+     "month": "2027-01",
+     "date": "2027-01-21",
+     "start": "10:00",
+     "end": "12:00",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-land-use-16-2-2-2-6/2027-01-21/",
+     "body": "land",
+     "month": "2027-01",
+     "date": "2027-01-21",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/nys-division-of-human-rights-housing-presentation/",
+     "body": "other",
+     "month": "2027-01",
+     "date": "2027-01-25",
+     "start": "13:00",
+     "end": "15:00",
+     "title": "NYS Division of Human Rights – Housing Presentation",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-government-budget-committee-3/2027-01-25/",
+     "body": "government",
+     "month": "2027-01",
+     "date": "2027-01-25",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-executive-2023-02-28-5-3-2-2/2027-01-27/",
+     "body": "executive",
+     "month": "2027-01",
+     "date": "2027-01-27",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/general-board-meeting-12-3-2-2-2-8/2027-02-03/",
+     "body": "general",
+     "month": "2027-02",
+     "date": "2027-02-03",
+     "start": "18:00",
+     "end": "20:30",
+     "location": "State Office Building, 2nd Floor",
+     "address": "163 West 125th Street, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-arts-and-culture-14-2-6-2-3/2027-02-08/",
+     "body": "arts",
+     "month": "2027-02",
+     "date": "2027-02-08",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-transportation-landmarks-and-historic-preservation-15-5-2-2-2-3-2-2-2-2/2027-02-09/",
+     "body": "transportation",
+     "month": "2027-02",
+     "date": "2027-02-09",
+     "start": "18:30",
+     "end": "21:00",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/parks-recreation-committee-3-3-3-2/2027-02-10/",
+     "body": "parks",
+     "month": "2027-02",
+     "date": "2027-02-10",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-economic-development-technologies-and-communications-14-9/2027-02-11/",
+     "body": "economic",
+     "month": "2027-02",
+     "date": "2027-02-11",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-health-and-human-services-10/2027-02-15/",
+     "body": "health",
+     "month": "2027-02",
+     "date": "2027-02-15",
+     "start": "08:00",
+     "end": "17:00",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed",
+     "problem": "The board posted 8:00 AM to 5:00 PM, long for a meeting"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-education-youth-libraries-03-21-23-5-5/2027-02-16/",
+     "body": "education",
+     "month": "2027-02",
+     "date": "2027-02-16",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-public-safety-18-2-5/2027-02-17/",
+     "body": "safety",
+     "month": "2027-02",
+     "date": "2027-02-17",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/senior-task-force-2/2027-02-18/",
+     "body": "senior",
+     "month": "2027-02",
+     "date": "2027-02-18",
+     "start": "10:00",
+     "end": "12:00",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-land-use-16-2-2-2-6/2027-02-18/",
+     "body": "land",
+     "month": "2027-02",
+     "date": "2027-02-18",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-government-budget-committee/2027-02-22/",
+     "body": "government",
+     "month": "2027-02",
+     "date": "2027-02-22",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-executive-2023-02-28-5-3-2-2/2027-02-24/",
+     "body": "executive",
+     "month": "2027-02",
+     "date": "2027-02-24",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB10 Office",
+     "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "manhattan-10-general-2026-12-1",
+   "body": "general",
+   "title": "General Board Meeting",
+   "date": "2026-12-02",
+   "start": "18:00",
+   "end": "20:30",
+   "location": "State Office Building, 2nd Floor",
+   "address": "163 West 125th Street, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/general-board-meeting-12-3-2-2-2-8-2/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-arts-2026-12-1",
+   "body": "arts",
+   "title": "Arts \u0026 Culture Committee",
+   "date": "2026-12-07",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-arts-and-culture-14-2-6-2-3-2/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-transportation-2026-12-1",
+   "body": "transportation",
+   "title": "Transportation, Landmarks \u0026 Historic Preservation Committee",
+   "date": "2026-12-08",
+   "start": "18:30",
+   "end": "21:00",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-transportation-landmarks-and-historic-preservation-15-5-2-2-2-3-2-2-2/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-parks-2026-12-1",
+   "body": "parks",
+   "title": "Parks \u0026 Recreation Committee",
+   "date": "2026-12-09",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/parks-recreation-committee-3-3-3-2-5/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-economic-2026-12-1",
+   "body": "economic",
+   "title": "Economic Development, Technologies \u0026 Communications Committee",
+   "date": "2026-12-10",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-economic-development-technologies-and-communications-14-9-2/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-health-2026-12-1",
+   "body": "health",
+   "title": "Health \u0026 Human Services Committee",
+   "date": "2026-12-14",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "problems": [
+    "The board posted 6:30 AM to 8:30 PM, taken to mean 6:30 PM"
+   ],
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-health-and-human-services-10-2-2-2-2-2-5-5-2-2/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-education-2026-12-1",
+   "body": "education",
+   "title": "Education, Youth \u0026 Libraries Committee",
+   "date": "2026-12-15",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-education-youth-libraries-03-21-23-5-6/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-safety-2026-12-1",
+   "body": "safety",
+   "title": "Public Safety Committee",
+   "date": "2026-12-16",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-public-safety-18-2-5-2/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-senior-2026-12-1",
+   "body": "senior",
+   "title": "Senior Task Force",
+   "date": "2026-12-17",
+   "start": "10:00",
+   "end": "12:00",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a place, so this is its usual one"
+   ],
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/senior-task-force-3/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-land-2026-12-1",
+   "body": "land",
+   "title": "Land Use \u0026 Housing Committee",
+   "date": "2026-12-17",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-land-use-housing-2-3/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-executive-2026-12-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2026-12-23",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-executive-2023-02-28-5-3-2-2-4/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-government-2026-12-1",
+   "body": "government",
+   "title": "Government \u0026 Budget Committee",
+   "date": "2026-12-28",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-housing-17-6-2-3-4-2-2-7/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-general-2027-01-1",
+   "body": "general",
+   "title": "General Board Meeting",
+   "date": "2027-01-06",
+   "start": "18:00",
+   "end": "20:30",
+   "location": "State Office Building, 2nd Floor",
+   "address": "163 West 125th Street, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/general-board-meeting-12-3-2-2-2-3-2-6/2027-01-06/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-health-2027-01-1",
+   "body": "health",
+   "title": "Health \u0026 Human Services Committee",
+   "date": "2027-01-07",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-health-and-human-services-10-2-2-2-2-2-5-5-2-3/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-arts-2027-01-1",
+   "body": "arts",
+   "title": "Arts \u0026 Culture Committee",
+   "date": "2027-01-11",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-arts-and-culture-14-2-6-2-3/2027-01-11/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-transportation-2027-01-1",
+   "body": "transportation",
+   "title": "Transportation, Landmarks \u0026 Historic Preservation Committee",
+   "date": "2027-01-12",
+   "start": "18:30",
+   "end": "21:00",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-transportation-landmarks-and-historic-preservation-15-5-2-2-2-3-2-2-2-2/2027-01-12/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-parks-2027-01-1",
+   "body": "parks",
+   "title": "Parks \u0026 Recreation Committee",
+   "date": "2027-01-13",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/parks-recreation-committee-3-3-3-2/2027-01-13/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-economic-2027-01-1",
+   "body": "economic",
+   "title": "Economic Development, Technologies \u0026 Communications Committee",
+   "date": "2027-01-14",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-economic-development-technologies-and-communications-14-9/2027-01-14/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-education-2027-01-1",
+   "body": "education",
+   "title": "Education, Youth \u0026 Libraries Committee",
+   "date": "2027-01-19",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-education-youth-libraries-03-21-23-5-5/2027-01-19/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-safety-2027-01-1",
+   "body": "safety",
+   "title": "Public Safety Committee",
+   "date": "2027-01-20",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-public-safety-18-2-5/2027-01-20/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-senior-2027-01-1",
+   "body": "senior",
+   "title": "Senior Task Force",
+   "date": "2027-01-21",
+   "start": "10:00",
+   "end": "12:00",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/senior-task-force-2/2027-01-21/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-land-2027-01-1",
+   "body": "land",
+   "title": "Land Use \u0026 Housing Committee",
+   "date": "2027-01-21",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-land-use-16-2-2-2-6/2027-01-21/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-other-2027-01-1",
+   "body": "other",
+   "title": "NYS Division of Human Rights – Housing Presentation",
+   "date": "2027-01-25",
+   "start": "13:00",
+   "end": "15:00",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/nys-division-of-human-rights-housing-presentation/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-government-2027-01-1",
+   "body": "government",
+   "title": "Government \u0026 Budget Committee",
+   "date": "2027-01-25",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-government-budget-committee-3/2027-01-25/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-executive-2027-01-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2027-01-27",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-executive-2023-02-28-5-3-2-2/2027-01-27/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-general-2027-02-1",
+   "body": "general",
+   "title": "General Board Meeting",
+   "date": "2027-02-03",
+   "start": "18:00",
+   "end": "20:30",
+   "location": "State Office Building, 2nd Floor",
+   "address": "163 West 125th Street, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/general-board-meeting-12-3-2-2-2-8/2027-02-03/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-arts-2027-02-1",
+   "body": "arts",
+   "title": "Arts \u0026 Culture Committee",
+   "date": "2027-02-08",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-arts-and-culture-14-2-6-2-3/2027-02-08/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-transportation-2027-02-1",
+   "body": "transportation",
+   "title": "Transportation, Landmarks \u0026 Historic Preservation Committee",
+   "date": "2027-02-09",
+   "start": "18:30",
+   "end": "21:00",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-transportation-landmarks-and-historic-preservation-15-5-2-2-2-3-2-2-2-2/2027-02-09/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-parks-2027-02-1",
+   "body": "parks",
+   "title": "Parks \u0026 Recreation Committee",
+   "date": "2027-02-10",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/parks-recreation-committee-3-3-3-2/2027-02-10/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-economic-2027-02-1",
+   "body": "economic",
+   "title": "Economic Development, Technologies \u0026 Communications Committee",
+   "date": "2027-02-11",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-economic-development-technologies-and-communications-14-9/2027-02-11/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-health-2027-02-1",
+   "body": "health",
+   "title": "Health \u0026 Human Services Committee",
+   "date": "2027-02-15",
+   "start": "08:00",
+   "end": "17:00",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "problems": [
+    "The board posted 8:00 AM to 5:00 PM, long for a meeting"
+   ],
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-health-and-human-services-10/2027-02-15/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-education-2027-02-1",
+   "body": "education",
+   "title": "Education, Youth \u0026 Libraries Committee",
+   "date": "2027-02-16",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-education-youth-libraries-03-21-23-5-5/2027-02-16/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-safety-2027-02-1",
+   "body": "safety",
+   "title": "Public Safety Committee",
+   "date": "2027-02-17",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-public-safety-18-2-5/2027-02-17/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-senior-2027-02-1",
+   "body": "senior",
+   "title": "Senior Task Force",
+   "date": "2027-02-18",
+   "start": "10:00",
+   "end": "12:00",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/senior-task-force-2/2027-02-18/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-land-2027-02-1",
+   "body": "land",
+   "title": "Land Use \u0026 Housing Committee",
+   "date": "2027-02-18",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-land-use-16-2-2-2-6/2027-02-18/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-government-2027-02-1",
+   "body": "government",
+   "title": "Government \u0026 Budget Committee",
+   "date": "2027-02-22",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-government-budget-committee/2027-02-22/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-10-executive-2027-02-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2027-02-24",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB10 Office",
+   "address": "215 West 125th Street, 4th Floor, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-executive-2023-02-28-5-3-2-2/2027-02-24/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  }
+ ]
+}

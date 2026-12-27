@@ -1,0 +1,264 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://cbbrooklyn.cityofnewyork.us/cb10/wp-json/tribe/events/v1/events?per_page=50\u0026start_date=first+day+of+this+month": {
+   "source": "events",
+   "seen": [
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb10/event/zoning-and-land-use-committee-20/",
+     "body": "zoning",
+     "month": "2026-12",
+     "date": "2026-12-03",
+     "start": "19:00",
+     "end": "21:30",
+     "location": "Brooklyn CB10 District Office, limited room, or by Zoom",
+     "address": "8119 5th Avenue, Brooklyn, NY 11209",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb10/event/police-and-public-safety-committee-26/",
+     "body": "safety",
+     "month": "2026-12",
+     "date": "2026-12-08",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "Brooklyn CB10 District Office",
+     "address": "8119 5th Avenue, Brooklyn, NY 11209",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb10/event/older-adult-issues-housing-health-and-welfare-committee-9/",
+     "body": "older",
+     "month": "2026-12",
+     "date": "2026-12-10",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "Brooklyn CB10 District Office",
+     "address": "8119 5th Avenue, Brooklyn, NY 11209",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb10/event/monthly-board-meeting-14/",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-21",
+     "start": "19:00",
+     "end": "21:30",
+     "location": "Norwegian Christian Home",
+     "address": "1250 67th Street, Brooklyn, NY 11219",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb10/event/monthly-board-meeting-15/",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-19",
+     "start": "19:00",
+     "end": "21:30",
+     "location": "Dyker Beach Golf Course",
+     "address": "1030 86th Street, Brooklyn, NY 11228",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb10/event/monthly-board-meeting-16/",
+     "body": "board",
+     "month": "2027-02",
+     "date": "2027-02-16",
+     "start": "19:00",
+     "end": "21:30",
+     "location": "Bay Ridge Center",
+     "address": "15 Bay Ridge Avenue, Brooklyn, NY 11220",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb10/event/monthly-board-meeting-17/",
+     "body": "board",
+     "month": "2027-04",
+     "date": "2027-04-19",
+     "start": "19:00",
+     "end": "21:30",
+     "location": "Fort Hamilton Senior Center",
+     "address": "9941 Fort Hamilton Parkway, Brooklyn, NY 11209",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb10/event/monthly-board-meeting-18/",
+     "body": "board",
+     "month": "2027-05",
+     "date": "2027-05-18",
+     "start": "19:00",
+     "end": "21:30",
+     "location": "Bay Ridge Center",
+     "address": "15 Bay Ridge Avenue, Brooklyn, NY 11220",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb10/event/monthly-board-meeting-19/",
+     "body": "board",
+     "month": "2027-06",
+     "date": "2027-06-21",
+     "start": "19:00",
+     "end": "21:30",
+     "location": "Knights of Columbus",
+     "address": "1305 86th Street, Brooklyn, NY 11228",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "brooklyn-10-zoning-2026-12-1",
+   "body": "zoning",
+   "title": "Zoning \u0026 Land Use Committee",
+   "date": "2026-12-03",
+   "start": "19:00",
+   "end": "21:30",
+   "location": "Brooklyn CB10 District Office, limited room, or by Zoom",
+   "address": "8119 5th Avenue, Brooklyn, NY 11209",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb10/event/zoning-and-land-use-committee-20/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-10-safety-2026-12-1",
+   "body": "safety",
+   "title": "Police \u0026 Public Safety Committee",
+   "date": "2026-12-08",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "Brooklyn CB10 District Office",
+   "address": "8119 5th Avenue, Brooklyn, NY 11209",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb10/event/police-and-public-safety-committee-26/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-10-older-2026-12-1",
+   "body": "older",
+   "title": "Older Adult Issues, Housing, Health \u0026 Welfare Committee",
+   "date": "2026-12-10",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "Brooklyn CB10 District Office",
+   "address": "8119 5th Avenue, Brooklyn, NY 11209",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb10/event/older-adult-issues-housing-health-and-welfare-committee-9/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-10-board-2026-12-1",
+   "body": "board",
+   "title": "Monthly Board Meeting",
+   "date": "2026-12-21",
+   "start": "19:00",
+   "end": "21:30",
+   "location": "Norwegian Christian Home",
+   "address": "1250 67th Street, Brooklyn, NY 11219",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb10/event/monthly-board-meeting-14/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-10-board-2027-01-1",
+   "body": "board",
+   "title": "Monthly Board Meeting",
+   "date": "2027-01-19",
+   "start": "19:00",
+   "end": "21:30",
+   "location": "Dyker Beach Golf Course",
+   "address": "1030 86th Street, Brooklyn, NY 11228",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb10/event/monthly-board-meeting-15/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-10-board-2027-02-1",
+   "body": "board",
+   "title": "Monthly Board Meeting",
+   "date": "2027-02-16",
+   "start": "19:00",
+   "end": "21:30",
+   "location": "Bay Ridge Center",
+   "address": "15 Bay Ridge Avenue, Brooklyn, NY 11220",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb10/event/monthly-board-meeting-16/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-10-board-2027-04-1",
+   "body": "board",
+   "title": "Monthly Board Meeting",
+   "date": "2027-04-19",
+   "start": "19:00",
+   "end": "21:30",
+   "location": "Fort Hamilton Senior Center",
+   "address": "9941 Fort Hamilton Parkway, Brooklyn, NY 11209",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb10/event/monthly-board-meeting-17/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-10-board-2027-05-1",
+   "body": "board",
+   "title": "Monthly Board Meeting",
+   "date": "2027-05-18",
+   "start": "19:00",
+   "end": "21:30",
+   "location": "Bay Ridge Center",
+   "address": "15 Bay Ridge Avenue, Brooklyn, NY 11220",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb10/event/monthly-board-meeting-18/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-10-board-2027-06-1",
+   "body": "board",
+   "title": "Monthly Board Meeting",
+   "date": "2027-06-21",
+   "start": "19:00",
+   "end": "21:30",
+   "location": "Knights of Columbus",
+   "address": "1305 86th Street, Brooklyn, NY 11228",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb10/event/monthly-board-meeting-19/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  }
+ ]
+}

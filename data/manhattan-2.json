@@ -1,0 +1,610 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://cbmanhattan.cityofnewyork.us/cb2/wp-json/tribe/events/v1/events?per_page=50\u0026start_date=first+day+of+this+month": {
+   "source": "events",
+   "seen": [
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/event/sla-licensing-1-donna-raftery-chair-in-person-only-22/",
+     "body": "sla",
+     "month": "2026-12",
+     "date": "2026-12-01",
+     "start": "18:30",
+     "end": "23:30",
+     "location": "Northwell Greenwich Village Hospital, 6th Floor Conference Room",
+     "address": "200 West 13th Street, New York, NY 10011",
+     "note": "Posted as “SLA LICENSING-1 – Donna Raftery, Chair — IN PERSON ONLY”",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/event/sla-licensing-2-donna-raftery-chair-in-person-only-22/",
+     "body": "sla",
+     "month": "2026-12",
+     "date": "2026-12-03",
+     "start": "18:30",
+     "end": "23:30",
+     "location": "Northwell Greenwich Village Hospital, 6th Floor Conference Room",
+     "address": "200 West 13th Street, New York, NY 10011",
+     "note": "Posted as “SLA LICENSING-2 — Donna Raftery, Chair – IN PERSON ONLY”",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/event/street-activities-erika-olson-vice-chair-22/",
+     "body": "street",
+     "month": "2026-12",
+     "date": "2026-12-07",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "Manhattan CB2 Conference Room",
+     "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+     "status": "cancelled"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/event/outdoor-dining-working-group-valerie-de-la-rosa-chair-stella-fitzgerald-vice-chair-32/",
+     "body": "outdoor",
+     "month": "2026-12",
+     "date": "2026-12-08",
+     "start": "17:30",
+     "end": "21:30",
+     "location": "Manhattan CB2 Conference Room",
+     "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/event/education-human-services-antony-wong-chair-2/",
+     "body": "education",
+     "month": "2026-12",
+     "date": "2026-12-08",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB2 Conference Room",
+     "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/event/land-use-katy-bordonaro-vice-chair-11/",
+     "body": "land",
+     "month": "2026-12",
+     "date": "2026-12-09",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "Manhattan CB2 Conference Room",
+     "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/event/landmarks/",
+     "body": "landmarks",
+     "month": "2026-12",
+     "date": "2026-12-10",
+     "start": "17:30",
+     "end": "21:30",
+     "location": "Manhattan CB2 Conference Room",
+     "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/event/cannabis-licensing-mar-fitzgerald-chair-patricia-laraia-vice-chair-in-person-only-9/",
+     "body": "cannabis",
+     "month": "2026-12",
+     "date": "2026-12-14",
+     "start": "18:30",
+     "end": "21:00",
+     "location": "Manhattan CB2 Conference Room",
+     "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+     "note": "Posted as “CANNABIS LICENSING CANCELLED- Mar Fitzgerald, Chair; Patricia Laraia, Vice Chair — IN PERSON ONLY”",
+     "status": "cancelled"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/event/executive-valerie-de-la-rosa-chair-18/",
+     "body": "executive",
+     "month": "2026-12",
+     "date": "2026-12-15",
+     "start": "18:30",
+     "end": "21:00",
+     "location": "Manhattan CB2 Conference Room",
+     "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/event/full-board-valerie-de-la-rosa-chair-14/",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-17",
+     "start": "18:30",
+     "end": "22:30",
+     "location": "Gould Welcome Center",
+     "address": "50 West 4th Street, New York, NY 10012",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/event/street-activities-erika-olson-vice-chair-23/",
+     "body": "street",
+     "month": "2027-01",
+     "date": "2027-01-04",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "Manhattan CB2 Conference Room",
+     "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/event/sla-licensing-1-donna-raftery-chair-in-person-only-23/",
+     "body": "sla",
+     "month": "2027-01",
+     "date": "2027-01-05",
+     "start": "18:30",
+     "end": "23:30",
+     "location": "Northwell Greenwich Village Hospital, 6th Floor Conference Room",
+     "address": "200 West 13th Street, New York, NY 10011",
+     "note": "Posted as “SLA LICENSING-1 – Donna Raftery, Chair – IN PERSON ONLY”",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/event/parks-susanna-aaron-vice-chair-24/",
+     "body": "parks",
+     "month": "2027-01",
+     "date": "2027-01-06",
+     "start": "18:00",
+     "end": "19:00",
+     "location": "Manhattan CB2 Conference Room",
+     "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/event/land-use-eugene-yoo-chair-and-katy-bordonaro-vice-chair/",
+     "body": "land",
+     "month": "2027-01",
+     "date": "2027-01-06",
+     "start": "19:00",
+     "end": "21:00",
+     "location": "Manhattan CB2 Conference Room",
+     "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/event/sla-licensing-2-donna-raftery-chair-in-person-only-23/",
+     "body": "sla",
+     "month": "2027-01",
+     "date": "2027-01-07",
+     "start": "18:30",
+     "end": "23:30",
+     "location": "Northwell Greenwich Village Hospital, 6th Floor Conference Room",
+     "address": "200 West 13th Street, New York, NY 10011",
+     "note": "Posted as “SLA LICENSING-2 – Donna Raftery, Chair – IN PERSON ONLY”",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/event/cannabis-licensing-mar-fitzgerald-chair-patricia-laraia-vice-chair-27/",
+     "body": "cannabis",
+     "month": "2027-01",
+     "date": "2027-01-11",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "Manhattan CB2 Conference Room",
+     "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/event/traffic-janet-liff-vice-chair-11/",
+     "body": "traffic",
+     "month": "2027-01",
+     "date": "2027-01-12",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "Manhattan CB2 Conference Room",
+     "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/event/land-use-katy-bordonaro-vice-chair-12/",
+     "body": "land",
+     "month": "2027-01",
+     "date": "2027-01-13",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "75 Morton Street School, Cafeteria",
+     "address": "75 Morton Street, New York, NY 10014",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/event/landmarks-chenault-spence-chair-susan-gammie-vice-chair-35/",
+     "body": "landmarks",
+     "month": "2027-01",
+     "date": "2027-01-14",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "Manhattan CB2 Conference Room",
+     "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/event/32854/",
+     "body": "executive",
+     "month": "2027-01",
+     "date": "2027-01-19",
+     "start": "18:30",
+     "end": "21:30",
+     "location": "Manhattan CB2 Conference Room",
+     "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/event/full-board-valerie-de-la-rosa-chair-15/",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-21",
+     "start": "18:30",
+     "end": "22:30",
+     "location": "Gould Welcome Center",
+     "address": "50 West 4th Street, New York, NY 10012",
+     "status": "confirmed"
+    }
+   ]
+  }
+ },
+ "meetings": [
+  {
+   "id": "manhattan-2-sla-2026-12-1",
+   "body": "sla",
+   "title": "SLA Licensing Committee",
+   "date": "2026-12-01",
+   "start": "18:30",
+   "end": "23:30",
+   "location": "Northwell Greenwich Village Hospital, 6th Floor Conference Room",
+   "address": "200 West 13th Street, New York, NY 10011",
+   "note": "Posted as “SLA LICENSING-1 – Donna Raftery, Chair — IN PERSON ONLY”",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb2/event/sla-licensing-1-donna-raftery-chair-in-person-only-22/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-2-sla-2026-12-2",
+   "body": "sla",
+   "title": "SLA Licensing Committee",
+   "date": "2026-12-03",
+   "start": "18:30",
+   "end": "23:30",
+   "location": "Northwell Greenwich Village Hospital, 6th Floor Conference Room",
+   "address": "200 West 13th Street, New York, NY 10011",
+   "note": "Posted as “SLA LICENSING-2 — Donna Raftery, Chair – IN PERSON ONLY”",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb2/event/sla-licensing-2-donna-raftery-chair-in-person-only-22/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-2-street-2026-12-1",
+   "body": "street",
+   "title": "Street Activities \u0026 Resiliency Committee",
+   "date": "2026-12-07",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "Manhattan CB2 Conference Room",
+   "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+   "status": "cancelled",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb2/event/street-activities-erika-olson-vice-chair-22/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-2-outdoor-2026-12-1",
+   "body": "outdoor",
+   "title": "Outdoor Dining Working Group",
+   "date": "2026-12-08",
+   "start": "17:30",
+   "end": "21:30",
+   "location": "Manhattan CB2 Conference Room",
+   "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb2/event/outdoor-dining-working-group-valerie-de-la-rosa-chair-stella-fitzgerald-vice-chair-32/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-2-education-2026-12-1",
+   "body": "education",
+   "title": "Education \u0026 Human Services Committee",
+   "date": "2026-12-08",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB2 Conference Room",
+   "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb2/event/education-human-services-antony-wong-chair-2/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-2-land-2026-12-1",
+   "body": "land",
+   "title": "Land Use \u0026 Housing Committee",
+   "date": "2026-12-09",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "Manhattan CB2 Conference Room",
+   "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb2/event/land-use-katy-bordonaro-vice-chair-11/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-2-landmarks-2026-12-1",
+   "body": "landmarks",
+   "title": "Landmarks Committee",
+   "date": "2026-12-10",
+   "start": "17:30",
+   "end": "21:30",
+   "location": "Manhattan CB2 Conference Room",
+   "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb2/event/landmarks/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-2-cannabis-2026-12-1",
+   "body": "cannabis",
+   "title": "Cannabis Licensing Committee",
+   "date": "2026-12-14",
+   "start": "18:30",
+   "end": "21:00",
+   "location": "Manhattan CB2 Conference Room",
+   "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+   "note": "Posted as “CANNABIS LICENSING CANCELLED- Mar Fitzgerald, Chair; Patricia Laraia, Vice Chair — IN PERSON ONLY”",
+   "status": "cancelled",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb2/event/cannabis-licensing-mar-fitzgerald-chair-patricia-laraia-vice-chair-in-person-only-9/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-2-executive-2026-12-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2026-12-15",
+   "start": "18:30",
+   "end": "21:00",
+   "location": "Manhattan CB2 Conference Room",
+   "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb2/event/executive-valerie-de-la-rosa-chair-18/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-2-board-2026-12-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2026-12-17",
+   "start": "18:30",
+   "end": "22:30",
+   "location": "Gould Welcome Center",
+   "address": "50 West 4th Street, New York, NY 10012",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb2/event/full-board-valerie-de-la-rosa-chair-14/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-2-street-2027-01-1",
+   "body": "street",
+   "title": "Street Activities \u0026 Resiliency Committee",
+   "date": "2027-01-04",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "Manhattan CB2 Conference Room",
+   "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb2/event/street-activities-erika-olson-vice-chair-23/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-2-sla-2027-01-1",
+   "body": "sla",
+   "title": "SLA Licensing Committee",
+   "date": "2027-01-05",
+   "start": "18:30",
+   "end": "23:30",
+   "location": "Northwell Greenwich Village Hospital, 6th Floor Conference Room",
+   "address": "200 West 13th Street, New York, NY 10011",
+   "note": "Posted as “SLA LICENSING-1 – Donna Raftery, Chair – IN PERSON ONLY”",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb2/event/sla-licensing-1-donna-raftery-chair-in-person-only-23/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-2-parks-2027-01-1",
+   "body": "parks",
+   "title": "Parks \u0026 Waterfront Committee",
+   "date": "2027-01-06",
+   "start": "18:00",
+   "end": "19:00",
+   "location": "Manhattan CB2 Conference Room",
+   "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb2/event/parks-susanna-aaron-vice-chair-24/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-2-land-2027-01-1",
+   "body": "land",
+   "title": "Land Use \u0026 Housing Committee",
+   "date": "2027-01-06",
+   "start": "19:00",
+   "end": "21:00",
+   "location": "Manhattan CB2 Conference Room",
+   "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb2/event/land-use-eugene-yoo-chair-and-katy-bordonaro-vice-chair/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-2-sla-2027-01-2",
+   "body": "sla",
+   "title": "SLA Licensing Committee",
+   "date": "2027-01-07",
+   "start": "18:30",
+   "end": "23:30",
+   "location": "Northwell Greenwich Village Hospital, 6th Floor Conference Room",
+   "address": "200 West 13th Street, New York, NY 10011",
+   "note": "Posted as “SLA LICENSING-2 – Donna Raftery, Chair – IN PERSON ONLY”",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb2/event/sla-licensing-2-donna-raftery-chair-in-person-only-23/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-2-cannabis-2027-01-1",
+   "body": "cannabis",
+   "title": "Cannabis Licensing Committee",
+   "date": "2027-01-11",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "Manhattan CB2 Conference Room",
+   "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb2/event/cannabis-licensing-mar-fitzgerald-chair-patricia-laraia-vice-chair-27/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-2-traffic-2027-01-1",
+   "body": "traffic",
+   "title": "Traffic \u0026 Transportation Committee",
+   "date": "2027-01-12",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "Manhattan CB2 Conference Room",
+   "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb2/event/traffic-janet-liff-vice-chair-11/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-2-land-2027-01-2",
+   "body": "land",
+   "title": "Land Use \u0026 Housing Committee",
+   "date": "2027-01-13",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "75 Morton Street School, Cafeteria",
+   "address": "75 Morton Street, New York, NY 10014",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb2/event/land-use-katy-bordonaro-vice-chair-12/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-2-landmarks-2027-01-1",
+   "body": "landmarks",
+   "title": "Landmarks Committee",
+   "date": "2027-01-14",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "Manhattan CB2 Conference Room",
+   "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb2/event/landmarks-chenault-spence-chair-susan-gammie-vice-chair-35/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-2-executive-2027-01-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2027-01-19",
+   "start": "18:30",
+   "end": "21:30",
+   "location": "Manhattan CB2 Conference Room",
+   "address": "3 Washington Square Village, Suite 1A, New York, NY 10012",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb2/event/32854/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-2-board-2027-01-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-01-21",
+   "start": "18:30",
+   "end": "22:30",
+   "location": "Gould Welcome Center",
+   "address": "50 West 4th Street, New York, NY 10012",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb2/event/full-board-valerie-de-la-rosa-chair-15/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T03:24:03Z"
+  }
+ ]
+}
