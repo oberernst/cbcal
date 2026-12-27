@@ -16,11 +16,12 @@ func TestAPrintedPlaceIsGivenItsAddress(t *testing.T) {
 		"BronxCare- 1650 Grand Concourse Murray Cohen Auditorium":  {"BronxCare, Murray Cohen Auditorium", care},
 		"BronxCare- 1650 Grand Concourse, Murray Cohen Auditorium": {"BronxCare, Murray Cohen Auditorium", care},
 		"The Bronx Museum –1040 Grand Concourse & E. 165 Street":   {"The Bronx Museum", museum},
-		"The Bronx Museum":                             {"The Bronx Museum", museum},
-		"The Bronx Museum and on Zoom":                 {"The Bronx Museum and on Zoom", museum},
-		"BronxCare, 1650 Grand Concourse, Cafeteria":   {"BronxCare, 1650 Grand Concourse, Cafeteria", care},
-		"The Bronx Museum annex, 1100 Grand Concourse": {"The Bronx Museum annex, 1100 Grand Concourse", ""},
-		"Bronx Supreme Court, 851 Grand Concourse":     {"Bronx Supreme Court, 851 Grand Concourse", ""},
+		"The Bronx Museum":                                         {"The Bronx Museum", museum},
+		"The Bronx Museum and on Zoom":                             {"The Bronx Museum and on Zoom", museum},
+		"BronxCare, 1650 Grand Concourse, Cafeteria":               {"BronxCare, 1650 Grand Concourse, Cafeteria", care},
+		"The Bronx Museum annex, 1100 Grand Concourse":             {"The Bronx Museum annex, 1100 Grand Concourse", ""},
+		"Bronx Supreme Court, 851 Grand Concourse":                 {"Bronx Supreme Court, 851 Grand Concourse", ""},
+		"The Bronx Museum, 1040 Grand Conc., Bronx, NY 10456, USA": {"The Bronx Museum, 1040 Grand Conc., Bronx, NY 10456, USA", museum},
 		"": {"", ""},
 	} {
 		if name, address := b.Locate(printed); name != want[0] || address != want[1] {
@@ -47,6 +48,16 @@ func TestWhereIsAnAddressAMapFinds(t *testing.T) {
 	} {
 		if got := m.Where(); got != want {
 			t.Errorf("got %q, want %q", got, want)
+		}
+	}
+}
+
+func TestAShortenedStreetSaysNothingMore(t *testing.T) {
+	b := Board{Places: []Place{{Name: "Bronx CB1 Office", Address: "3024 Third Avenue, Bronx, NY 10455", Match: []string{"3024 third"}},
+		{Name: "Library", Address: "234 East 149th Street, Bronx, NY 10451", Match: []string{"234 e"}}}}
+	for printed, want := range map[string]string{"CB1 Office, 3024 Third Ave, Bronx, NY 10455": "Bronx CB1 Office", "234 E. 149 St.": "Library"} {
+		if name, address := b.Locate(printed); name != want || address == "" {
+			t.Errorf("%q is %q at %q", printed, name, address)
 		}
 	}
 }

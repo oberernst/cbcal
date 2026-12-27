@@ -19,7 +19,23 @@ type Place struct {
 var (
 	words  = regexp.MustCompile(`[\p{L}\p{N}]+`)
 	number = regexp.MustCompile(`^\d{3,}`)
+	nth    = regexp.MustCompile(`^(\d+)(?:st|nd|rd|th)$`)
+	whole  = map[string]string{"ave": "avenue", "blvd": "boulevard", "e": "east", "n": "north", "pkwy": "parkway", "rd": "road", "s": "south", "st": "street", "w": "west"}
 )
+
+// spelled gives the words of a text in lower case, those of a street's name
+// in full.
+func spelled(text string) []string {
+	all := words.FindAllString(strings.ToLower(text), -1)
+	for i, word := range all {
+		if full, short := whole[word]; short {
+			all[i] = full
+		} else {
+			all[i] = nth.ReplaceAllString(word, "$1")
+		}
+	}
+	return all
+}
 
 // Locate gives the name and address of a printed place. One that says more
 // than the board file knows keeps its own words, and one with another street
@@ -30,9 +46,9 @@ func (b Board) Locate(printed string) (name, address string) {
 		if !slices.ContainsFunc(p.Match, func(m string) bool { return strings.Contains(text, m) }) {
 			continue
 		}
-		known := words.FindAllString(strings.ToLower(p.Name+" "+p.Address+" "+strings.Join(p.Match, " ")), -1)
+		known := spelled(p.Name + " " + p.Address + " " + strings.Join(p.Match, " "))
 		name = p.Name
-		for _, word := range words.FindAllString(text, -1) {
+		for _, word := range spelled(text) {
 			if slices.Contains(known, word) {
 				continue
 			}

@@ -1,0 +1,29 @@
+{
+  "id": "bronx-11",
+  "name": "Bronx Community Board 11",
+  "url": "https://www.nyc.gov/site/bronxcb11/index.page",
+  "phone": "718-892-6262",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Bronx CB11 Office", "address": "1741 Colden Avenue, Bronx, NY 10462", "at": [-73.85631, 40.847843], "match": ["1741 colden", "bxcb11 office", "board office"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Full Board Meeting & Public Hearing", "match": ["full board"]},
+    {"id": "leadership", "name": "Leadership Committee", "match": ["leadership"]},
+    {"id": "bylaws", "name": "Bylaws & Ethics Committee", "match": ["bylaws"]},
+    {"id": "budget", "name": "Community Development & Budget Priorities Committee", "match": ["budget priorities"]},
+    {"id": "economic", "name": "Economic Development & Public Safety Committee", "match": ["economic development"]},
+    {"id": "education", "name": "Education, Culture & Youth Services Committee", "match": ["education"]},
+    {"id": "health", "name": "Health & Social Services Committee", "match": ["health"]},
+    {"id": "housing", "name": "Housing & Land Use Committee", "match": ["housing"]},
+    {"id": "parks", "name": "Parks, Sanitation & the Environment Committee", "match": ["parks"]},
+    {"id": "transportation", "name": "Transportation Committee", "match": ["transportation"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee", "town hall", "townhall"]}
+  ],
+  "ignore": ["closed", "service cabinet", "precinct", "pct", "psa ", "dsc"],
+  "sources": [
+    {"id": "page", "url": "https://www.nyc.gov/site/bronxcb11/meetings/calendar.page", "parser": "links"},
+    {"id": "pdf", "from": "page", "link": "(?i)^(?:download the )?\\pL+,? 20\\d\\d(?: calendar)?(?: \\(?(?:revised|updated)\\)?)?$", "latest": 7, "parser": "claude-document"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "queens-4",
+  "name": "Queens Community Board 4",
+  "url": "https://www.nyc.gov/site/queenscb4/index.page",
+  "email": "qn04@cb.nyc.gov",
+  "phone": "718-760-3141",
+  "timezone": "America/New_York",
+  "places": [],
+  "bodies": [
+    {"id": "board", "name": "Board Meeting & Public Hearing", "match": ["board meeting"], "rule": "2 tuesday", "start": "19:00"},
+    {"id": "executive", "name": "Executive Committee", "match": ["executive"]},
+    {"id": "zoning", "name": "ULURP & Zoning Committee", "match": ["zoning"]},
+    {"id": "consumer", "name": "Consumer Affairs, Economic Development & Business Licensing Committee", "match": ["consumer affairs"]},
+    {"id": "safety", "name": "Public Safety & Homeland Security Committee", "match": ["public safety"]},
+    {"id": "environment", "name": "Environmental Committee", "match": ["environmental"]},
+    {"id": "transportation", "name": "Transportation Committee", "match": ["transportation"]},
+    {"id": "youth", "name": "Youth Services Committee", "match": ["youth"]},
+    {"id": "parks", "name": "Parks & Cultural Affairs Committee", "match": ["parks"]},
+    {"id": "personnel", "name": "Personnel Committee", "match": ["personnel"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee", "town hall", "townhall"]}
+  ],
+  "ignore": ["closed", "service cabinet", "precinct", "pct", "psa "],
+  "recess": [7, 8],
+  "project_months": 2,
+  "sources": [
+    {"id": "table", "url": "https://www.nyc.gov/assets/queenscb4/data/queenscb4-calendar.csv", "page": "https://www.nyc.gov/site/queenscb4/calendar/calendar.page", "parser": "nyc-csv"},
+    {"id": "pattern", "parser": "pattern"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

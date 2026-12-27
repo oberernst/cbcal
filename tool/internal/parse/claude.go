@@ -26,6 +26,9 @@ const (
 // remotely matches a place that is only a way to join.
 var remotely = regexp.MustCompile(`(?i)^\W*(?:held )?(?:via |on )?(?:online|virtual|webinar|zoom|webex|(?:microsoft )?teams)\b[^,]*$`)
 
+// sort matches a note that only says what sort of meeting it is.
+var sort = regexp.MustCompile(`(?i)^\W*(?:board|committee|public) meeting\W*$`)
+
 const instructions = `This is the meeting calendar of %s, read on %s. List every entry printed on it, one for each day it falls on, as printed. An entry told of again on another page, as in an agenda, is one entry with what all of them say.
 
 Look at the page as well as its text: a cancellation can be a stamp, a strike-through or a drawing over an entry that its text does not mention. Set cancelled only for the entry it covers.
@@ -130,6 +133,9 @@ func check(board meeting.Board, d Document, entries []entry) ([]meeting.Observat
 		o := meeting.Observation{
 			URL: d.URL, Body: body.ID, Date: meeting.Date(e.Date), Month: meeting.Date(e.Date).Month(),
 			Start: clock(e.Start), End: clock(e.End), Location: e.Location, Note: e.Note, Status: meeting.Confirmed,
+		}
+		if sort.MatchString(o.Note) {
+			o.Note = ""
 		}
 		if body.Name == "" {
 			o.Title = plain(e.Title)

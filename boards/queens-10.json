@@ -1,0 +1,19 @@
+{
+  "id": "queens-10",
+  "name": "Queens Community Board 10",
+  "url": "https://www.nyc.gov/site/queenscb10/index.page",
+  "email": "qn10@cb.nyc.gov",
+  "phone": "718-843-4488",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "mill", "name": "Old Mill Yacht Club", "address": "163-15 Cross Bay Boulevard, Howard Beach, NY 11414", "at": [-73.837656, 40.651937], "match": ["old mill yacht", "163-15 cross bay"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Board Meeting & Public Hearing", "match": ["board meeting"]}
+  ],
+  "sources": [
+    {"id": "page", "url": "https://www.nyc.gov/site/queenscb10/meetings/agendas-minutes.page", "parser": "links"},
+    {"id": "pdf", "from": "page", "link": "(?i)^\\pL+ 20\\d\\d agenda$", "latest": 2, "parser": "claude-document"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

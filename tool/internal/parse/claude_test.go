@@ -94,7 +94,7 @@ func TestADocumentIsReadByTheRulesOfAnyPosting(t *testing.T) {
 	c, _ := answering(t, "end_turn", `{"entries":[
 {"date":"2026-12-17","weekday":"Thursday","title":"Public Hearing: Aqueduct Walk","start":"17:00","end":"","location":"TBA","note":"","cancelled":false},
 {"date":"2026-12-16","weekday":"Wednesday","title":"Youth Committee","start":"18:00","end":"","location":"St. Mary's Church, 347 Davis Avenue, Staten Island, NY 10310","note":"A guest","cancelled":false},
-{"date":"2026-12-10","weekday":"Thursday","title":"Budget Committee","start":"18:00","end":"","location":"Zoom","note":"","cancelled":false}]}`)
+{"date":"2026-12-10","weekday":"Thursday","title":"Budget Committee","start":"18:00","end":"","location":"Zoom","note":"Committee Meeting.","cancelled":false}]}`)
 	got, err := Claude(c)(context.Background(), boardFile(t, "bronx-5"), load(t, "bronx-4-2026-11.pdf"))
 	if err != nil || len(got) != 3 {
 		t.Fatalf("got %+v, %v", got, err)
@@ -105,7 +105,7 @@ func TestADocumentIsReadByTheRulesOfAnyPosting(t *testing.T) {
 	if got[1].Address != "347 Davis Avenue, Staten Island, NY 10310" || got[1].Location != "St. Mary's Church" || got[1].Note != "A guest" || got[1].Title != "" {
 		t.Errorf("youth: %+v", got[1])
 	}
-	if got[2].Location != online {
+	if got[2].Location != online || got[2].Note != "" {
 		t.Errorf("budget: %+v", got[2])
 	}
 }
