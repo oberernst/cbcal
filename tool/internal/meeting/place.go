@@ -1,0 +1,64 @@
+package meeting
+
+import (
+	"regexp"
+	"slices"
+	"strings"
+)
+
+// Place is somewhere a board meets. Match lists what names it in a source,
+// in lower case.
+type Place struct {
+	ID      string   `json:"id"`
+	Name    string   `json:"name"`
+	Address string   `json:"address"`
+	Match   []string `json:"match"`
+}
+
+var (
+	words  = regexp.MustCompile(`[\p{L}\p{N}]+`)
+	number = regexp.MustCompile(`^\d{3,}`)
+)
+
+// Locate gives the name and address of a printed place. One that says more
+// than the board file knows keeps its own words, and one with another street
+// number gets no address.
+func (b Board) Locate(printed string) (name, address string) {
+	text := strings.ToLower(printed)
+	for _, p := range b.Places {
+		if !slices.ContainsFunc(p.Match, func(m string) bool { return strings.Contains(text, m) }) {
+			continue
+		}
+		known := words.FindAllString(strings.ToLower(p.Name+" "+p.Address+" "+strings.Join(p.Match, " ")), -1)
+		name = p.Name
+		for _, word := range words.FindAllString(text, -1) {
+			if slices.Contains(known, word) {
+				continue
+			}
+			if number.MatchString(word) {
+				return printed, ""
+			}
+			name = printed
+		}
+		return name, p.Address
+	}
+	return printed, ""
+}
+
+// Usual gives the name and address of the place a body usually meets.
+func (b Board) Usual(body Body) (name, address string) {
+	for _, p := range b.Places {
+		if p.ID == body.Place {
+			return p.Name, p.Address
+		}
+	}
+	return "", ""
+}
+
+// Where is a meeting's place and address on one line.
+func (m Meeting) Where() string {
+	if m.Location == "" || m.Address == "" {
+		return m.Location + m.Address
+	}
+	return m.Location + ", " + m.Address
+}

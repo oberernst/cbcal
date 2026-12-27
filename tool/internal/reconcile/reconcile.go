@@ -6,6 +6,7 @@ import (
 	"fmt"
 	"reflect"
 	"slices"
+	"strings"
 	"time"
 
 	"cbcal/internal/meeting"
@@ -71,7 +72,7 @@ func Merge(board meeting.Board, held []meeting.Meeting, seen []meeting.Observati
 			old := before[k]
 			ids := identify(board.ID, k.body, month, slots, old)
 			for i, s := range slots {
-				m := settle(body, s)
+				m := settle(board, body, s)
 				m.ID = ids[i]
 				out = append(out, stamp(m, old, now))
 			}
@@ -141,7 +142,7 @@ func arrange(body meeting.Body, month string, seen []meeting.Observation) []slot
 	return slots
 }
 
-func settle(body meeting.Body, s slot) meeting.Meeting {
+func settle(board meeting.Board, body meeting.Body, s slot) meeting.Meeting {
 	m := meeting.Meeting{Body: body.ID, Title: body.Name, Date: s.date, Status: meeting.Confirmed, Projected: true, Problems: s.said}
 	for _, o := range s.seen {
 		m.Start = cmp.Or(m.Start, o.Start)
@@ -161,11 +162,22 @@ func settle(body meeting.Body, s slot) meeting.Meeting {
 			m.Sources = append(m.Sources, o.URL)
 		}
 	}
+	var assumed []string
 	if m.Start == "" && body.Start != "" {
 		m.Start, m.End = body.Start, body.End
-		if m.Status != meeting.Cancelled {
-			m.Problems = append(m.Problems, "The board has not posted a time, so this is its usual one")
+		assumed = append(assumed, "time")
+	}
+	if m.Location != "" {
+		m.Location, m.Address = board.Locate(m.Location)
+	} else if m.Location, m.Address = board.Usual(body); m.Location != "" && !m.Projected {
+		assumed = append(assumed, "place")
+	}
+	if len(assumed) > 0 && m.Status != meeting.Cancelled {
+		so := "this is its usual one"
+		if len(assumed) > 1 {
+			so = "these are the usual ones"
 		}
+		m.Problems = append(m.Problems, fmt.Sprintf("The board has not posted a %s, so %s", strings.Join(assumed, " or "), so))
 	}
 	return m
 }

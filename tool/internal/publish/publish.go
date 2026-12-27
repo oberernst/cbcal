@@ -48,10 +48,18 @@ func Hours(board meeting.Board, m meeting.Meeting) (from, to time.Time, ok bool)
 	return from, to, true
 }
 
+// guess says what of a projected meeting is only the usual.
+func guess(m meeting.Meeting) string {
+	if m.Location == "" {
+		return "This is the usual day."
+	}
+	return "This is the usual day and place."
+}
+
 func Description(board meeting.Board, m meeting.Meeting) string {
 	var lines []string
 	if m.Projected {
-		lines = append(lines, "The board has not posted this meeting. The date is its usual day of the month.")
+		lines = append(lines, "The board has not posted this meeting. "+guess(m))
 	}
 	for _, p := range m.Problems {
 		lines = append(lines, "Check with the board: "+p+".")
@@ -114,8 +122,8 @@ func ICS(board meeting.Board, ms []meeting.Meeting) []byte {
 			line("DTEND;VALUE=DATE:%s", day.AddDate(0, 0, 1).Format("20060102"))
 		}
 		line("SUMMARY:%s", escape.Replace(Title(m)))
-		if m.Location != "" {
-			line("LOCATION:%s", escape.Replace(m.Location))
+		if where := m.Where(); where != "" {
+			line("LOCATION:%s", escape.Replace(where))
 		}
 		line("DESCRIPTION:%s", escape.Replace(Description(board, m)))
 		if board.URL != "" {

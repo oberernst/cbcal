@@ -1,0 +1,28 @@
+package publish
+
+import (
+	"strings"
+	"testing"
+
+	"cbcal/internal/meeting"
+)
+
+func TestEveryFormGivesTheAddress(t *testing.T) {
+	b := board(t)
+	ms := []meeting.Meeting{{ID: "x", Body: "general", Title: "General Board Meeting", Date: "2027-01-26", Start: "18:00", End: "21:00",
+		Location: "The Bronx Museum", Address: "1040 Grand Concourse, Bronx, NY 10456", Status: meeting.Confirmed, Updated: updated}}
+	site := string(Site(b, ms, nil, "2026-12-26"))
+	for form, c := range map[string][2]string{
+		"ics":       {strings.ReplaceAll(string(ICS(b, ms)), "\r\n ", ""), `LOCATION:The Bronx Museum\, 1040 Grand Concourse\, Bronx\, NY 10456`},
+		"json":      {string(JSON(b, ms)), `"address": "1040 Grand Concourse, Bronx, NY 10456"`},
+		"atom":      {string(Atom(b, ms)), "The Bronx Museum, 1040 Grand Concourse, Bronx, NY 10456"},
+		"google":    {wanted(b, ms)[0].Location, "The Bronx Museum, 1040 Grand Concourse, Bronx, NY 10456"},
+		"page":      {site, ">1040 Grand Concourse, Bronx, NY 10456</a>"},
+		"map link":  {site, "https://www.google.com/maps/search/?api=1&amp;query=1040&#43;Grand&#43;Concourse"},
+		"page data": {site, `"address":"1040 Grand Concourse, Bronx, NY 10456","name":"The Bronx Museum"`},
+	} {
+		if !strings.Contains(c[0], c[1]) {
+			t.Errorf("%s lacks %q", form, c[1])
+		}
+	}
+}

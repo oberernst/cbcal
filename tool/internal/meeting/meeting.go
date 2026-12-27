@@ -55,6 +55,7 @@ type Meeting struct {
 	Start     string    `json:"start,omitempty"`
 	End       string    `json:"end,omitempty"`
 	Location  string    `json:"location,omitempty"`
+	Address   string    `json:"address,omitempty"`
 	Note      string    `json:"note,omitempty"`
 	Status    Status    `json:"status"`
 	Projected bool      `json:"projected,omitempty"`

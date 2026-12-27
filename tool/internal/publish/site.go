@@ -2,6 +2,7 @@ package publish
 
 import (
 	"bytes"
+	"cmp"
 	_ "embed"
 	"html/template"
 	"net/url"
@@ -16,9 +17,9 @@ var page string
 var pageTemplate = template.Must(template.New("page").Parse(page))
 
 type event struct {
-	Date, Month, Day, Time, Title, Location, Status string
-	Notes                                           []string
-	Sources                                         []string
+	Date, Month, Day, Time, Title, Location, Address, Map, Status string
+	Notes                                                         []string
+	Sources                                                       []string
 }
 
 type linked struct {
@@ -44,10 +45,13 @@ func Site(board meeting.Board, ms []meeting.Meeting, failing []string, checked m
 		}
 		e := event{
 			Date: string(m.Date), Month: day.Format("January 2006"), Day: day.Format("Mon, Jan 2"), Time: "Time not posted",
-			Title: m.Title, Location: m.Location, Status: string(m.Status), Sources: m.Sources,
+			Title: m.Title, Location: m.Location, Address: m.Address, Status: string(m.Status), Sources: m.Sources,
+		}
+		if m.Address != "" {
+			e.Map = "https://www.google.com/maps/search/?api=1&query=" + url.QueryEscape(m.Address)
 		}
 		if m.Projected {
-			e.Notes = append(e.Notes, "Not posted yet. This is the usual day.")
+			e.Notes = append(e.Notes, "Not posted yet. "+guess(m))
 		}
 		e.Notes = append(e.Notes, m.Problems...)
 		if m.Note != "" {
@@ -72,7 +76,7 @@ func Site(board meeting.Board, ms []meeting.Meeting, failing []string, checked m
 			l.Status = "https://schema.org/EventCancelled"
 		}
 		if m.Location != "" {
-			l.Location = map[string]string{"@type": "Place", "name": m.Location, "address": m.Location}
+			l.Location = map[string]string{"@type": "Place", "name": m.Location, "address": cmp.Or(m.Address, m.Location)}
 		}
 		data = append(data, l)
 	}

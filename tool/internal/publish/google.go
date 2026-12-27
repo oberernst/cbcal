@@ -62,7 +62,7 @@ func wanted(board meeting.Board, ms []meeting.Meeting) []googleEvent {
 	for _, m := range ms {
 		// A status of cancelled would delete the event, so the title says it.
 		e := googleEvent{
-			Summary: Title(m), Description: Description(board, m), Location: m.Location, Status: "confirmed", Transparency: "opaque",
+			Summary: Title(m), Description: Description(board, m), Location: m.Where(), Status: "confirmed", Transparency: "opaque",
 		}
 		if m.Status != meeting.Confirmed {
 			e.Transparency, e.ColorID = "transparent", "8"

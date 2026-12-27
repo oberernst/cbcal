@@ -134,7 +134,10 @@ board file as `google_calendar`. Set the repository variables
 
 Copy `boards/bronx-4.json`. `bodies` are its committees, each with the
 lower-case words that name it in a source and, if it has one, its usual day
-(`"2 monday"`, `"last friday"`). A source is an address, or with `from` and
+(`"2 monday"`, `"last friday"`). `places` are where it meets, each with its
+full address and the lower-case words that name it in a source; a body's
+`place` is its usual one. A printed place that says more than the file knows
+keeps its own words, and one with another street number gets no address. A source is an address, or with `from` and
 `link` the newest documents another source links to.
 
 nyc.gov refuses the names HTTP libraries go by and answers a program that says

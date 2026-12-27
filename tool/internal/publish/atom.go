@@ -52,8 +52,8 @@ func Atom(board meeting.Board, ms []meeting.Meeting) []byte {
 			when = from.Format("Monday, January 2, 2006 at 3:04 PM")
 		}
 		content := when
-		if m.Location != "" {
-			content += "\n" + m.Location
+		if where := m.Where(); where != "" {
+			content += "\n" + where
 		}
 		feed.Entries = append(feed.Entries, atomEntry{
 			ID: fmt.Sprintf("tag:cbcal,2026:%s:%d", m.ID, m.Sequence), Title: Title(m) + ", " + when, Updated: at,

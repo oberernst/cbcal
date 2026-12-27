@@ -5,6 +5,7 @@ import (
 	"errors"
 	"fmt"
 	"os"
+	"slices"
 	"strconv"
 	"strings"
 	"time"
@@ -17,6 +18,7 @@ type Board struct {
 	Email         string   `json:"email"`
 	Phone         string   `json:"phone"`
 	Timezone      string   `json:"timezone"`
+	Places        []Place  `json:"places"`
 	Bodies        []Body   `json:"bodies"`
 	Ignore        []string `json:"ignore"`
 	Recess        []int    `json:"recess"`
@@ -28,7 +30,8 @@ type Board struct {
 }
 
 // Body is a committee or the full board. Match lists the words, in lower
-// case, that name it in a source. Rule is its usual day.
+// case, that name it in a source. Rule is its usual day and Place the ID of its
+// usual place.
 type Body struct {
 	ID    string   `json:"id"`
 	Name  string   `json:"name"`
@@ -36,6 +39,7 @@ type Body struct {
 	Rule  string   `json:"rule"`
 	Start string   `json:"start"`
 	End   string   `json:"end"`
+	Place string   `json:"place"`
 }
 
 // Source is something to read. One with From is found among the links of
@@ -65,6 +69,9 @@ func LoadBoard(path string) (Board, error) {
 		return Board{}, fmt.Errorf("%s: %w", path, err)
 	}
 	for _, body := range b.Bodies {
+		if body.Place != "" && !slices.ContainsFunc(b.Places, func(p Place) bool { return p.ID == body.Place }) {
+			return Board{}, fmt.Errorf("%s: %s: no place is called %q", path, body.ID, body.Place)
+		}
 		if body.Rule == "" {
 			continue
 		}

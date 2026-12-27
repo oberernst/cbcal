@@ -131,4 +131,32 @@ func TestAPostedMeetingWithNoTimeTakesTheUsualOne(t *testing.T) {
 	if m.Start != "18:30" || m.End != "20:00" || len(m.Problems) != 1 {
 		t.Errorf("got %+v", m)
 	}
+	if m.Problems[0] != "The board has not posted a time or place, so these are the usual ones" {
+		t.Errorf("got %q", m.Problems)
+	}
+}
+
+func TestAMeetingHasTheAddressOfItsPlace(t *testing.T) {
+	const care = "1650 Grand Concourse, Bronx, NY 10457"
+	printed := seen("pdf", "housing", "2026-11-02", meeting.Confirmed)
+	printed.Start, printed.Location = "18:30", "BronxCare- 1650 Grand Concourse Murray Cohen Auditorium"
+	silent := seen("pdf", "municipal", "2026-11-04", meeting.Confirmed)
+	silent.Start = "19:00"
+	elsewhere := seen("pdf", "youth", "2026-11-19", meeting.Confirmed)
+	elsewhere.Start, elsewhere.Location = "18:30", "On Zoom"
+	usual := seen("pattern", "general", "2027-01-26", meeting.Tentative)
+	usual.Start = "18:00"
+	ms := Merge(board(t), nil, []meeting.Observation{printed, silent, elsewhere, usual}, now)
+	if m := one(t, ms, "housing"); m.Location != "BronxCare, Murray Cohen Auditorium" || m.Address != care || len(m.Problems) != 0 {
+		t.Errorf("a printed place: %+v", m)
+	}
+	if m := one(t, ms, "municipal"); m.Address != care || len(m.Problems) != 1 || !strings.Contains(m.Problems[0], "place") {
+		t.Errorf("no place printed: %+v", m)
+	}
+	if m := one(t, ms, "youth"); m.Location != "On Zoom" || m.Address != "" {
+		t.Errorf("a place not known: %+v", m)
+	}
+	if m := one(t, ms, "general"); m.Address != "1040 Grand Concourse, Bronx, NY 10456" || len(m.Problems) != 0 {
+		t.Errorf("a projection: %+v", m)
+	}
 }
