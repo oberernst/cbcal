@@ -1,0 +1,21 @@
+{
+  "id": "brooklyn-15",
+  "name": "Brooklyn Community Board 15",
+  "url": "https://www.nyc.gov/site/brooklyncb15/index.page",
+  "email": "bklcb15@verizon.net",
+  "phone": "718-332-3008",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "dining", "name": "Kingsborough Community College, Room U112, Faculty Dining Room", "address": "2001 Oriental Boulevard, Brooklyn, NY 11235", "at": [-73.934969, 40.57816], "match": ["2001 oriental boulevard room u112"]},
+    {"id": "college", "name": "Kingsborough Community College", "address": "2001 Oriental Boulevard, Brooklyn, NY 11235", "at": [-73.934969, 40.57816], "match": ["2001 oriental"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "General Board Meeting", "match": ["general board"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee"]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "page", "url": "https://www.nyc.gov/site/brooklyncb15/calendar/calendar.page", "parser": "html-entries"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

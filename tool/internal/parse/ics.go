@@ -27,14 +27,13 @@ func ICS(_ context.Context, board meeting.Board, d Document) ([]meeting.Observat
 
 	var found []meeting.Observation
 	var p posting
-	var tentative bool
 	for line := range strings.SplitSeq(text, "\n") {
 		name, value, _ := strings.Cut(line, ":")
 		name, params, _ := strings.Cut(name, ";")
 		switch name {
 		case "BEGIN":
 			if value == "VEVENT" {
-				p, tentative = posting{url: d.URL}, false
+				p = posting{url: d.URL}
 			}
 		case "SUMMARY":
 			p.title = unescape.Replace(value)
@@ -51,19 +50,14 @@ func ICS(_ context.Context, board meeting.Board, d Document) ([]meeting.Observat
 		case "RRULE":
 			p.problem = "The board lists this as repeating; only its first day is shown"
 		case "STATUS":
-			p.cancelled, tentative = value == "CANCELLED", value == "TENTATIVE"
+			p.cancelled, p.tentative = value == "CANCELLED", value == "TENTATIVE"
 		case "END":
 			if value != "VEVENT" || p.date < from {
 				continue
 			}
-			o, ok := p.observe(board)
-			if !ok {
-				continue
+			if o, ok := p.observe(board); ok {
+				found = append(found, o)
 			}
-			if tentative && o.Status == meeting.Confirmed {
-				o.Status = meeting.Tentative
-			}
-			found = append(found, o)
 		}
 	}
 	return found, nil

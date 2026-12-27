@@ -1,0 +1,18 @@
+{
+  "id": "queens-7",
+  "name": "Queens Community Board 7",
+  "url": "https://www.nyc.gov/site/queenscb7/index.page",
+  "email": "qn07@cb.nyc.gov",
+  "phone": "718-359-2800",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "tosi", "name": "St. Luke–Msgr. Tosi Pastoral Center", "address": "16-34 Clintonville Street, Whitestone, NY 11357", "at": [-73.809702, 40.784568], "match": ["16-34 clintonville"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Board Meeting & Public Hearing", "match": ["board"]}
+  ],
+  "sources": [
+    {"id": "page", "url": "https://www.nyc.gov/site/queenscb7/meetings/meetings.page", "parser": "html-dates"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

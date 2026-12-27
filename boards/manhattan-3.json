@@ -1,0 +1,24 @@
+{
+  "id": "manhattan-3",
+  "name": "Manhattan Community Board 3",
+  "url": "https://www.nyc.gov/site/manhattancb3/index.page",
+  "email": "mn03@cb.nyc.gov",
+  "phone": "212-533-5300",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Manhattan CB3 Office", "address": "59 East 4th Street, New York, NY 10003", "at": [-73.990816, 40.726983], "match": ["59 east 4th"]},
+    {"id": "ps20", "name": "PS 20", "address": "166 Essex Street, New York, NY 10002", "at": [-73.986317, 40.721284], "match": ["166 essex"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Full Board Meeting", "match": ["full board", "community board meeting", "community board 3 meeting"]},
+    {"id": "executive", "name": "Executive Committee", "match": ["executive committee"]},
+    {"id": "health", "name": "Health, Seniors & Human Services / Youth, Education & Human Rights Committee", "match": ["health, seniors"]},
+    {"id": "sla", "name": "SLA Licensing & Outdoor Dining Committee", "match": ["sla licensing"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee", "task force"]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "page", "url": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page", "parser": "html-headings"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

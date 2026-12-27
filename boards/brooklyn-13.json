@@ -1,0 +1,18 @@
+{
+  "id": "brooklyn-13",
+  "name": "Brooklyn Community Board 13",
+  "url": "https://www.nyc.gov/site/brooklyncb13/index.page",
+  "email": "edmark@cb.nyc.gov",
+  "phone": "718-266-3001",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "hospital", "name": "South Brooklyn Hospital, 2nd Floor Auditorium", "address": "2601 Ocean Parkway, Brooklyn, NY 11235", "at": [-73.96487, 40.58565], "match": ["2601 ocean"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "General Board Meeting", "match": ["board"]}
+  ],
+  "sources": [
+    {"id": "page", "url": "https://www.nyc.gov/site/brooklyncb13/index.page", "parser": "html-dates"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

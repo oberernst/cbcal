@@ -1,0 +1,27 @@
+{
+  "id": "brooklyn-16",
+  "name": "Brooklyn Community Board 16",
+  "url": "https://www.nyc.gov/site/brooklyncb16/index.page",
+  "email": "bk16@cb.nyc.gov",
+  "phone": "718-385-0323",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "heritage", "name": "Brownsville Heritage House, 2nd Floor", "address": "581 Mother Gaston Boulevard, Brooklyn, NY 11212", "at": [-73.905206, 40.664469], "match": ["brownsville heritage house", "581 mother gaston"]},
+    {"id": "tilden", "name": "Tilden Older Adult Center", "address": "630 Mother Gaston Boulevard, Brooklyn, NY 11212", "at": [-73.905833, 40.663488], "match": ["tilden older adult", "630 mother gaston"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Public Meeting", "match": ["public meeting"]},
+    {"id": "executive", "name": "Executive Board Meeting", "match": ["executive board"]},
+    {"id": "fiscal", "name": "Fiscal & Policy Work Group", "match": ["fiscal and policy"]},
+    {"id": "equity", "name": "Equity Planning Work Group", "match": ["equity planning"]},
+    {"id": "resident", "name": "Community Resident Planning Work Group", "match": ["community resident planning"]},
+    {"id": "services", "name": "City Services Planning Work Group", "match": ["city services planning"]},
+    {"id": "seniors", "name": "Senior Citizen Affairs Committee", "match": ["senior citizen"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee", "work group"]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "page", "url": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page", "parser": "html-entries"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

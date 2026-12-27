@@ -1,0 +1,16 @@
+{
+  "id": "queens-11",
+  "name": "Queens Community Board 11",
+  "url": "https://www.nyc.gov/site/queenscb11/index.page",
+  "email": "qn11@cb.nyc.gov",
+  "phone": "718-225-1054",
+  "timezone": "America/New_York",
+  "places": [],
+  "bodies": [
+    {"id": "board", "name": "Community Board Meeting", "match": ["board"]}
+  ],
+  "sources": [
+    {"id": "page", "url": "https://www.nyc.gov/site/queenscb11/meetings/meetings.page", "parser": "html-dates"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

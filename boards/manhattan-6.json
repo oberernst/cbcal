@@ -1,0 +1,29 @@
+{
+  "id": "manhattan-6",
+  "name": "Manhattan Community Board 6",
+  "url": "https://cbsix.org/",
+  "email": "info@cbsix.org",
+  "phone": "212-319-3750",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "office", "name": "Manhattan CB6 Office", "address": "211 East 43rd Street, Suite 1404, New York, NY 10017", "at": [-73.973, 40.751455], "match": ["211 east 43rd"]},
+    {"id": "pavilion", "name": "Lewis Davis Pavilion", "address": "25 Waterside Plaza, New York, NY 10010", "at": [-73.973735, 40.737619], "match": ["25 waterside"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Full Board Meeting", "match": ["full board"], "start": "19:00"},
+    {"id": "executive", "name": "Executive Committee", "match": ["executive"], "start": "18:30"},
+    {"id": "budget", "name": "Budget & Governmental Affairs Committee", "match": ["budget"], "start": "18:30"},
+    {"id": "business", "name": "Business Affairs & Licensing Committee", "match": ["business affairs"], "start": "18:30"},
+    {"id": "health", "name": "Health, Education & Environment Committee", "match": ["health, education"], "start": "18:30"},
+    {"id": "housing", "name": "Housing & Homelessness Committee", "match": ["housing"], "start": "18:30"},
+    {"id": "land", "name": "Land Use, Waterfront & Landmarks Committee", "match": ["land use"], "start": "18:30"},
+    {"id": "parks", "name": "Parks & Cultural Affairs Committee", "match": ["parks"], "start": "18:30"},
+    {"id": "safety", "name": "Public Safety & Sanitation Committee", "match": ["public safety"], "start": "18:30"},
+    {"id": "transportation", "name": "Transportation Committee", "match": ["transportation"], "start": "19:00"},
+    {"id": "other", "match": [""]}
+  ],
+  "sources": [
+    {"id": "page", "url": "https://cbsix.org/meetings-calendar/", "parser": "cb6m"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

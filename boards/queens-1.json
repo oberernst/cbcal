@@ -1,0 +1,28 @@
+{
+  "id": "queens-1",
+  "name": "Queens Community Board 1",
+  "url": "https://www.nyc.gov/site/queenscb1/index.page",
+  "email": "qn01@cb.nyc.gov",
+  "phone": "718-626-1021",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "marquee", "name": "The Marquee at Astoria", "address": "25-22 Astoria Boulevard, Astoria, NY 11102", "at": [-73.922282, 40.77081], "match": ["25-22 astoria"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Full Board Meeting & Public Hearing", "match": ["full board"], "place": "marquee"},
+    {"id": "business", "name": "Business & Economic Development Committee", "match": ["business/economic"]},
+    {"id": "capital", "name": "Capital, Expense & Budget Committee", "match": ["capital expense"]},
+    {"id": "consumer", "name": "Consumer Affairs Committee", "match": ["consumer affairs"]},
+    {"id": "education", "name": "Education, Libraries & Youth Services Committee", "match": ["education/libraries"]},
+    {"id": "environment", "name": "Environmental & Sanitation Committee", "match": ["environmental/sanitation"]},
+    {"id": "health", "name": "Health & Human Services Committee", "match": ["health and human"]},
+    {"id": "housing", "name": "Housing Committee", "match": ["housing"]},
+    {"id": "land", "name": "Land Use & Zoning Committee", "match": ["land use"]},
+    {"id": "other", "match": ["meeting", "hearing", "committee"]}
+  ],
+  "ignore": ["closed"],
+  "sources": [
+    {"id": "page", "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page", "parser": "html-headings"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}

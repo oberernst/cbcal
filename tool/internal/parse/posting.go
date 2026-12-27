@@ -4,6 +4,7 @@ import (
 	"fmt"
 	"html"
 	"regexp"
+	"slices"
 	"strings"
 	"time"
 
@@ -20,6 +21,7 @@ type posting struct {
 	problem           string
 	location, address string
 	cancelled         bool
+	tentative         bool
 }
 
 const online = "Online"
@@ -33,7 +35,7 @@ var (
 	undecided = regexp.MustCompile(`(?i)\b(tbd|to be (?:announced|determined))\b`)
 	remote    = regexp.MustCompile(`(?i)\bvirtual(ly)? only\b|\bvirtual meeting only\b|\bzoom only\b|\bno in[- ]person\b|\b(completely|entirely|fully) (remote|virtual)\b`)
 	present   = regexp.MustCompile(`(?i)\bin[- ]person\b`)
-	joining   = regexp.MustCompile(`(?i)\b(webex\.com|zoom\.us|zoomgov\.com|teams\.microsoft\.com)/`)
+	joining   = regexp.MustCompile(`(?i)\b(webex\.com|zoom\.us|zoomgov\.com|teams\.microsoft\.com)/|\bvia (?:webex|zoom)\b`)
 	addressed = regexp.MustCompile(`^(?:(.*?),\s*)?(\d[\w-]* .+,? NY(?: \d{5})?)$`)
 )
 
@@ -71,6 +73,9 @@ func (p posting) observe(board meeting.Board) (o meeting.Observation, ok bool) {
 		notes = append(notes, "The board posted a link to join and no room")
 	}
 
+	if p.tentative {
+		o.Status = meeting.Tentative
+	}
 	said := off.FindString(title)
 	if first := offFirst.FindStringSubmatch(about); said == "" && first != nil {
 		said = first[1]
@@ -81,11 +86,18 @@ func (p posting) observe(board meeting.Board) (o meeting.Observation, ok bool) {
 			notes = append(notes, "Postponed by the board")
 		}
 	}
-	if o.Title == "" && !strings.EqualFold(title, body.Name) && (len(bodies) > 1 || telling.MatchString(title)) {
+	if o.Title == "" && !strings.EqualFold(title, body.Name) && (len(bodies) > 1 || adds(title, body.Name)) {
 		notes = append(notes, fmt.Sprintf("Posted as “%s”", title))
 	}
 	o.Note = strings.Join(notes, ". ")
 	return o, true
+}
+
+// adds reports whether a posted title tells more than the name of its body.
+func adds(title, name string) bool {
+	return slices.ContainsFunc(telling.FindAllString(title, -1), func(word string) bool {
+		return !strings.Contains(strings.ToLower(name), strings.TrimSuffix(strings.ToLower(word), "s"))
+	})
 }
 
 // printed gives the name and address of a place written on one line. One not

@@ -1,0 +1,19 @@
+{
+  "id": "queens-9",
+  "name": "Queens Community Board 9",
+  "url": "https://www.nyc.gov/site/queenscb9/index.page",
+  "email": "qn09@cb.nyc.gov",
+  "phone": "718-286-2686",
+  "timezone": "America/New_York",
+  "places": [
+    {"id": "room", "name": "Queens Borough Hall, Room 200", "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424", "at": [-73.828104, 40.713783], "match": ["borough hall, room 200"]},
+    {"id": "cultural", "name": "Queens Borough Hall, Helen Marshall Cultural Center", "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424", "at": [-73.828104, 40.713783], "match": ["borough hall, helen marshall"]}
+  ],
+  "bodies": [
+    {"id": "board", "name": "Board Meeting", "match": ["board"]}
+  ],
+  "sources": [
+    {"id": "page", "url": "https://www.nyc.gov/site/queenscb9/calendar/calendar.page", "parser": "html-dates"}
+  ],
+  "publish": ["ics", "json", "atom", "site", "google"]
+}
