@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-26",
+ "checked": "2026-12-27",
  "documents": {
   "https://queenscb3.cityofnewyork.us/wp-json/tribe/events/v1/events?per_page=50\u0026start_date=first+day+of+this+month": {
    "source": "events",
-   "read": "2026-12-26",
+   "read": "2026-12-27",
    "seen": [
     {
      "source": "events",

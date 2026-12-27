@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-26",
+ "checked": "2026-12-27",
  "documents": {
   "https://www.nyc.gov/assets/statenislandcb1/downloads/calendar/December_2026_Calendar_and_Agendas.pdf": {
    "source": "pdf",
-   "read": "2026-12-26",
+   "read": "2026-12-27",
    "hash": "d0be12dcdb2783b9011ddb1aea202641",
    "seen": [
     {
@@ -55,7 +55,7 @@
   },
   "https://www.nyc.gov/assets/statenislandcb1/downloads/calendar/November-2026-Updated.pdf": {
    "source": "pdf",
-   "read": "2026-12-26",
+   "read": "2026-12-27",
    "hash": "6c2fab53e7de448d662e1f3cd77a1488",
    "seen": [
     {
@@ -164,7 +164,7 @@
   },
   "https://www.nyc.gov/site/statenislandcb1/meetings/meetings.page": {
    "source": "page",
-   "read": "2026-12-26",
+   "read": "2026-12-27",
    "seen": null
   }
  },

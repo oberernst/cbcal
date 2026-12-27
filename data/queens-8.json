@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-26",
+ "checked": "2026-12-27",
  "documents": {
   "https://www.nyc.gov/assets/queenscb8/downloads/pdf/2025/2026-Board-Meeting-Date.pdf": {
    "source": "pdf",
-   "read": "2026-12-26",
+   "read": "2026-12-27",
    "hash": "41e0425ae39b5821daacfa6a6984cf07",
    "seen": [
     {
@@ -90,7 +90,7 @@
   },
   "https://www.nyc.gov/site/queenscb8/calendar/calendar.page": {
    "source": "page",
-   "read": "2026-12-26",
+   "read": "2026-12-27",
    "seen": null
   }
  },
