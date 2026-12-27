@@ -1,0 +1,82 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/assets/queenscb10/downloads/pdf/agenda/2026/December-2026.pdf": {
+   "source": "pdf",
+   "read": "2026-12-26",
+   "hash": "9755ca05cd802469a0d9004c5d899205",
+   "seen": [
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb10/downloads/pdf/agenda/2026/December-2026.pdf",
+     "body": "board",
+     "month": "2026-12",
+     "date": "2026-12-03",
+     "start": "19:00",
+     "location": "Old Mill Yacht Club",
+     "address": "163-15 Cross Bay Boulevard, Howard Beach, NY 11414",
+     "note": "Informational Public Hearing – Kevin Williams, Vice President, Associate Principal, GeoEnvironmental of New York (GZA); Olin Sexton, Director, Project Development, Ameresco, will present Spring Creek AWPCP Solar and Battery Storage Project (NYCDEP/Ameresco) CEQR No. 23DEP019Y. Informational Public Hearing – NYC HPD Representatives: Kevin Parris, Director, Queens/Staten Island; Tyler Tichenor, Senior Predevelopment Planner; Rose Keady, Senior Neighborhood Planner, will present HPD Jewel Street RFP. Guest Speaker – NYC Department of Buildings, Carl Brown, Queens Liaison, Office of Intergovernmental Affairs, will speak about Local Laws 157 \u0026 102 and the January 1, 2027 deadline to install natural gas alarms. Public Forum – Comments will be limited to three minutes per person. This meeting will be live streamed at: https://youtube.com/live/XIsGDK5CPnc?feature=share",
+     "status": "confirmed"
+    }
+   ]
+  },
+  "https://www.nyc.gov/assets/queenscb10/downloads/pdf/agenda/2027/01-2027-Agenda.pdf": {
+   "source": "pdf",
+   "read": "2026-12-26",
+   "hash": "079ccd896afb942668d39ad75196396f",
+   "seen": [
+    {
+     "source": "pdf",
+     "url": "https://www.nyc.gov/assets/queenscb10/downloads/pdf/agenda/2027/01-2027-Agenda.pdf",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-07",
+     "start": "19:00",
+     "location": "Old Mill Yacht Club",
+     "address": "163-15 Cross Bay Boulevard, Howard Beach, NY 11414",
+     "note": "Informational Public Hearing – Max Hadler, Senior Director of Policy and Immigrant Initiatives, Office of Health Care Access and Policy Bureau of Equitable Health Systems, Center for Health Equity and Community Wellness NYC Department of Health and Mental Hygiene-City of New York will present H.R.1: Changes to Medicaid in NYC. Public Forum – Comments will be limited to three minutes per person. This meeting will be live streamed at: https://youtube.com/live/BAX64p5dyKI?feature=share",
+     "status": "confirmed"
+    }
+   ]
+  },
+  "https://www.nyc.gov/site/queenscb10/meetings/agendas-minutes.page": {
+   "source": "page",
+   "read": "2026-12-26",
+   "seen": null
+  }
+ },
+ "meetings": [
+  {
+   "id": "queens-10-board-2026-12-1",
+   "body": "board",
+   "title": "Board Meeting \u0026 Public Hearing",
+   "date": "2026-12-03",
+   "start": "19:00",
+   "location": "Old Mill Yacht Club",
+   "address": "163-15 Cross Bay Boulevard, Howard Beach, NY 11414",
+   "note": "Informational Public Hearing – Kevin Williams, Vice President, Associate Principal, GeoEnvironmental of New York (GZA); Olin Sexton, Director, Project Development, Ameresco, will present Spring Creek AWPCP Solar and Battery Storage Project (NYCDEP/Ameresco) CEQR No. 23DEP019Y. Informational Public Hearing – NYC HPD Representatives: Kevin Parris, Director, Queens/Staten Island; Tyler Tichenor, Senior Predevelopment Planner; Rose Keady, Senior Neighborhood Planner, will present HPD Jewel Street RFP. Guest Speaker – NYC Department of Buildings, Carl Brown, Queens Liaison, Office of Intergovernmental Affairs, will speak about Local Laws 157 \u0026 102 and the January 1, 2027 deadline to install natural gas alarms. Public Forum – Comments will be limited to three minutes per person. This meeting will be live streamed at: https://youtube.com/live/XIsGDK5CPnc?feature=share",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb10/downloads/pdf/agenda/2026/December-2026.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:07:58Z"
+  },
+  {
+   "id": "queens-10-board-2027-01-1",
+   "body": "board",
+   "title": "Board Meeting \u0026 Public Hearing",
+   "date": "2027-01-07",
+   "start": "19:00",
+   "location": "Old Mill Yacht Club",
+   "address": "163-15 Cross Bay Boulevard, Howard Beach, NY 11414",
+   "note": "Informational Public Hearing – Max Hadler, Senior Director of Policy and Immigrant Initiatives, Office of Health Care Access and Policy Bureau of Equitable Health Systems, Center for Health Equity and Community Wellness NYC Department of Health and Mental Hygiene-City of New York will present H.R.1: Changes to Medicaid in NYC. Public Forum – Comments will be limited to three minutes per person. This meeting will be live streamed at: https://youtube.com/live/BAX64p5dyKI?feature=share",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/assets/queenscb10/downloads/pdf/agenda/2027/01-2027-Agenda.pdf"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-27T04:07:58Z"
+  }
+ ]
+}

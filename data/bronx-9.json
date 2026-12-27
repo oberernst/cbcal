@@ -4,7 +4,7 @@
   "https://www.nyc.gov/assets/bronxcb9/pdf/BXCB9-Dec-2026-Calendar.pdf": {
    "source": "pdf",
    "read": "2026-12-26",
-   "hash": "",
+   "hash": "f8a5ca0e8a7bb1e04ce74ed40f5dd5d1",
    "seen": [
     {
      "source": "pdf",
@@ -13,7 +13,7 @@
      "month": "2026-12",
      "date": "2026-12-01",
      "start": "18:30",
-     "location": "Bronx CB9 Office, 1967 Turnbull Ave. Suite 201 Bronx, NY 10473",
+     "location": "Bronx CB9 Office",
      "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
      "status": "confirmed"
     },
@@ -24,7 +24,7 @@
      "month": "2026-12",
      "date": "2026-12-03",
      "start": "19:00",
-     "location": "Bronx CB9 Office, 1967 Turnbull Ave. Suite 201 Bronx, NY 10473",
+     "location": "Bronx CB9 Office",
      "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
      "status": "confirmed"
     },
@@ -35,7 +35,7 @@
      "month": "2026-12",
      "date": "2026-12-07",
      "start": "19:00",
-     "location": "Bronx CB9 Office, 1967 Turnbull Ave. Suite 201 Bronx, NY 10473",
+     "location": "Bronx CB9 Office",
      "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
      "status": "confirmed"
     },
@@ -46,7 +46,7 @@
      "month": "2026-12",
      "date": "2026-12-09",
      "start": "19:00",
-     "location": "Bronx CB9 Office, 1967 Turnbull Ave. Suite 201 Bronx, NY 10473",
+     "location": "Bronx CB9 Office",
      "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
      "status": "confirmed"
     },
@@ -57,7 +57,7 @@
      "month": "2026-12",
      "date": "2026-12-10",
      "start": "19:00",
-     "location": "Bronx CB9 Office, 1967 Turnbull Ave. Suite 201 Bronx, NY 10473",
+     "location": "Bronx CB9 Office",
      "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
      "status": "confirmed"
     },
@@ -68,7 +68,7 @@
      "month": "2026-12",
      "date": "2026-12-14",
      "start": "19:00",
-     "location": "Bronx CB9 Office, 1967 Turnbull Ave. Suite 201 Bronx, NY 10473",
+     "location": "Bronx CB9 Office",
      "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
      "status": "confirmed"
     },
@@ -79,7 +79,7 @@
      "month": "2026-12",
      "date": "2026-12-15",
      "start": "19:00",
-     "location": "Bronx CB9 Office, 1967 Turnbull Ave. Suite 201 Bronx, NY 10473",
+     "location": "Bronx CB9 Office",
      "address": "1967 Turnbull Avenue, Suite 201, Bronx, NY 10473",
      "status": "confirmed"
     },
@@ -90,7 +90,7 @@
      "month": "2026-12",
      "date": "2026-12-17",
      "start": "18:30",
-     "location": "El Texano Restaurant, 2031 Westchester Ave Bronx, NY 10462",
+     "location": "El Texano Restaurant",
      "address": "2031 Westchester Avenue, Bronx, NY 10462",
      "status": "confirmed"
     }
@@ -299,14 +299,14 @@
    "title": "General Board Meeting",
    "date": "2026-12-17",
    "start": "18:30",
-   "location": "El Texano Restaurant, 2031 Westchester Ave Bronx, NY 10462",
+   "location": "El Texano Restaurant",
    "address": "2031 Westchester Avenue, Bronx, NY 10462",
    "status": "confirmed",
    "sources": [
     "https://www.nyc.gov/assets/bronxcb9/pdf/BXCB9-Dec-2026-Calendar.pdf"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T04:03:12Z"
+   "sequence": 1,
+   "updated": "2026-12-27T04:07:58Z"
   }
  ]
 }

@@ -4,7 +4,7 @@
   "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/January_2027.pdf": {
    "source": "pdf",
    "read": "2026-12-26",
-   "hash": "",
+   "hash": "44a57fb25f3671d5dda9e3b0d49d098a",
    "seen": [
     {
      "source": "pdf",
@@ -57,7 +57,7 @@
      "month": "2027-01",
      "date": "2027-01-14",
      "start": "19:00",
-     "location": "Grace Episcopal Church, 116 City Island Ave",
+     "location": "Grace Episcopal Church",
      "address": "116 City Island Avenue, Bronx, NY 10464",
      "status": "confirmed"
     },
@@ -98,7 +98,7 @@
   "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/november_2026.pdf": {
    "source": "pdf",
    "read": "2026-12-26",
-   "hash": "",
+   "hash": "077d21bf6bcb84b0c304cb7e826cb0a8",
    "seen": [
     {
      "source": "pdf",
@@ -173,7 +173,7 @@
      "month": "2026-11",
      "date": "2026-11-19",
      "start": "19:00",
-     "location": "Greek American Institute, 3573 Bruckner Blvd.",
+     "location": "Greek American Institute",
      "address": "3573 Bruckner Boulevard, Bronx, NY 10461",
      "status": "confirmed"
     }
@@ -282,14 +282,14 @@
    "title": "Full Board Meeting \u0026 Public Hearing",
    "date": "2026-11-19",
    "start": "19:00",
-   "location": "Greek American Institute, 3573 Bruckner Blvd.",
+   "location": "Greek American Institute",
    "address": "3573 Bruckner Boulevard, Bronx, NY 10461",
    "status": "confirmed",
    "sources": [
     "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/november_2026.pdf"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T04:03:12Z"
+   "sequence": 1,
+   "updated": "2026-12-27T04:07:58Z"
   },
   {
    "id": "bronx-10-economic-2027-01-1",
@@ -357,14 +357,14 @@
    "title": "Parks \u0026 Recreation Committee",
    "date": "2027-01-14",
    "start": "19:00",
-   "location": "Grace Episcopal Church, 116 City Island Ave",
+   "location": "Grace Episcopal Church",
    "address": "116 City Island Avenue, Bronx, NY 10464",
    "status": "confirmed",
    "sources": [
     "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/January_2027.pdf"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T04:03:12Z"
+   "sequence": 1,
+   "updated": "2026-12-27T04:07:58Z"
   },
   {
    "id": "bronx-10-executive-2027-01-1",

@@ -1,0 +1,34 @@
+{
+ "checked": "2026-12-26",
+ "documents": {
+  "https://www.nyc.gov/assets/queenscb4/data/queenscb4-calendar.csv": {
+   "source": "table",
+   "read": "2026-12-26",
+   "seen": null
+  }
+ },
+ "meetings": [
+  {
+   "id": "queens-4-board-2027-01-1",
+   "body": "board",
+   "title": "Board Meeting \u0026 Public Hearing",
+   "date": "2027-01-12",
+   "start": "19:00",
+   "status": "tentative",
+   "projected": true,
+   "sequence": 0,
+   "updated": "2026-12-27T04:07:58Z"
+  },
+  {
+   "id": "queens-4-board-2027-02-1",
+   "body": "board",
+   "title": "Board Meeting \u0026 Public Hearing",
+   "date": "2027-02-09",
+   "start": "19:00",
+   "status": "tentative",
+   "projected": true,
+   "sequence": 0,
+   "updated": "2026-12-27T04:07:58Z"
+  }
+ ]
+}

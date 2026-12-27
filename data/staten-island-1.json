@@ -4,7 +4,7 @@
   "https://www.nyc.gov/assets/statenislandcb1/downloads/calendar/December_2026_Calendar_and_Agendas.pdf": {
    "source": "pdf",
    "read": "2026-12-26",
-   "hash": "",
+   "hash": "d0be12dcdb2783b9011ddb1aea202641",
    "seen": [
     {
      "source": "pdf",
@@ -24,7 +24,7 @@
      "month": "2026-12",
      "date": "2026-12-08",
      "start": "18:30",
-     "location": "St. Mary's Episcopal Church, 347 Davis Ave, Staten Island, NY 10310",
+     "location": "St. Mary’s Episcopal Church",
      "address": "347 Davis Avenue, Staten Island, NY 10310",
      "note": "In Person. Chair: Nicholas Siclari. Agenda: Review / Vote Items from Land Use Meeting",
      "status": "confirmed"
@@ -328,15 +328,15 @@
    "title": "Full Board Meeting",
    "date": "2026-12-08",
    "start": "18:30",
-   "location": "St. Mary's Episcopal Church, 347 Davis Ave, Staten Island, NY 10310",
+   "location": "St. Mary’s Episcopal Church",
    "address": "347 Davis Avenue, Staten Island, NY 10310",
    "note": "In Person. Chair: Nicholas Siclari. Agenda: Review / Vote Items from Land Use Meeting",
    "status": "confirmed",
    "sources": [
     "https://www.nyc.gov/assets/statenislandcb1/downloads/calendar/December_2026_Calendar_and_Agendas.pdf"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T04:03:12Z"
+   "sequence": 1,
+   "updated": "2026-12-27T04:07:58Z"
   },
   {
    "id": "staten-island-1-mariners-2026-12-1",

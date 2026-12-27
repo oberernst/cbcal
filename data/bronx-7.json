@@ -55,7 +55,7 @@
   "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/November-2026.pdf": {
    "source": "pdf",
    "read": "2026-12-26",
-   "hash": "",
+   "hash": "58e994b3d17684e574d04d2d190608a5",
    "seen": [
     {
      "source": "pdf",
@@ -119,7 +119,7 @@
      "month": "2026-11",
      "date": "2026-11-17",
      "start": "18:30",
-     "location": "Monroe University - Mintz Auditorium, 2501 Jerome Ave",
+     "location": "Monroe University, Mintz Auditorium",
      "address": "2501 Jerome Avenue, Bronx, NY 10468",
      "status": "confirmed"
     },
@@ -224,14 +224,14 @@
    "title": "General Board Meeting",
    "date": "2026-11-17",
    "start": "18:30",
-   "location": "Monroe University - Mintz Auditorium, 2501 Jerome Ave",
+   "location": "Monroe University, Mintz Auditorium",
    "address": "2501 Jerome Avenue, Bronx, NY 10468",
    "status": "confirmed",
    "sources": [
     "https://www.nyc.gov/assets/bronxcb7/downloads/pdf/calendar/November-2026.pdf"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T04:03:12Z"
+   "sequence": 1,
+   "updated": "2026-12-27T04:07:58Z"
   },
   {
    "id": "bronx-7-veterans-2026-11-1",
