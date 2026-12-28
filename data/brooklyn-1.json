@@ -156,6 +156,17 @@
     {
      "source": "events",
      "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "parks",
+     "month": "2027-01",
+     "date": "2027-01-06",
+     "start": "18:00",
+     "location": "Bushwick Inlet Park Office",
+     "address": "86 Kent Avenue, Brooklyn, NY 11249",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
      "body": "land",
      "month": "2026-12",
      "date": "2026-12-01",
@@ -241,7 +252,7 @@
      "start": "18:00",
      "location": "Brooklyn CB1 District Office",
      "address": "435 Graham Avenue, Brooklyn, NY 11211",
-     "status": "confirmed"
+     "status": "cancelled"
     },
     {
      "source": "events",
@@ -625,12 +636,12 @@
    "start": "18:00",
    "location": "Brooklyn CB1 District Office",
    "address": "435 Graham Avenue, Brooklyn, NY 11211",
-   "status": "confirmed",
+   "status": "cancelled",
    "sources": [
     "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T03:54:41Z"
+   "sequence": 1,
+   "updated": "2026-12-28T21:27:56Z"
   },
   {
    "id": "brooklyn-1-environment-2027-01-1",
@@ -646,6 +657,21 @@
    ],
    "sequence": 0,
    "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-parks-2027-01-1",
+   "body": "parks",
+   "title": "Parks \u0026 Waterfront Committee",
+   "date": "2027-01-06",
+   "start": "18:00",
+   "location": "Bushwick Inlet Park Office",
+   "address": "86 Kent Avenue, Brooklyn, NY 11249",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-28T21:27:56Z"
   },
   {
    "id": "brooklyn-1-board-2027-01-1",
