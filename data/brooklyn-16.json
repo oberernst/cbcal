@@ -8,20 +8,9 @@
     {
      "source": "page",
      "url": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
-     "body": "fiscal",
-     "month": "2026-12",
-     "date": "2026-12-07",
-     "start": "18:30",
-     "location": "Online",
-     "note": "The board posted a link to join and no room",
-     "status": "confirmed"
-    },
-    {
-     "source": "page",
-     "url": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
      "body": "equity",
-     "month": "2026-12",
-     "date": "2026-12-08",
+     "month": "2027-01",
+     "date": "2027-01-12",
      "start": "18:30",
      "location": "Online",
      "note": "The board posted a link to join and no room",
@@ -31,8 +20,8 @@
      "source": "page",
      "url": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
      "body": "resident",
-     "month": "2026-12",
-     "date": "2026-12-09",
+     "month": "2027-01",
+     "date": "2027-01-13",
      "start": "18:30",
      "location": "Online",
      "note": "The board posted a link to join and no room",
@@ -42,8 +31,8 @@
      "source": "page",
      "url": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
      "body": "services",
-     "month": "2026-12",
-     "date": "2026-12-10",
+     "month": "2027-01",
+     "date": "2027-01-14",
      "start": "18:30",
      "location": "Online",
      "note": "The board posted a link to join and no room",
@@ -53,8 +42,8 @@
      "source": "page",
      "url": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
      "body": "seniors",
-     "month": "2026-12",
-     "date": "2026-12-11",
+     "month": "2027-01",
+     "date": "2027-01-15",
      "start": "11:00",
      "location": "Tilden Older Adult Center",
      "address": "630 Mother Gaston Boulevard, Brooklyn, NY 11212",
@@ -63,9 +52,30 @@
     {
      "source": "page",
      "url": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
+     "body": "fiscal",
+     "month": "2027-01",
+     "date": "2027-01-19",
+     "start": "18:30",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
+     "body": "other",
+     "month": "2027-01",
+     "date": "2027-01-20",
+     "start": "18:30",
+     "title": "Veterans Affairs Committee",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
      "body": "executive",
-     "month": "2026-12",
-     "date": "2026-12-14",
+     "month": "2027-01",
+     "date": "2027-01-25",
      "start": "18:30",
      "location": "Online",
      "note": "The board posted a link to join and no room",
@@ -75,8 +85,8 @@
      "source": "page",
      "url": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
      "body": "board",
-     "month": "2026-12",
-     "date": "2026-12-15",
+     "month": "2027-01",
+     "date": "2027-01-26",
      "start": "19:00",
      "location": "Brownsville Heritage House, 2nd Floor",
      "address": "581 Mother Gaston Boulevard, Brooklyn, NY 11212",
@@ -85,13 +95,85 @@
     {
      "source": "page",
      "url": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
+     "body": "fiscal",
+     "month": "2027-02",
+     "date": "2027-02-08",
+     "start": "18:30",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
+     "body": "equity",
+     "month": "2027-02",
+     "date": "2027-02-09",
+     "start": "18:30",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
+     "body": "seniors",
+     "month": "2027-02",
+     "date": "2027-02-10",
+     "start": "13:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
+     "body": "resident",
+     "month": "2027-02",
+     "date": "2027-02-11",
+     "start": "18:30",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
+     "body": "seniors",
+     "month": "2027-02",
+     "date": "2027-02-15",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
      "body": "other",
-     "month": "2026-12",
-     "date": "2026-12-16",
+     "month": "2027-02",
+     "date": "2027-02-17",
      "start": "18:30",
      "title": "Veterans Affairs Committee",
      "location": "Online",
      "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
+     "body": "executive",
+     "month": "2027-02",
+     "date": "2027-02-22",
+     "start": "18:30",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
+     "body": "board",
+     "month": "2027-02",
+     "date": "2027-02-23",
+     "start": "19:00",
+     "location": "Brownsville Heritage House, 2nd Floor",
+     "address": "581 Mother Gaston Boulevard, Brooklyn, NY 11212",
      "status": "confirmed"
     }
    ]
@@ -217,6 +299,239 @@
    ],
    "sequence": 0,
    "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "brooklyn-16-equity-2027-01-1",
+   "body": "equity",
+   "title": "Equity Planning Work Group",
+   "date": "2027-01-12",
+   "start": "18:30",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb16/about/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-28T22:27:35Z"
+  },
+  {
+   "id": "brooklyn-16-resident-2027-01-1",
+   "body": "resident",
+   "title": "Community Resident Planning Work Group",
+   "date": "2027-01-13",
+   "start": "18:30",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb16/about/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-28T22:27:35Z"
+  },
+  {
+   "id": "brooklyn-16-services-2027-01-1",
+   "body": "services",
+   "title": "City Services Planning Work Group",
+   "date": "2027-01-14",
+   "start": "18:30",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb16/about/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-28T22:27:35Z"
+  },
+  {
+   "id": "brooklyn-16-seniors-2027-01-1",
+   "body": "seniors",
+   "title": "Senior Citizen Affairs Committee",
+   "date": "2027-01-15",
+   "start": "11:00",
+   "location": "Tilden Older Adult Center",
+   "address": "630 Mother Gaston Boulevard, Brooklyn, NY 11212",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb16/about/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-28T22:27:35Z"
+  },
+  {
+   "id": "brooklyn-16-fiscal-2027-01-1",
+   "body": "fiscal",
+   "title": "Fiscal \u0026 Policy Work Group",
+   "date": "2027-01-19",
+   "start": "18:30",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb16/about/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-28T22:27:35Z"
+  },
+  {
+   "id": "brooklyn-16-other-2027-01-1",
+   "body": "other",
+   "title": "Veterans Affairs Committee",
+   "date": "2027-01-20",
+   "start": "18:30",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb16/about/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-28T22:27:35Z"
+  },
+  {
+   "id": "brooklyn-16-executive-2027-01-1",
+   "body": "executive",
+   "title": "Executive Board Meeting",
+   "date": "2027-01-25",
+   "start": "18:30",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb16/about/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-28T22:27:35Z"
+  },
+  {
+   "id": "brooklyn-16-board-2027-01-1",
+   "body": "board",
+   "title": "Public Meeting",
+   "date": "2027-01-26",
+   "start": "19:00",
+   "location": "Brownsville Heritage House, 2nd Floor",
+   "address": "581 Mother Gaston Boulevard, Brooklyn, NY 11212",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb16/about/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-28T22:27:35Z"
+  },
+  {
+   "id": "brooklyn-16-fiscal-2027-02-1",
+   "body": "fiscal",
+   "title": "Fiscal \u0026 Policy Work Group",
+   "date": "2027-02-08",
+   "start": "18:30",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb16/about/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-28T22:27:35Z"
+  },
+  {
+   "id": "brooklyn-16-equity-2027-02-1",
+   "body": "equity",
+   "title": "Equity Planning Work Group",
+   "date": "2027-02-09",
+   "start": "18:30",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb16/about/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-28T22:27:35Z"
+  },
+  {
+   "id": "brooklyn-16-seniors-2027-02-1",
+   "body": "seniors",
+   "title": "Senior Citizen Affairs Committee",
+   "date": "2027-02-10",
+   "start": "13:00",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb16/about/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-28T22:27:35Z"
+  },
+  {
+   "id": "brooklyn-16-resident-2027-02-1",
+   "body": "resident",
+   "title": "Community Resident Planning Work Group",
+   "date": "2027-02-11",
+   "start": "18:30",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb16/about/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-28T22:27:35Z"
+  },
+  {
+   "id": "brooklyn-16-seniors-2027-02-2",
+   "body": "seniors",
+   "title": "Senior Citizen Affairs Committee",
+   "date": "2027-02-15",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb16/about/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-28T22:27:35Z"
+  },
+  {
+   "id": "brooklyn-16-other-2027-02-1",
+   "body": "other",
+   "title": "Veterans Affairs Committee",
+   "date": "2027-02-17",
+   "start": "18:30",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb16/about/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-28T22:27:35Z"
+  },
+  {
+   "id": "brooklyn-16-executive-2027-02-1",
+   "body": "executive",
+   "title": "Executive Board Meeting",
+   "date": "2027-02-22",
+   "start": "18:30",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb16/about/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-28T22:27:35Z"
+  },
+  {
+   "id": "brooklyn-16-board-2027-02-1",
+   "body": "board",
+   "title": "Public Meeting",
+   "date": "2027-02-23",
+   "start": "19:00",
+   "location": "Brownsville Heritage House, 2nd Floor",
+   "address": "581 Mother Gaston Boulevard, Brooklyn, NY 11212",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb16/about/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-28T22:27:35Z"
   }
  ]
 }
