@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-27",
+ "checked": "2026-12-28",
  "documents": {
   "https://www.nyc.gov/assets/statenislandcb3/downloads/pdf/2027/CB3_January_2027_Calendar.pdf": {
    "source": "pdf",
-   "read": "2026-12-27",
+   "read": "2026-12-28",
    "hash": "5ef80260a8573ea8f94b5bac3b0c22ac",
    "seen": [
     {
@@ -70,7 +70,7 @@
   },
   "https://www.nyc.gov/site/statenislandcb3/meetings/meetings.page": {
    "source": "page",
-   "read": "2026-12-27",
+   "read": "2026-12-28",
    "seen": null
   }
  },
