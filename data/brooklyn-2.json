@@ -254,8 +254,8 @@
      "date": "2027-01-14",
      "start": "18:00",
      "end": "20:00",
-     "location": "Fort Greene Park Conservancy",
-     "address": "80 Hanson Place, Suite 305, Brooklyn, NY 11217",
+     "location": "Brooklyn CB2 Office",
+     "address": "350 Jay Street, 8th Floor, Brooklyn, NY 11201",
      "status": "confirmed"
     },
     {
@@ -623,14 +623,14 @@
    "date": "2027-01-14",
    "start": "18:00",
    "end": "20:00",
-   "location": "Fort Greene Park Conservancy",
-   "address": "80 Hanson Place, Suite 305, Brooklyn, NY 11217",
+   "location": "Brooklyn CB2 Office",
+   "address": "350 Jay Street, 8th Floor, Brooklyn, NY 11201",
    "status": "confirmed",
    "sources": [
     "https://cbbrooklyn.cityofnewyork.us/cb2/calendar/"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T04:27:18Z"
+   "sequence": 1,
+   "updated": "2026-12-29T16:28:55Z"
   },
   {
    "id": "brooklyn-2-youth-2027-01-1",

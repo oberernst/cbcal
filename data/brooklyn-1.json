@@ -167,6 +167,17 @@
     {
      "source": "events",
      "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "cannabis",
+     "month": "2027-01",
+     "date": "2027-01-07",
+     "start": "19:00",
+     "location": "Brooklyn CB1 District Office",
+     "address": "435 Graham Avenue, Brooklyn, NY 11211",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
      "body": "land",
      "month": "2026-12",
      "date": "2026-12-01",
@@ -672,6 +683,21 @@
    ],
    "sequence": 0,
    "updated": "2026-12-28T21:27:56Z"
+  },
+  {
+   "id": "brooklyn-1-cannabis-2027-01-1",
+   "body": "cannabis",
+   "title": "Cannabis Committee",
+   "date": "2027-01-07",
+   "start": "19:00",
+   "location": "Brooklyn CB1 District Office",
+   "address": "435 Graham Avenue, Brooklyn, NY 11211",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-29T16:28:55Z"
   },
   {
    "id": "brooklyn-1-board-2027-01-1",
