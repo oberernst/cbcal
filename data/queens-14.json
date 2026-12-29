@@ -26,6 +26,14 @@
     {
      "source": "page",
      "url": "https://www.nyc.gov/site/queenscb14/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-12",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb14/calendar/calendar.page",
      "body": "parks",
      "month": "2026-12",
      "date": "2026-12-14",
@@ -92,6 +100,18 @@
    ],
    "sequence": 0,
    "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-14-board-2027-01-1",
+   "body": "board",
+   "title": "Full Board Meeting \u0026 Public Hearing",
+   "date": "2027-01-12",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb14/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-29T21:28:09Z"
   }
  ]
 }

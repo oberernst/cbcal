@@ -156,6 +156,18 @@
     {
      "source": "events",
      "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+     "body": "other",
+     "month": "2027-01",
+     "date": "2027-01-05",
+     "start": "18:00",
+     "title": "ULURP and Landmarks Committee Meeting",
+     "location": "Brooklyn CB1 District Office",
+     "address": "435 Graham Avenue, Brooklyn, NY 11211",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
      "body": "parks",
      "month": "2027-01",
      "date": "2027-01-06",
@@ -668,6 +680,21 @@
    ],
    "sequence": 0,
    "updated": "2026-12-27T03:54:41Z"
+  },
+  {
+   "id": "brooklyn-1-other-2027-01-1",
+   "body": "other",
+   "title": "ULURP and Landmarks Committee Meeting",
+   "date": "2027-01-05",
+   "start": "18:00",
+   "location": "Brooklyn CB1 District Office",
+   "address": "435 Graham Avenue, Brooklyn, NY 11211",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-29T21:28:09Z"
   },
   {
    "id": "brooklyn-1-parks-2027-01-1",
