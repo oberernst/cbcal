@@ -836,6 +836,19 @@
      "location": "METTRA",
      "address": "28-17 Jackson Avenue, Long Island City, NY 11101",
      "status": "confirmed"
+    },
+    {
+     "source": "special",
+     "url": "https://www.nyc.gov/site/queenscb2/calendar/calendar.page",
+     "body": "other",
+     "month": "2027-01",
+     "date": "2027-01-26",
+     "start": "18:30",
+     "end": "19:30",
+     "title": "Walk to a Park Working Group Meeting",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
+     "status": "confirmed"
     }
    ]
   },
@@ -1332,6 +1345,22 @@
    ],
    "sequence": 0,
    "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "queens-2-other-2027-01-2",
+   "body": "other",
+   "title": "Walk to a Park Working Group Meeting",
+   "date": "2027-01-26",
+   "start": "18:30",
+   "end": "19:30",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb2/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-29T15:27:58Z"
   },
   {
    "id": "queens-2-executive-2027-01-1",
