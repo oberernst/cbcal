@@ -53,6 +53,28 @@
      "location": "Brooklyn CB7 Office, 43rd Street entrance",
      "address": "4201 4th Avenue, Brooklyn, NY 11232",
      "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb7/event/cb7-transportation-committee-meeting-january-11/",
+     "body": "transportation",
+     "month": "2027-01",
+     "date": "2027-01-11",
+     "start": "18:30",
+     "end": "20:00",
+     "location": "Brooklyn CB7 Office, 43rd Street entrance",
+     "address": "4201 4th Avenue, Brooklyn, NY 11232",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbrooklyn.cityofnewyork.us/cb7/event/cb7-monthly-board-meeting-january-20/",
+     "body": "board",
+     "month": "2027-01",
+     "date": "2027-01-20",
+     "start": "18:30",
+     "end": "20:00",
+     "status": "confirmed"
     }
    ]
   }
@@ -122,6 +144,41 @@
    ],
    "sequence": 0,
    "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "brooklyn-7-transportation-2027-01-1",
+   "body": "transportation",
+   "title": "Transportation Committee",
+   "date": "2027-01-11",
+   "start": "18:30",
+   "end": "20:00",
+   "location": "Brooklyn CB7 Office, 43rd Street entrance",
+   "address": "4201 4th Avenue, Brooklyn, NY 11232",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb7/event/cb7-transportation-committee-meeting-january-11/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-29T20:28:06Z"
+  },
+  {
+   "id": "brooklyn-7-board-2027-01-1",
+   "body": "board",
+   "title": "Monthly Board Meeting",
+   "date": "2027-01-20",
+   "start": "18:30",
+   "end": "20:00",
+   "location": "Brooklyn CB7 Office, 43rd Street entrance",
+   "address": "4201 4th Avenue, Brooklyn, NY 11232",
+   "status": "confirmed",
+   "problems": [
+    "The board has not posted a place, so this is its usual one"
+   ],
+   "sources": [
+    "https://cbbrooklyn.cityofnewyork.us/cb7/event/cb7-monthly-board-meeting-january-20/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-29T20:28:06Z"
   }
  ]
 }
