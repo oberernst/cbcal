@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-28",
+ "checked": "2026-12-29",
  "documents": {
   "https://www.nyc.gov/assets/bronxcb3/pdf/calendar/2026/2026-September-Calendar.pdf": {
    "source": "pdf",
-   "read": "2026-12-28",
+   "read": "2026-12-29",
    "hash": "d3d68653ab239bd96ce7804c8dc59fe5",
    "seen": [
     {
@@ -59,7 +59,7 @@
   },
   "https://www.nyc.gov/site/bronxcb3/calendar/calendar.page": {
    "source": "page",
-   "read": "2026-12-28",
+   "read": "2026-12-29",
    "seen": null
   }
  },
