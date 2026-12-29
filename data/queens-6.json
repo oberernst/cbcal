@@ -92,6 +92,17 @@
     {
      "source": "calendar",
      "url": "https://www.nyc.gov/site/queenscb6/calendar/calendar.page",
+     "body": "other",
+     "month": "2027-01",
+     "date": "2027-01-12",
+     "start": "19:00",
+     "end": "21:00",
+     "title": "Select Committee for the Rockaway Beach Right of Way",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.nyc.gov/site/queenscb6/calendar/calendar.page",
      "body": "board",
      "month": "2027-01",
      "date": "2027-01-13",
@@ -264,6 +275,20 @@
    ],
    "sequence": 0,
    "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "queens-6-other-2027-01-1",
+   "body": "other",
+   "title": "Select Committee for the Rockaway Beach Right of Way",
+   "date": "2027-01-12",
+   "start": "19:00",
+   "end": "21:00",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb6/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-29T14:28:03Z"
   },
   {
    "id": "queens-6-board-2027-01-1",
