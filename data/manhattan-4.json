@@ -153,9 +153,7 @@
      "date": "2027-01-11",
      "start": "18:30",
      "end": "21:00",
-     "location": "Manhattan CB4 Office",
-     "address": "630 9th Avenue, Suite 208, New York, NY 10036",
-     "status": "confirmed"
+     "status": "cancelled"
     },
     {
      "source": "events",
@@ -686,12 +684,12 @@
    "end": "21:00",
    "location": "Manhattan CB4 Office",
    "address": "630 9th Avenue, Suite 208, New York, NY 10036",
-   "status": "confirmed",
+   "status": "cancelled",
    "sources": [
     "https://cbmanhattan.cityofnewyork.us/cb4/meeting/arts-culture-education-schools-committee-aces-28/"
    ],
-   "sequence": 0,
-   "updated": "2026-12-27T03:24:03Z"
+   "sequence": 1,
+   "updated": "2026-12-29T17:27:49Z"
   },
   {
    "id": "manhattan-4-business-2027-01-1",

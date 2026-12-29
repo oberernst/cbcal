@@ -9,8 +9,8 @@
      "source": "page",
      "url": "https://www.nyc.gov/site/queenscb9/calendar/calendar.page",
      "body": "board",
-     "month": "2026-11",
-     "date": "2026-11-10",
+     "month": "2027-01",
+     "date": "2027-01-12",
      "start": "19:15",
      "location": "Queens Borough Hall, Room 200",
      "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
@@ -20,10 +20,116 @@
      "source": "page",
      "url": "https://www.nyc.gov/site/queenscb9/calendar/calendar.page",
      "body": "board",
-     "month": "2026-12",
-     "date": "2026-12-08",
+     "month": "2027-02",
+     "date": "2027-02-09",
      "start": "19:15",
      "location": "Queens Borough Hall, Room 200",
+     "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb9/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-03",
+     "date": "2027-03-09",
+     "start": "19:15",
+     "location": "Queens Borough Hall, Room 200",
+     "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb9/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-04",
+     "date": "2027-04-13",
+     "start": "19:15",
+     "location": "Queens Borough Hall, Room 200",
+     "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb9/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-05",
+     "date": "2027-05-11",
+     "start": "19:15",
+     "location": "Queens Borough Hall, Room 200",
+     "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb9/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-06",
+     "date": "2027-06-08",
+     "start": "19:15",
+     "location": "Queens Borough Hall, Room 200",
+     "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb9/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-07",
+     "date": "2027-07-13",
+     "start": "19:15",
+     "status": "tentative"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb9/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-08",
+     "date": "2027-08-10",
+     "start": "19:15",
+     "status": "tentative"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb9/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-09",
+     "date": "2027-09-14",
+     "start": "19:15",
+     "location": "Queens Borough Hall, Room 200",
+     "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb9/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-10",
+     "date": "2027-10-12",
+     "start": "19:15",
+     "location": "Queens Borough Hall, Room 200",
+     "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb9/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-11",
+     "date": "2027-11-09",
+     "start": "19:15",
+     "location": "Queens Borough Hall, Room 200",
+     "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
+     "status": "confirmed"
+    },
+    {
+     "source": "page",
+     "url": "https://www.nyc.gov/site/queenscb9/calendar/calendar.page",
+     "body": "board",
+     "month": "2027-12",
+     "date": "2027-12-14",
+     "start": "19:15",
+     "location": "Queens Borough Hall, Helen Marshall Cultural Center",
      "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
      "status": "confirmed"
     }
@@ -60,6 +166,182 @@
    ],
    "sequence": 0,
    "updated": "2026-12-27T03:59:04Z"
+  },
+  {
+   "id": "queens-9-board-2027-01-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-01-12",
+   "start": "19:15",
+   "location": "Queens Borough Hall, Room 200",
+   "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb9/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-29T17:27:49Z"
+  },
+  {
+   "id": "queens-9-board-2027-02-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-02-09",
+   "start": "19:15",
+   "location": "Queens Borough Hall, Room 200",
+   "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb9/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-29T17:27:49Z"
+  },
+  {
+   "id": "queens-9-board-2027-03-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-03-09",
+   "start": "19:15",
+   "location": "Queens Borough Hall, Room 200",
+   "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb9/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-29T17:27:49Z"
+  },
+  {
+   "id": "queens-9-board-2027-04-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-04-13",
+   "start": "19:15",
+   "location": "Queens Borough Hall, Room 200",
+   "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb9/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-29T17:27:49Z"
+  },
+  {
+   "id": "queens-9-board-2027-05-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-05-11",
+   "start": "19:15",
+   "location": "Queens Borough Hall, Room 200",
+   "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb9/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-29T17:27:49Z"
+  },
+  {
+   "id": "queens-9-board-2027-06-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-06-08",
+   "start": "19:15",
+   "location": "Queens Borough Hall, Room 200",
+   "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb9/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-29T17:27:49Z"
+  },
+  {
+   "id": "queens-9-board-2027-07-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-07-13",
+   "start": "19:15",
+   "status": "tentative",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb9/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-29T17:27:49Z"
+  },
+  {
+   "id": "queens-9-board-2027-08-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-08-10",
+   "start": "19:15",
+   "status": "tentative",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb9/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-29T17:27:49Z"
+  },
+  {
+   "id": "queens-9-board-2027-09-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-09-14",
+   "start": "19:15",
+   "location": "Queens Borough Hall, Room 200",
+   "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb9/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-29T17:27:49Z"
+  },
+  {
+   "id": "queens-9-board-2027-10-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-10-12",
+   "start": "19:15",
+   "location": "Queens Borough Hall, Room 200",
+   "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb9/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-29T17:27:49Z"
+  },
+  {
+   "id": "queens-9-board-2027-11-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-11-09",
+   "start": "19:15",
+   "location": "Queens Borough Hall, Room 200",
+   "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb9/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-29T17:27:49Z"
+  },
+  {
+   "id": "queens-9-board-2027-12-1",
+   "body": "board",
+   "title": "Board Meeting",
+   "date": "2027-12-14",
+   "start": "19:15",
+   "location": "Queens Borough Hall, Helen Marshall Cultural Center",
+   "address": "120-55 Queens Boulevard, Kew Gardens, NY 11424",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/queenscb9/calendar/calendar.page"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-29T17:27:49Z"
   }
  ]
 }
