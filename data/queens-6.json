@@ -98,6 +98,8 @@
      "start": "19:00",
      "end": "21:00",
      "title": "Select Committee for the Rockaway Beach Right of Way",
+     "location": "Online",
+     "note": "The board posted a link to join and no room",
      "status": "confirmed"
     },
     {
@@ -283,12 +285,14 @@
    "date": "2027-01-12",
    "start": "19:00",
    "end": "21:00",
+   "location": "Online",
+   "note": "The board posted a link to join and no room",
    "status": "confirmed",
    "sources": [
     "https://www.nyc.gov/site/queenscb6/calendar/calendar.page"
    ],
-   "sequence": 0,
-   "updated": "2026-12-29T14:28:03Z"
+   "sequence": 1,
+   "updated": "2026-12-29T18:32:33Z"
   },
   {
    "id": "queens-6-board-2027-01-1",
