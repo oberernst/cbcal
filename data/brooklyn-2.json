@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "documents": {
   "https://www.googleapis.com/calendar/v3/calendars/bk02public%40gmail.com/events": {
    "source": "calendar",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "seen": [
     {
      "source": "calendar",

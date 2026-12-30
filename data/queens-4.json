@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "documents": {
   "https://www.nyc.gov/assets/queenscb4/data/queenscb4-calendar.csv": {
    "source": "table",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "seen": null
   }
  },

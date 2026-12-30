@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "documents": {
   "https://cb8m.com/data/meetings.json": {
    "source": "meetings",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "seen": [
     {
      "source": "meetings",

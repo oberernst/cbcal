@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "documents": {
   "https://www.nyc.gov/assets/brooklyncb9/data/calendar.csv": {
    "source": "events",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "seen": [
     {
      "source": "events",

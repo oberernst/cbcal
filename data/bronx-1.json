@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "documents": {
   "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2026-CB1-Calendars-5.pdf": {
    "source": "pdf",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "hash": "ef7eee9e8ae74c9983cb8a4cd5eaf028",
    "seen": [
     {
@@ -118,7 +118,7 @@
   },
   "https://www.nyc.gov/assets/bronxcb1/pdf/calendar/-2027-CB1-Calendars-1.pdf": {
    "source": "pdf",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "hash": "9e97baaf93d97b6dfe171ddc10e3426f",
    "seen": [
     {
@@ -235,7 +235,7 @@
   },
   "https://www.nyc.gov/site/bronxcb1/calendar/calendar.page": {
    "source": "page",
-   "read": "2026-12-29",
+   "read": "2026-12-30",
    "seen": null
   }
  },
