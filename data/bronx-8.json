@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "documents": {
   "https://cbbronx.cityofnewyork.us/cb8/wp-json/tribe/events/v1/events?per_page=50\u0026start_date=first+day+of+this+month": {
    "source": "events",
-   "read": "2026-12-30",
+   "read": "2026-12-31",
    "seen": [
     {
      "source": "events",

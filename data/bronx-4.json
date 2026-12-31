@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "documents": {
   "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/2026/November-2026-Calendar.pdf": {
    "source": "pdf",
-   "read": "2026-12-30",
+   "read": "2026-12-31",
    "hash": "a5a16f9198b6ca892fc4a025349e6662",
    "seen": [
     {
@@ -98,7 +98,7 @@
   },
   "https://www.nyc.gov/assets/bronxcb4/downloads/pdf/calendar/2026/October-2026-calendar.pdf": {
    "source": "pdf",
-   "read": "2026-12-30",
+   "read": "2026-12-31",
    "hash": "8a604c9719803eec2bb365f9e020bf21",
    "seen": [
     {
@@ -194,7 +194,7 @@
   },
   "https://www.nyc.gov/site/bronxcb4/calendar/calendar.page": {
    "source": "page",
-   "read": "2026-12-30",
+   "read": "2026-12-31",
    "seen": [
     {
      "source": "page",
