@@ -38,6 +38,18 @@
      "location": "Homecrest Bensonhurst Community Center, 70th Street entrance",
      "address": "6915 15th Avenue, Brooklyn, NY 11228",
      "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://www.brooklyncb11.org/event/general-meeting-and-public-hearings/",
+     "body": "general",
+     "month": "2027-01",
+     "date": "2027-01-14",
+     "start": "19:00",
+     "location": "Health Essential Association",
+     "address": "2336 86th Street, Brooklyn, NY 11214",
+     "note": "Posted as “General Meeting and Public Hearings”",
+     "status": "confirmed"
     }
    ]
   }
@@ -88,6 +100,22 @@
    ],
    "sequence": 0,
    "updated": "2026-12-27T03:37:33Z"
+  },
+  {
+   "id": "brooklyn-11-general-2027-01-1",
+   "body": "general",
+   "title": "General Meeting",
+   "date": "2027-01-14",
+   "start": "19:00",
+   "location": "Health Essential Association",
+   "address": "2336 86th Street, Brooklyn, NY 11214",
+   "note": "Posted as “General Meeting and Public Hearings”",
+   "status": "confirmed",
+   "sources": [
+    "https://www.brooklyncb11.org/event/general-meeting-and-public-hearings/"
+   ],
+   "sequence": 0,
+   "updated": "2026-12-31T00:41:15Z"
   }
  ]
 }
