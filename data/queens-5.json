@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "documents": {
   "https://www.nyc.gov/assets/queenscb5/js/calendar_events.js": {
    "source": "events",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": [
     {
      "source": "events",
@@ -101,52 +101,6 @@
      "body": "board",
      "month": "2027-12",
      "date": "2027-12-08",
-     "start": "19:30",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
-     "body": "sanitation",
-     "month": "2026-11",
-     "date": "2026-11-04",
-     "start": "19:30",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
-     "body": "homeless",
-     "month": "2026-11",
-     "date": "2026-11-12",
-     "start": "19:00",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
-     "body": "zoning",
-     "month": "2026-11",
-     "date": "2026-11-16",
-     "start": "19:30",
-     "note": "Posted as “Zoning and Land Use Review and Housing Services Committees”",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
-     "body": "board",
-     "month": "2026-11",
-     "date": "2026-11-18",
-     "start": "19:30",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/queenscb5/calendar/calendar.page",
-     "body": "transportation",
-     "month": "2026-11",
-     "date": "2026-11-24",
      "start": "19:30",
      "status": "confirmed"
     },

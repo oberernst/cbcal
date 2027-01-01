@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "documents": {
   "https://www.nyc.gov/assets/brooklyncb18/js/calendar-events.js": {
    "source": "events",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": [
     {
      "source": "events",
@@ -99,61 +99,6 @@
      "body": "board",
      "month": "2026-12",
      "date": "2026-12-16",
-     "start": "19:00",
-     "location": "Online",
-     "note": "The board posted a link to join and no room",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page",
-     "body": "bylaws",
-     "month": "2026-11",
-     "date": "2026-11-10",
-     "start": "18:15",
-     "location": "Brooklyn CB18 Office",
-     "address": "1097 Bergen Avenue, Brooklyn, NY 11234",
-     "note": "Posted as “AD HOC Bylaws \u0026 Policies Committee Meeting (Members Only)”",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page",
-     "body": "sla",
-     "month": "2026-11",
-     "date": "2026-11-16",
-     "start": "18:30",
-     "location": "Brooklyn CB18 Office",
-     "address": "1097 Bergen Avenue, Brooklyn, NY 11234",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page",
-     "body": "parks",
-     "month": "2026-11",
-     "date": "2026-11-16",
-     "start": "16:00",
-     "location": "Aviator/Floyd Bennett Field, Brooklyn, NY 11234",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page",
-     "body": "landmarks",
-     "month": "2026-11",
-     "date": "2026-11-16",
-     "start": "19:00",
-     "location": "Brooklyn CB18 Office",
-     "address": "1097 Bergen Avenue, Brooklyn, NY 11234",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page",
-     "body": "board",
-     "month": "2026-11",
-     "date": "2026-11-18",
      "start": "19:00",
      "location": "Online",
      "note": "The board posted a link to join and no room",

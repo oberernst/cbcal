@@ -1,118 +1,10 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "documents": {
   "https://www.googleapis.com/calendar/v3/calendars/bkcb5cc%40gmail.com/events": {
    "source": "calendar",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": [
-    {
-     "source": "calendar",
-     "url": "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page",
-     "body": "cannabis",
-     "month": "2026-11",
-     "date": "2026-11-02",
-     "start": "18:30",
-     "end": "20:30",
-     "location": "Brooklyn CB5 Office",
-     "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page",
-     "body": "parks",
-     "month": "2026-11",
-     "date": "2026-11-03",
-     "start": "18:00",
-     "end": "20:00",
-     "location": "Brooklyn CB5 Office",
-     "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page",
-     "body": "education",
-     "month": "2026-11",
-     "date": "2026-11-05",
-     "start": "18:30",
-     "end": "20:30",
-     "location": "Brooklyn CB5 Office",
-     "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page",
-     "body": "safety",
-     "month": "2026-11",
-     "date": "2026-11-09",
-     "start": "18:30",
-     "end": "20:30",
-     "location": "Brooklyn CB5 Office",
-     "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page",
-     "body": "health",
-     "month": "2026-11",
-     "date": "2026-11-10",
-     "start": "18:30",
-     "end": "20:30",
-     "location": "Brooklyn CB5 Office",
-     "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page",
-     "body": "economic",
-     "month": "2026-11",
-     "date": "2026-11-11",
-     "start": "18:30",
-     "end": "20:30",
-     "location": "Brooklyn CB5 Office",
-     "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page",
-     "body": "transportation",
-     "month": "2026-11",
-     "date": "2026-11-16",
-     "start": "18:00",
-     "end": "20:00",
-     "location": "Brooklyn CB5 Office",
-     "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page",
-     "body": "land",
-     "month": "2026-11",
-     "date": "2026-11-17",
-     "start": "18:30",
-     "end": "20:30",
-     "location": "Brooklyn CB5 Office",
-     "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page",
-     "body": "board",
-     "month": "2026-11",
-     "date": "2026-11-18",
-     "start": "18:30",
-     "end": "20:30",
-     "location": "Brooklyn CB5 Office",
-     "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
-     "status": "confirmed"
-    },
     {
      "source": "calendar",
      "url": "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page",
@@ -863,6 +755,102 @@
      "body": "board",
      "month": "2027-06",
      "date": "2027-06-23",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Brooklyn CB5 Office",
+     "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page",
+     "body": "education",
+     "month": "2027-07",
+     "date": "2027-07-01",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Brooklyn CB5 Office",
+     "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page",
+     "body": "parks",
+     "month": "2027-07",
+     "date": "2027-07-06",
+     "start": "18:00",
+     "end": "20:00",
+     "location": "Brooklyn CB5 Office",
+     "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page",
+     "body": "safety",
+     "month": "2027-07",
+     "date": "2027-07-12",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Brooklyn CB5 Office",
+     "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page",
+     "body": "health",
+     "month": "2027-07",
+     "date": "2027-07-13",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Brooklyn CB5 Office",
+     "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page",
+     "body": "economic",
+     "month": "2027-07",
+     "date": "2027-07-14",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Brooklyn CB5 Office",
+     "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page",
+     "body": "transportation",
+     "month": "2027-07",
+     "date": "2027-07-19",
+     "start": "18:00",
+     "end": "20:00",
+     "location": "Brooklyn CB5 Office",
+     "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page",
+     "body": "land",
+     "month": "2027-07",
+     "date": "2027-07-20",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Brooklyn CB5 Office",
+     "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page",
+     "body": "board",
+     "month": "2027-07",
+     "date": "2027-07-28",
      "start": "18:30",
      "end": "20:30",
      "location": "Brooklyn CB5 Office",
@@ -2024,6 +2012,134 @@
    ],
    "sequence": 0,
    "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "brooklyn-5-education-2027-07-1",
+   "body": "education",
+   "title": "Education \u0026 Youth Services Committee",
+   "date": "2027-07-01",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Brooklyn CB5 Office",
+   "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "brooklyn-5-parks-2027-07-1",
+   "body": "parks",
+   "title": "Parks, Sanitation \u0026 Environment Committee",
+   "date": "2027-07-06",
+   "start": "18:00",
+   "end": "20:00",
+   "location": "Brooklyn CB5 Office",
+   "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "brooklyn-5-safety-2027-07-1",
+   "body": "safety",
+   "title": "Public Safety \u0026 Quality of Life Committee",
+   "date": "2027-07-12",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Brooklyn CB5 Office",
+   "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "brooklyn-5-health-2027-07-1",
+   "body": "health",
+   "title": "Aging, Health \u0026 Social Services Committee",
+   "date": "2027-07-13",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Brooklyn CB5 Office",
+   "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "brooklyn-5-economic-2027-07-1",
+   "body": "economic",
+   "title": "Economic Development, IBZ \u0026 BIDs Committee",
+   "date": "2027-07-14",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Brooklyn CB5 Office",
+   "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "brooklyn-5-transportation-2027-07-1",
+   "body": "transportation",
+   "title": "Transportation \u0026 TLC Committee",
+   "date": "2027-07-19",
+   "start": "18:00",
+   "end": "20:00",
+   "location": "Brooklyn CB5 Office",
+   "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "brooklyn-5-land-2027-07-1",
+   "body": "land",
+   "title": "Land Use \u0026 Housing Committee",
+   "date": "2027-07-20",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Brooklyn CB5 Office",
+   "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "brooklyn-5-board-2027-07-1",
+   "body": "board",
+   "title": "General Board Meeting",
+   "date": "2027-07-28",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Brooklyn CB5 Office",
+   "address": "127 Pennsylvania Avenue, Brooklyn, NY 11207",
+   "status": "confirmed",
+   "sources": [
+    "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
   }
  ]
 }

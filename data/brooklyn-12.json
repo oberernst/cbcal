@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "documents": {
   "https://www.nyc.gov/site/brooklyncb12/index.page": {
    "source": "page",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": [
     {
      "source": "page",
@@ -85,6 +85,19 @@
    "projected": true,
    "sequence": 0,
    "updated": "2026-12-27T04:43:11Z"
+  },
+  {
+   "id": "brooklyn-12-board-2027-03-1",
+   "body": "board",
+   "title": "Board Meeting \u0026 Public Hearing",
+   "date": "2027-03-23",
+   "start": "19:00",
+   "location": "Amico Senior Center",
+   "address": "5901 13th Avenue, Brooklyn, NY 11219",
+   "status": "tentative",
+   "projected": true,
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
   }
  ]
 }

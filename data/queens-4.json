@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "documents": {
   "https://www.nyc.gov/assets/queenscb4/data/queenscb4-calendar.csv": {
    "source": "table",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": null
   }
  },
@@ -29,6 +29,17 @@
    "projected": true,
    "sequence": 0,
    "updated": "2026-12-27T04:07:58Z"
+  },
+  {
+   "id": "queens-4-board-2027-03-1",
+   "body": "board",
+   "title": "Board Meeting \u0026 Public Hearing",
+   "date": "2027-03-09",
+   "start": "19:00",
+   "status": "tentative",
+   "projected": true,
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
   }
  ]
 }

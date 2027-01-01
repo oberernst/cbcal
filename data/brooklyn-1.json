@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "documents": {
   "https://www.nyc.gov/assets/brooklyncb1/js/calendar-events.js": {
    "source": "events",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": [
     {
      "source": "events",
@@ -276,119 +276,6 @@
      "location": "Brooklyn CB1 District Office",
      "address": "435 Graham Avenue, Brooklyn, NY 11211",
      "status": "cancelled"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
-     "body": "land",
-     "month": "2026-11",
-     "date": "2026-11-02",
-     "start": "18:00",
-     "location": "Brooklyn CB1 District Office",
-     "address": "435 Graham Avenue, Brooklyn, NY 11211",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
-     "body": "other",
-     "month": "2026-11",
-     "date": "2026-11-04",
-     "start": "18:00",
-     "title": "Attendance Committee Meeting",
-     "location": "Brooklyn CB1 District Office",
-     "address": "435 Graham Avenue, Brooklyn, NY 11211",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
-     "body": "youth",
-     "month": "2026-11",
-     "date": "2026-11-05",
-     "start": "17:30",
-     "location": "Brooklyn CB1 District Office",
-     "address": "435 Graham Avenue, Brooklyn, NY 11211",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
-     "body": "board",
-     "month": "2026-11",
-     "date": "2026-11-10",
-     "start": "18:00",
-     "location": "Borinquen Plaza Senior Center",
-     "address": "80 Seigel Street, Brooklyn, NY 11206",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
-     "body": "parks",
-     "month": "2026-11",
-     "date": "2026-11-12",
-     "start": "18:00",
-     "location": "Bushwick Inlet Park Office",
-     "address": "86 Kent Avenue, Brooklyn, NY 11249",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
-     "body": "transportation",
-     "month": "2026-11",
-     "date": "2026-11-17",
-     "start": "18:30",
-     "location": "Polish \u0026 Slavic Center",
-     "address": "176 Java Street, Brooklyn, NY 11222",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
-     "body": "executive",
-     "month": "2026-11",
-     "date": "2026-11-18",
-     "start": "17:30",
-     "location": "Brooklyn CB1 District Office",
-     "address": "435 Graham Avenue, Brooklyn, NY 11211",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
-     "body": "sla",
-     "month": "2026-11",
-     "date": "2026-11-19",
-     "start": "18:30",
-     "location": "Polish \u0026 Slavic Center",
-     "address": "176 Java Street, Brooklyn, NY 11222",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
-     "body": "other",
-     "month": "2026-11",
-     "date": "2026-11-23",
-     "start": "18:00",
-     "title": "AD HOC Social Media Committee Meeting",
-     "location": "Brooklyn CB1 District Office",
-     "address": "435 Graham Avenue, Brooklyn, NY 11211",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
-     "body": "other",
-     "month": "2026-11",
-     "date": "2026-11-30",
-     "start": "18:00",
-     "title": "By-Laws Committee Meeting",
-     "location": "Brooklyn CB1 District Office",
-     "address": "435 Graham Avenue, Brooklyn, NY 11211",
-     "status": "confirmed"
     }
    ]
   }

@@ -1,127 +1,10 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "documents": {
   "https://www.googleapis.com/calendar/v3/calendars/u0jm9q72uejq6doel8n061pngs%40group.calendar.google.com/events": {
    "source": "calendar",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": [
-    {
-     "source": "calendar",
-     "url": "https://www.brooklyncb8.org/meetings/",
-     "body": "sla",
-     "month": "2026-11",
-     "date": "2026-11-02",
-     "start": "18:30",
-     "end": "20:30",
-     "location": "Stuypark House",
-     "address": "77 New York Avenue, Brooklyn, NY 11216",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.brooklyncb8.org/meetings/",
-     "body": "parks",
-     "month": "2026-11",
-     "date": "2026-11-03",
-     "start": "18:00",
-     "end": "19:00",
-     "location": "Brower Park Library, Brooklyn Children’s Museum",
-     "address": "155 Brooklyn Avenue, Brooklyn, NY 11213",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.brooklyncb8.org/meetings/",
-     "body": "land",
-     "month": "2026-11",
-     "date": "2026-11-05",
-     "start": "17:30",
-     "end": "18:30",
-     "status": "cancelled"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.brooklyncb8.org/meetings/",
-     "body": "economic",
-     "month": "2026-11",
-     "date": "2026-11-10",
-     "start": "18:00",
-     "end": "19:30",
-     "location": "Brower Park Library, Brooklyn Children’s Museum",
-     "address": "155 Brooklyn Avenue, Brooklyn, NY 11213",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.brooklyncb8.org/meetings/",
-     "body": "seniors",
-     "month": "2026-11",
-     "date": "2026-11-11",
-     "start": "18:00",
-     "end": "20:00",
-     "location": "Crown Heights Apartments",
-     "address": "1055 St. Johns Place, Brooklyn, NY 11213",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.brooklyncb8.org/meetings/",
-     "body": "board",
-     "month": "2026-11",
-     "date": "2026-11-12",
-     "start": "18:00",
-     "end": "20:30",
-     "location": "Brooklyn Children’s Museum",
-     "address": "145 Brooklyn Avenue, Brooklyn, NY 11213",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.brooklyncb8.org/meetings/",
-     "body": "veterans",
-     "month": "2026-11",
-     "date": "2026-11-18",
-     "start": "18:30",
-     "end": "19:30",
-     "location": "Online",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.brooklyncb8.org/meetings/",
-     "body": "health",
-     "month": "2026-11",
-     "date": "2026-11-19",
-     "start": "18:00",
-     "end": "19:00",
-     "location": "Brooklyn CB8 Office",
-     "address": "1291 St. Marks Avenue, Brooklyn, NY 11213",
-     "status": "cancelled"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.brooklyncb8.org/meetings/",
-     "body": "safety",
-     "month": "2026-11",
-     "date": "2026-11-23",
-     "start": "18:30",
-     "end": "19:30",
-     "location": "77th Precinct",
-     "address": "127 Utica Avenue, Brooklyn, NY 11213",
-     "status": "cancelled"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.brooklyncb8.org/meetings/",
-     "body": "environment",
-     "month": "2026-11",
-     "date": "2026-11-24",
-     "start": "18:00",
-     "end": "19:30",
-     "location": "Brower Park Library, Brooklyn Children’s Museum",
-     "address": "155 Brooklyn Avenue, Brooklyn, NY 11213",
-     "status": "confirmed"
-    },
     {
      "source": "calendar",
      "url": "https://www.brooklyncb8.org/meetings/",
@@ -942,6 +825,113 @@
      "end": "19:30",
      "location": "77th Precinct",
      "address": "127 Utica Avenue, Brooklyn, NY 11213",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.brooklyncb8.org/meetings/",
+     "body": "land",
+     "month": "2027-07",
+     "date": "2027-07-01",
+     "start": "18:30",
+     "end": "20:00",
+     "location": "Stuypark House",
+     "address": "77 New York Avenue, Brooklyn, NY 11216",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.brooklyncb8.org/meetings/",
+     "body": "sla",
+     "month": "2027-07",
+     "date": "2027-07-05",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Stuypark House",
+     "address": "77 New York Avenue, Brooklyn, NY 11216",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.brooklyncb8.org/meetings/",
+     "body": "parks",
+     "month": "2027-07",
+     "date": "2027-07-06",
+     "start": "18:00",
+     "end": "19:00",
+     "location": "Brower Park Library, Brooklyn Children’s Museum",
+     "address": "155 Brooklyn Avenue, Brooklyn, NY 11213",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.brooklyncb8.org/meetings/",
+     "body": "seniors",
+     "month": "2027-07",
+     "date": "2027-07-07",
+     "start": "18:00",
+     "end": "20:00",
+     "location": "Crown Heights Apartments",
+     "address": "1055 St. Johns Place, Brooklyn, NY 11213",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.brooklyncb8.org/meetings/",
+     "body": "economic",
+     "month": "2027-07",
+     "date": "2027-07-13",
+     "start": "18:00",
+     "end": "19:30",
+     "location": "Brower Park Library, Brooklyn Children’s Museum",
+     "address": "155 Brooklyn Avenue, Brooklyn, NY 11213",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.brooklyncb8.org/meetings/",
+     "body": "health",
+     "month": "2027-07",
+     "date": "2027-07-15",
+     "start": "18:00",
+     "end": "19:00",
+     "location": "Brooklyn CB8 Office",
+     "address": "1291 St. Marks Avenue, Brooklyn, NY 11213",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.brooklyncb8.org/meetings/",
+     "body": "veterans",
+     "month": "2027-07",
+     "date": "2027-07-21",
+     "start": "18:30",
+     "end": "19:30",
+     "location": "Online",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.brooklyncb8.org/meetings/",
+     "body": "safety",
+     "month": "2027-07",
+     "date": "2027-07-26",
+     "start": "18:30",
+     "end": "19:30",
+     "location": "77th Precinct",
+     "address": "127 Utica Avenue, Brooklyn, NY 11213",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.brooklyncb8.org/meetings/",
+     "body": "environment",
+     "month": "2027-07",
+     "date": "2027-07-27",
+     "start": "18:00",
+     "end": "19:30",
+     "location": "Brower Park Library, Brooklyn Children’s Museum",
+     "address": "155 Brooklyn Avenue, Brooklyn, NY 11213",
      "status": "confirmed"
     }
    ]
@@ -2202,6 +2192,149 @@
    ],
    "sequence": 0,
    "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "brooklyn-8-land-2027-07-1",
+   "body": "land",
+   "title": "Housing \u0026 Land Use Committee",
+   "date": "2027-07-01",
+   "start": "18:30",
+   "end": "20:00",
+   "location": "Stuypark House",
+   "address": "77 New York Avenue, Brooklyn, NY 11216",
+   "status": "confirmed",
+   "sources": [
+    "https://www.brooklyncb8.org/meetings/"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "brooklyn-8-sla-2027-07-1",
+   "body": "sla",
+   "title": "SLA \u0026 Sidewalk Cafe Review Committee",
+   "date": "2027-07-05",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Stuypark House",
+   "address": "77 New York Avenue, Brooklyn, NY 11216",
+   "status": "confirmed",
+   "sources": [
+    "https://www.brooklyncb8.org/meetings/"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "brooklyn-8-parks-2027-07-1",
+   "body": "parks",
+   "title": "Parks, Youth \u0026 Education Committee",
+   "date": "2027-07-06",
+   "start": "18:00",
+   "end": "19:00",
+   "location": "Brower Park Library, Brooklyn Children’s Museum",
+   "address": "155 Brooklyn Avenue, Brooklyn, NY 11213",
+   "status": "confirmed",
+   "sources": [
+    "https://www.brooklyncb8.org/meetings/"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "brooklyn-8-seniors-2027-07-1",
+   "body": "seniors",
+   "title": "Seniors Committee",
+   "date": "2027-07-07",
+   "start": "18:00",
+   "end": "20:00",
+   "location": "Crown Heights Apartments",
+   "address": "1055 St. Johns Place, Brooklyn, NY 11213",
+   "status": "confirmed",
+   "sources": [
+    "https://www.brooklyncb8.org/meetings/"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "brooklyn-8-economic-2027-07-1",
+   "body": "economic",
+   "title": "Economic Development Committee",
+   "date": "2027-07-13",
+   "start": "18:00",
+   "end": "19:30",
+   "location": "Brower Park Library, Brooklyn Children’s Museum",
+   "address": "155 Brooklyn Avenue, Brooklyn, NY 11213",
+   "status": "confirmed",
+   "sources": [
+    "https://www.brooklyncb8.org/meetings/"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "brooklyn-8-health-2027-07-1",
+   "body": "health",
+   "title": "Health/Human Services Committee",
+   "date": "2027-07-15",
+   "start": "18:00",
+   "end": "19:00",
+   "location": "Brooklyn CB8 Office",
+   "address": "1291 St. Marks Avenue, Brooklyn, NY 11213",
+   "status": "confirmed",
+   "sources": [
+    "https://www.brooklyncb8.org/meetings/"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "brooklyn-8-veterans-2027-07-1",
+   "body": "veterans",
+   "title": "Veterans Committee",
+   "date": "2027-07-21",
+   "start": "18:30",
+   "end": "19:30",
+   "location": "Online",
+   "status": "confirmed",
+   "sources": [
+    "https://www.brooklyncb8.org/meetings/"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "brooklyn-8-safety-2027-07-1",
+   "body": "safety",
+   "title": "Public Safety Committee",
+   "date": "2027-07-26",
+   "start": "18:30",
+   "end": "19:30",
+   "location": "77th Precinct",
+   "address": "127 Utica Avenue, Brooklyn, NY 11213",
+   "status": "confirmed",
+   "sources": [
+    "https://www.brooklyncb8.org/meetings/"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "brooklyn-8-environment-2027-07-1",
+   "body": "environment",
+   "title": "Environment, Sanitation \u0026 Transportation Committee",
+   "date": "2027-07-27",
+   "start": "18:00",
+   "end": "19:30",
+   "location": "Brower Park Library, Brooklyn Children’s Museum",
+   "address": "155 Brooklyn Avenue, Brooklyn, NY 11213",
+   "status": "confirmed",
+   "sources": [
+    "https://www.brooklyncb8.org/meetings/"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
   }
  ]
 }

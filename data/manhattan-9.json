@@ -1,154 +1,10 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "documents": {
   "https://www.googleapis.com/calendar/v3/calendars/g4b54u7hbpp1b6p63gp0n97448%40group.calendar.google.com/events": {
    "source": "calendar",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": [
-    {
-     "source": "calendar",
-     "url": "https://www.cb9m.org/cal_events",
-     "body": "health",
-     "month": "2026-11",
-     "date": "2026-11-02",
-     "start": "18:30",
-     "end": "20:30",
-     "location": "Manhattan CB9 Office",
-     "address": "3295 Broadway, New York, NY 10027",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.cb9m.org/cal_events",
-     "body": "arts",
-     "month": "2026-11",
-     "date": "2026-11-02",
-     "start": "18:30",
-     "end": "20:30",
-     "location": "Manhattan CB9 Office",
-     "address": "3295 Broadway, New York, NY 10027",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.cb9m.org/cal_events",
-     "body": "landmarks",
-     "month": "2026-11",
-     "date": "2026-11-04",
-     "start": "18:30",
-     "end": "20:30",
-     "location": "Manhattan CB9 Office",
-     "address": "3295 Broadway, New York, NY 10027",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.cb9m.org/cal_events",
-     "body": "economic",
-     "month": "2026-11",
-     "date": "2026-11-05",
-     "start": "18:30",
-     "end": "20:30",
-     "location": "Manhattan CB9 Office",
-     "address": "3295 Broadway, New York, NY 10027",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.cb9m.org/cal_events",
-     "body": "transportation",
-     "month": "2026-11",
-     "date": "2026-11-09",
-     "start": "18:30",
-     "end": "20:30",
-     "location": "Manhattan CB9 Office",
-     "address": "3295 Broadway, New York, NY 10027",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.cb9m.org/cal_events",
-     "body": "seniors",
-     "month": "2026-11",
-     "date": "2026-11-10",
-     "start": "11:00",
-     "end": "13:00",
-     "location": "Manhattan CB9 Office",
-     "address": "3295 Broadway, New York, NY 10027",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.cb9m.org/cal_events",
-     "body": "youth",
-     "month": "2026-11",
-     "date": "2026-11-10",
-     "start": "18:30",
-     "end": "19:30",
-     "location": "Manhattan CB9 Office",
-     "address": "3295 Broadway, New York, NY 10027",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.cb9m.org/cal_events",
-     "body": "housing",
-     "month": "2026-11",
-     "date": "2026-11-10",
-     "start": "18:30",
-     "end": "20:30",
-     "location": "Manhattan CB9 Office",
-     "address": "3295 Broadway, New York, NY 10027",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.cb9m.org/cal_events",
-     "body": "executive",
-     "month": "2026-11",
-     "date": "2026-11-12",
-     "start": "18:30",
-     "end": "20:30",
-     "location": "Manhattan CB9 Office",
-     "address": "3295 Broadway, New York, NY 10027",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.cb9m.org/cal_events",
-     "body": "board",
-     "month": "2026-11",
-     "date": "2026-11-19",
-     "start": "18:30",
-     "end": "21:00",
-     "location": "The Forum at Columbia University",
-     "address": "601 West 125th Street, New York, NY 10027",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.cb9m.org/cal_events",
-     "body": "strategic",
-     "month": "2026-11",
-     "date": "2026-11-24",
-     "start": "18:30",
-     "end": "20:30",
-     "location": "Manhattan CB9 Office",
-     "address": "3295 Broadway, New York, NY 10027",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://www.cb9m.org/cal_events",
-     "body": "cannabis",
-     "month": "2026-11",
-     "date": "2026-11-24",
-     "start": "18:30",
-     "end": "20:30",
-     "location": "Manhattan CB9 Office",
-     "address": "3295 Broadway, New York, NY 10027",
-     "status": "confirmed"
-    },
     {
      "source": "calendar",
      "url": "https://www.cb9m.org/cal_events",
@@ -1187,6 +1043,162 @@
      "body": "lgbtq",
      "month": "2027-06",
      "date": "2027-06-24",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB9 Office",
+     "address": "3295 Broadway, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.cb9m.org/cal_events",
+     "body": "transportation",
+     "month": "2027-07",
+     "date": "2027-07-01",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB9 Office",
+     "address": "3295 Broadway, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.cb9m.org/cal_events",
+     "body": "health",
+     "month": "2027-07",
+     "date": "2027-07-05",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB9 Office",
+     "address": "3295 Broadway, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.cb9m.org/cal_events",
+     "body": "arts",
+     "month": "2027-07",
+     "date": "2027-07-05",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB9 Office",
+     "address": "3295 Broadway, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.cb9m.org/cal_events",
+     "body": "seniors",
+     "month": "2027-07",
+     "date": "2027-07-06",
+     "start": "11:00",
+     "end": "13:00",
+     "location": "Manhattan CB9 Office",
+     "address": "3295 Broadway, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.cb9m.org/cal_events",
+     "body": "economic",
+     "month": "2027-07",
+     "date": "2027-07-06",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB9 Office",
+     "address": "3295 Broadway, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.cb9m.org/cal_events",
+     "body": "landmarks",
+     "month": "2027-07",
+     "date": "2027-07-07",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB9 Office",
+     "address": "3295 Broadway, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.cb9m.org/cal_events",
+     "body": "executive",
+     "month": "2027-07",
+     "date": "2027-07-08",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB9 Office",
+     "address": "3295 Broadway, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.cb9m.org/cal_events",
+     "body": "youth",
+     "month": "2027-07",
+     "date": "2027-07-13",
+     "start": "18:30",
+     "end": "19:30",
+     "location": "Manhattan CB9 Office",
+     "address": "3295 Broadway, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.cb9m.org/cal_events",
+     "body": "housing",
+     "month": "2027-07",
+     "date": "2027-07-13",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB9 Office",
+     "address": "3295 Broadway, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.cb9m.org/cal_events",
+     "body": "board",
+     "month": "2027-07",
+     "date": "2027-07-15",
+     "start": "18:30",
+     "end": "21:00",
+     "location": "The Forum at Columbia University",
+     "address": "601 West 125th Street, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.cb9m.org/cal_events",
+     "body": "strategic",
+     "month": "2027-07",
+     "date": "2027-07-20",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB9 Office",
+     "address": "3295 Broadway, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.cb9m.org/cal_events",
+     "body": "cannabis",
+     "month": "2027-07",
+     "date": "2027-07-22",
+     "start": "18:30",
+     "end": "20:30",
+     "location": "Manhattan CB9 Office",
+     "address": "3295 Broadway, New York, NY 10027",
+     "status": "confirmed"
+    },
+    {
+     "source": "calendar",
+     "url": "https://www.cb9m.org/cal_events",
+     "body": "lgbtq",
+     "month": "2027-07",
+     "date": "2027-07-22",
      "start": "18:30",
      "end": "20:30",
      "location": "Manhattan CB9 Office",
@@ -2780,6 +2792,214 @@
    ],
    "sequence": 0,
    "updated": "2026-12-27T04:27:18Z"
+  },
+  {
+   "id": "manhattan-9-transportation-2027-07-1",
+   "body": "transportation",
+   "title": "Uniformed Services \u0026 Transportation Committee",
+   "date": "2027-07-01",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB9 Office",
+   "address": "3295 Broadway, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://www.cb9m.org/cal_events"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "manhattan-9-arts-2027-07-1",
+   "body": "arts",
+   "title": "Arts \u0026 Culture Committee",
+   "date": "2027-07-05",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB9 Office",
+   "address": "3295 Broadway, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://www.cb9m.org/cal_events"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "manhattan-9-health-2027-07-1",
+   "body": "health",
+   "title": "Health \u0026 Environment Committee",
+   "date": "2027-07-05",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB9 Office",
+   "address": "3295 Broadway, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://www.cb9m.org/cal_events"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "manhattan-9-seniors-2027-07-1",
+   "body": "seniors",
+   "title": "Senior Actions Committee",
+   "date": "2027-07-06",
+   "start": "11:00",
+   "end": "13:00",
+   "location": "Manhattan CB9 Office",
+   "address": "3295 Broadway, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://www.cb9m.org/cal_events"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "manhattan-9-economic-2027-07-1",
+   "body": "economic",
+   "title": "Economic Development \u0026 Harlem Piers Committee",
+   "date": "2027-07-06",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB9 Office",
+   "address": "3295 Broadway, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://www.cb9m.org/cal_events"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "manhattan-9-landmarks-2027-07-1",
+   "body": "landmarks",
+   "title": "Landmarks Preservation \u0026 Parks Committee",
+   "date": "2027-07-07",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB9 Office",
+   "address": "3295 Broadway, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://www.cb9m.org/cal_events"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "manhattan-9-executive-2027-07-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2027-07-08",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB9 Office",
+   "address": "3295 Broadway, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://www.cb9m.org/cal_events"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "manhattan-9-housing-2027-07-1",
+   "body": "housing",
+   "title": "Housing, Land Use \u0026 Zoning Committee",
+   "date": "2027-07-13",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB9 Office",
+   "address": "3295 Broadway, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://www.cb9m.org/cal_events"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "manhattan-9-youth-2027-07-1",
+   "body": "youth",
+   "title": "Youth, Education \u0026 Libraries Committee",
+   "date": "2027-07-13",
+   "start": "18:30",
+   "end": "19:30",
+   "location": "Manhattan CB9 Office",
+   "address": "3295 Broadway, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://www.cb9m.org/cal_events"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "manhattan-9-board-2027-07-1",
+   "body": "board",
+   "title": "General Board Meeting",
+   "date": "2027-07-15",
+   "start": "18:30",
+   "end": "21:00",
+   "location": "The Forum at Columbia University",
+   "address": "601 West 125th Street, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://www.cb9m.org/cal_events"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "manhattan-9-strategic-2027-07-1",
+   "body": "strategic",
+   "title": "Strategic Planning Committee",
+   "date": "2027-07-20",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB9 Office",
+   "address": "3295 Broadway, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://www.cb9m.org/cal_events"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "manhattan-9-cannabis-2027-07-1",
+   "body": "cannabis",
+   "title": "Cannabis Task Force",
+   "date": "2027-07-22",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB9 Office",
+   "address": "3295 Broadway, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://www.cb9m.org/cal_events"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
+  },
+  {
+   "id": "manhattan-9-lgbtq-2027-07-1",
+   "body": "lgbtq",
+   "title": "SGL/LGBTQ+ Task Force",
+   "date": "2027-07-22",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Manhattan CB9 Office",
+   "address": "3295 Broadway, New York, NY 10027",
+   "status": "confirmed",
+   "sources": [
+    "https://www.cb9m.org/cal_events"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T05:30:04Z"
   }
  ]
 }

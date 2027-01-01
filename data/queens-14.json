@@ -1,19 +1,10 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "documents": {
   "https://www.nyc.gov/site/queenscb14/calendar/calendar.page": {
    "source": "page",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": [
-    {
-     "source": "page",
-     "url": "https://www.nyc.gov/site/queenscb14/calendar/calendar.page",
-     "body": "board",
-     "month": "2026-11",
-     "date": "2026-11-10",
-     "start": "19:00",
-     "status": "confirmed"
-    },
     {
      "source": "page",
      "url": "https://www.nyc.gov/site/queenscb14/calendar/calendar.page",
@@ -37,14 +28,6 @@
      "body": "parks",
      "month": "2026-12",
      "date": "2026-12-14",
-     "status": "confirmed"
-    },
-    {
-     "source": "page",
-     "url": "https://www.nyc.gov/site/queenscb14/calendar/calendar.page",
-     "body": "housing",
-     "month": "2026-11",
-     "date": "2026-11-02",
      "status": "confirmed"
     }
    ]

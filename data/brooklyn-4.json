@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "documents": {
   "https://www.nyc.gov/assets/brooklyncb4/js/calendar-events.js": {
    "source": "events",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": [
     {
      "source": "events",
@@ -77,72 +77,6 @@
      "body": "board",
      "month": "2026-12",
      "date": "2026-12-16",
-     "start": "18:00",
-     "location": "Online",
-     "note": "The board posted a link to join and no room",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/brooklyncb4/calendar/calendar.page",
-     "body": "executive",
-     "month": "2026-11",
-     "date": "2026-11-04",
-     "start": "18:00",
-     "location": "Online",
-     "note": "The board posted a link to join and no room",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/brooklyncb4/calendar/calendar.page",
-     "body": "licenses",
-     "month": "2026-11",
-     "date": "2026-11-10",
-     "start": "18:00",
-     "location": "Online",
-     "note": "The board posted a link to join and no room",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/brooklyncb4/calendar/calendar.page",
-     "body": "civic",
-     "month": "2026-11",
-     "date": "2026-11-12",
-     "start": "18:00",
-     "location": "Online",
-     "note": "The board posted a link to join and no room",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/brooklyncb4/calendar/calendar.page",
-     "body": "board",
-     "month": "2026-11",
-     "date": "2026-11-18",
-     "start": "18:00",
-     "location": "Online",
-     "note": "The board posted a link to join and no room",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/brooklyncb4/calendar/calendar.page",
-     "body": "environment",
-     "month": "2026-11",
-     "date": "2026-11-23",
-     "start": "18:00",
-     "location": "Online",
-     "note": "The board posted a link to join and no room",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://www.nyc.gov/site/brooklyncb4/calendar/calendar.page",
-     "body": "economic",
-     "month": "2026-11",
-     "date": "2026-11-30",
      "start": "18:00",
      "location": "Online",
      "note": "The board posted a link to join and no room",

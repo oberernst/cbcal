@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "documents": {
   "https://brooklyncb6.cityofnewyork.us/wp-json/tribe/events/v1/events?per_page=50\u0026start_date=first+day+of+this+month\u0026categories=full-board-meetings,upcoming-meetings,cb6-meetings": {
    "source": "events",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": [
     {
      "source": "events",

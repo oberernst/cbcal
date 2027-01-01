@@ -1,107 +1,10 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "documents": {
   "https://www.googleapis.com/calendar/v3/calendars/bk02public%40gmail.com/events": {
    "source": "calendar",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": [
-    {
-     "source": "calendar",
-     "url": "https://cbbrooklyn.cityofnewyork.us/cb2/calendar/",
-     "body": "other",
-     "month": "2026-11",
-     "date": "2026-11-04",
-     "start": "18:00",
-     "end": "20:00",
-     "title": "ELURP (153 Nevins \u0026 108-114 Third Ave)",
-     "location": "150 South Portland Avenue",
-     "address": "150 South Portland Avenue, Brooklyn, NY 11217",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://cbbrooklyn.cityofnewyork.us/cb2/calendar/",
-     "body": "transportation",
-     "month": "2026-11",
-     "date": "2026-11-05",
-     "start": "18:00",
-     "end": "20:00",
-     "location": "Brooklyn CB2 Office",
-     "address": "350 Jay Street, 8th Floor, Brooklyn, NY 11201",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://cbbrooklyn.cityofnewyork.us/cb2/calendar/",
-     "body": "land",
-     "month": "2026-11",
-     "date": "2026-11-09",
-     "start": "18:00",
-     "end": "20:00",
-     "location": "Brooklyn CB2 Office",
-     "address": "350 Jay Street, 8th Floor, Brooklyn, NY 11201",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://cbbrooklyn.cityofnewyork.us/cb2/calendar/",
-     "body": "health",
-     "month": "2026-11",
-     "date": "2026-11-10",
-     "start": "18:00",
-     "end": "20:00",
-     "location": "Brooklyn CB2 Office",
-     "address": "350 Jay Street, 8th Floor, Brooklyn, NY 11201",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://cbbrooklyn.cityofnewyork.us/cb2/calendar/",
-     "body": "parks",
-     "month": "2026-11",
-     "date": "2026-11-12",
-     "start": "18:00",
-     "end": "20:00",
-     "location": "Brooklyn CB2 Office",
-     "address": "350 Jay Street, 8th Floor, Brooklyn, NY 11201",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://cbbrooklyn.cityofnewyork.us/cb2/calendar/",
-     "body": "economic",
-     "month": "2026-11",
-     "date": "2026-11-17",
-     "start": "18:00",
-     "end": "20:00",
-     "location": "Brooklyn CB2 Office",
-     "address": "350 Jay Street, 8th Floor, Brooklyn, NY 11201",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://cbbrooklyn.cityofnewyork.us/cb2/calendar/",
-     "body": "board",
-     "month": "2026-11",
-     "date": "2026-11-18",
-     "start": "18:00",
-     "end": "20:00",
-     "location": "St. Francis College",
-     "address": "179 Livingston Street, Brooklyn, NY 11201",
-     "status": "confirmed"
-    },
-    {
-     "source": "calendar",
-     "url": "https://cbbrooklyn.cityofnewyork.us/cb2/calendar/",
-     "body": "youth",
-     "month": "2026-11",
-     "date": "2026-11-24",
-     "start": "18:00",
-     "end": "20:00",
-     "location": "Brooklyn CB2 Office",
-     "address": "350 Jay Street, 8th Floor, Brooklyn, NY 11201",
-     "status": "confirmed"
-    },
     {
      "source": "calendar",
      "url": "https://cbbrooklyn.cityofnewyork.us/cb2/calendar/",

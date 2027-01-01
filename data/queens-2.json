@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "documents": {
   "https://www.googleapis.com/calendar/v3/calendars/1lvipg1herl0rqt22erj2qamek%40group.calendar.google.com/events": {
    "source": "business",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": [
     {
      "source": "business",
@@ -83,20 +83,8 @@
   },
   "https://www.googleapis.com/calendar/v3/calendars/20gborbt6oksv70e5j0a0hoebk%40group.calendar.google.com/events": {
    "source": "services",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": [
-    {
-     "source": "services",
-     "url": "https://www.nyc.gov/site/queenscb2/calendar/calendar.page",
-     "body": "services",
-     "month": "2026-11",
-     "date": "2026-11-19",
-     "start": "18:30",
-     "end": "20:00",
-     "location": "Online",
-     "note": "The board posted a link to join and no room",
-     "status": "confirmed"
-    },
     {
      "source": "services",
      "url": "https://www.nyc.gov/site/queenscb2/calendar/calendar.page",
@@ -175,20 +163,8 @@
   },
   "https://www.googleapis.com/calendar/v3/calendars/28ru4snbijf1ipteprvph0s0c0%40group.calendar.google.com/events": {
    "source": "executive",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": [
-    {
-     "source": "executive",
-     "url": "https://www.nyc.gov/site/queenscb2/calendar/calendar.page",
-     "body": "executive",
-     "month": "2026-11",
-     "date": "2026-11-04",
-     "start": "16:00",
-     "end": "17:00",
-     "location": "Online",
-     "note": "The board posted a link to join and no room",
-     "status": "confirmed"
-    },
     {
      "source": "executive",
      "url": "https://www.nyc.gov/site/queenscb2/calendar/calendar.page",
@@ -277,25 +253,13 @@
   },
   "https://www.googleapis.com/calendar/v3/calendars/3nu7j1jcp8fee6vldjgg8r7c94%40group.calendar.google.com/events": {
    "source": "tech",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": null
   },
   "https://www.googleapis.com/calendar/v3/calendars/51lqdhce33l9c67k1i645dejqs%40group.calendar.google.com/events": {
    "source": "arts",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": [
-    {
-     "source": "arts",
-     "url": "https://www.nyc.gov/site/queenscb2/calendar/calendar.page",
-     "body": "arts",
-     "month": "2026-11",
-     "date": "2026-11-10",
-     "start": "18:00",
-     "end": "19:00",
-     "location": "Online",
-     "note": "The board posted a link to join and no room. Posted as “Joint Arts and Environment Committee Meeting”",
-     "status": "confirmed"
-    },
     {
      "source": "arts",
      "url": "https://www.nyc.gov/site/queenscb2/calendar/calendar.page",
@@ -374,32 +338,8 @@
   },
   "https://www.googleapis.com/calendar/v3/calendars/69eed2bn65b21e0svqfc7t4eog%40group.calendar.google.com/events": {
    "source": "board",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": [
-    {
-     "source": "board",
-     "url": "https://www.nyc.gov/site/queenscb2/calendar/calendar.page",
-     "body": "board",
-     "month": "2026-11",
-     "date": "2026-11-05",
-     "start": "18:30",
-     "end": "22:00",
-     "location": "Sunnyside Community Services",
-     "address": "43-31 39th Street, Sunnyside, NY 11104",
-     "status": "confirmed"
-    },
-    {
-     "source": "board",
-     "url": "https://www.nyc.gov/site/queenscb2/calendar/calendar.page",
-     "body": "engagement",
-     "month": "2026-11",
-     "date": "2026-11-24",
-     "start": "18:00",
-     "end": "19:00",
-     "location": "Online",
-     "note": "The board posted a link to join and no room",
-     "status": "confirmed"
-    },
     {
      "source": "board",
      "url": "https://www.nyc.gov/site/queenscb2/calendar/calendar.page",
@@ -550,25 +490,13 @@
   },
   "https://www.googleapis.com/calendar/v3/calendars/950ocboi9ds9m5kfe69mg59db0%40group.calendar.google.com/events": {
    "source": "engagement",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": null
   },
   "https://www.googleapis.com/calendar/v3/calendars/edl3uca9ngn2qvc2uj6leeatrk%40group.calendar.google.com/events": {
    "source": "health",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": [
-    {
-     "source": "health",
-     "url": "https://www.nyc.gov/site/queenscb2/calendar/calendar.page",
-     "body": "health",
-     "month": "2026-11",
-     "date": "2026-11-09",
-     "start": "18:00",
-     "end": "19:00",
-     "location": "Online",
-     "note": "The board posted a link to join and no room",
-     "status": "confirmed"
-    },
     {
      "source": "health",
      "url": "https://www.nyc.gov/site/queenscb2/calendar/calendar.page",
@@ -657,25 +585,13 @@
   },
   "https://www.googleapis.com/calendar/v3/calendars/g7ocnlni219nlt7gob8tc470oc%40group.calendar.google.com/events": {
    "source": "budget",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": null
   },
   "https://www.googleapis.com/calendar/v3/calendars/i93d0fg2o6033qhs8tfmqs3ng0%40group.calendar.google.com/events": {
    "source": "transportation",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": [
-    {
-     "source": "transportation",
-     "url": "https://www.nyc.gov/site/queenscb2/calendar/calendar.page",
-     "body": "transportation",
-     "month": "2026-11",
-     "date": "2026-11-12",
-     "start": "18:00",
-     "end": "19:30",
-     "location": "Online",
-     "note": "The board posted a link to join and no room",
-     "status": "confirmed"
-    },
     {
      "source": "transportation",
      "url": "https://www.nyc.gov/site/queenscb2/calendar/calendar.page",
@@ -754,7 +670,7 @@
   },
   "https://www.googleapis.com/calendar/v3/calendars/ij1u8hpq0bjh3v099mne418il4%40group.calendar.google.com/events": {
    "source": "parks",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": [
     {
      "source": "parks",
@@ -822,7 +738,7 @@
   },
   "https://www.googleapis.com/calendar/v3/calendars/t613gs3ukqiab5hgeibu27rfjs%40group.calendar.google.com/events": {
    "source": "special",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": [
     {
      "source": "special",
@@ -854,20 +770,8 @@
   },
   "https://www.googleapis.com/calendar/v3/calendars/ti0hvl15nkmqn6osd8vkaidbog%40group.calendar.google.com/events": {
    "source": "land",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": [
-    {
-     "source": "land",
-     "url": "https://www.nyc.gov/site/queenscb2/calendar/calendar.page",
-     "body": "land",
-     "month": "2026-11",
-     "date": "2026-11-18",
-     "start": "18:00",
-     "end": "20:00",
-     "location": "Online",
-     "note": "The board posted a link to join and no room",
-     "status": "confirmed"
-    },
     {
      "source": "land",
      "url": "https://www.nyc.gov/site/queenscb2/calendar/calendar.page",

@@ -1,19 +1,10 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "documents": {
   "https://www.nyc.gov/site/queenscb1/calendar/calendar.page": {
    "source": "page",
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "seen": [
-    {
-     "source": "page",
-     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
-     "body": "board",
-     "month": "2026-11",
-     "date": "2026-11-17",
-     "start": "18:30",
-     "status": "confirmed"
-    },
     {
      "source": "page",
      "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
@@ -74,24 +65,6 @@
      "body": "board",
      "month": "2027-06",
      "date": "2027-06-15",
-     "start": "18:30",
-     "status": "confirmed"
-    },
-    {
-     "source": "page",
-     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
-     "body": "business",
-     "month": "2026-11",
-     "date": "2026-11-24",
-     "start": "18:30",
-     "status": "confirmed"
-    },
-    {
-     "source": "page",
-     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
-     "body": "consumer",
-     "month": "2026-11",
-     "date": "2026-11-12",
      "start": "18:30",
      "status": "confirmed"
     },
@@ -161,15 +134,6 @@
     {
      "source": "page",
      "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
-     "body": "education",
-     "month": "2026-11",
-     "date": "2026-11-05",
-     "start": "18:30",
-     "status": "confirmed"
-    },
-    {
-     "source": "page",
-     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
      "body": "environment",
      "month": "2026-12",
      "date": "2026-12-08",
@@ -207,15 +171,6 @@
      "source": "page",
      "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
      "body": "housing",
-     "month": "2026-11",
-     "date": "2026-11-09",
-     "start": "18:30",
-     "status": "confirmed"
-    },
-    {
-     "source": "page",
-     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
-     "body": "housing",
      "month": "2027-01",
      "date": "2027-01-11",
      "start": "18:30",
@@ -236,15 +191,6 @@
      "body": "housing",
      "month": "2027-05",
      "date": "2027-05-10",
-     "start": "18:30",
-     "status": "confirmed"
-    },
-    {
-     "source": "page",
-     "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
-     "body": "land",
-     "month": "2026-11",
-     "date": "2026-11-04",
      "start": "18:30",
      "status": "confirmed"
     },
