@@ -7,78 +7,6 @@
    "seen": [
     {
      "source": "events",
-     "url": "https://cbbronx.cityofnewyork.us/cb6/event/executive-committee-tbd/2026-12-02/",
-     "body": "executive",
-     "month": "2026-12",
-     "date": "2026-12-02",
-     "start": "18:30",
-     "end": "20:00",
-     "location": "Bronx CB6 District Office",
-     "address": "1932 Arthur Avenue, Room 403A, Bronx, NY 10457",
-     "note": "Posted as “Executive Committee (TBD)”",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://cbbronx.cityofnewyork.us/cb6/event/housing-land-use-youth-education-committees/2026-12-08/",
-     "body": "housing",
-     "month": "2026-12",
-     "date": "2026-12-08",
-     "start": "18:30",
-     "end": "20:00",
-     "location": "Bronx CB6 District Office",
-     "address": "1932 Arthur Avenue, Room 403A, Bronx, NY 10457",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://cbbronx.cityofnewyork.us/cb6/event/economic-development-environment-and-parks-sanitation-committees-2/2026-12-09/",
-     "body": "economic",
-     "month": "2026-12",
-     "date": "2026-12-09",
-     "start": "18:30",
-     "end": "20:00",
-     "location": "Bronx CB6 District Office",
-     "address": "1932 Arthur Avenue, Room 403A, Bronx, NY 10457",
-     "note": "Posted as “Economic Development, Environment \u0026 Parks, Sanitation, Public Safety Committees”",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://cbbronx.cityofnewyork.us/cb6/event/transportation-health-committees/2026-12-10/",
-     "body": "transportation",
-     "month": "2026-12",
-     "date": "2026-12-10",
-     "start": "18:30",
-     "end": "20:00",
-     "location": "Bronx CB6 District Office",
-     "address": "1932 Arthur Avenue, Room 403A, Bronx, NY 10457",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://cbbronx.cityofnewyork.us/cb6/event/disciplinary-committee-7/2026-12-14/",
-     "body": "disciplinary",
-     "month": "2026-12",
-     "date": "2026-12-14",
-     "start": "12:00",
-     "end": "13:00",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://cbbronx.cityofnewyork.us/cb6/event/general-board-3/",
-     "body": "general",
-     "month": "2026-12",
-     "date": "2026-12-16",
-     "start": "18:30",
-     "end": "20:00",
-     "location": "Fordham University",
-     "address": "441 East Fordham Road, Bronx, NY 10458",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
      "url": "https://cbbronx.cityofnewyork.us/cb6/event/executive-committee-tbd/2027-01-06/",
      "body": "executive",
      "month": "2027-01",
@@ -547,6 +475,52 @@
      "body": "general",
      "month": "2027-06",
      "date": "2027-06-23",
+     "start": "18:30",
+     "end": "20:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb6/event/executive-committee-tbd/2027-07-07/",
+     "body": "executive",
+     "month": "2027-07",
+     "date": "2027-07-07",
+     "start": "18:30",
+     "end": "20:00",
+     "location": "Bronx CB6 District Office",
+     "address": "1932 Arthur Avenue, Room 403A, Bronx, NY 10457",
+     "note": "Posted as “Executive Committee (TBD)”",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb6/event/general-board-meeting-11/2027-07-28/",
+     "body": "general",
+     "month": "2027-07",
+     "date": "2027-07-28",
+     "start": "18:30",
+     "end": "20:00",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb6/event/executive-committee-tbd/2027-08-04/",
+     "body": "executive",
+     "month": "2027-08",
+     "date": "2027-08-04",
+     "start": "18:30",
+     "end": "20:00",
+     "location": "Bronx CB6 District Office",
+     "address": "1932 Arthur Avenue, Room 403A, Bronx, NY 10457",
+     "note": "Posted as “Executive Committee (TBD)”",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbbronx.cityofnewyork.us/cb6/event/general-board-meeting-11/2027-08-25/",
+     "body": "general",
+     "month": "2027-08",
+     "date": "2027-08-25",
      "start": "18:30",
      "end": "20:00",
      "status": "confirmed"
@@ -1292,6 +1266,68 @@
    ],
    "sequence": 0,
    "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "bronx-6-executive-2027-07-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2027-07-07",
+   "start": "18:30",
+   "end": "20:00",
+   "location": "Bronx CB6 District Office",
+   "address": "1932 Arthur Avenue, Room 403A, Bronx, NY 10457",
+   "note": "Posted as “Executive Committee (TBD)”",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb6/event/executive-committee-tbd/2027-07-07/"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T01:28:12Z"
+  },
+  {
+   "id": "bronx-6-general-2027-07-1",
+   "body": "general",
+   "title": "General Board Meeting",
+   "date": "2027-07-28",
+   "start": "18:30",
+   "end": "20:00",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb6/event/general-board-meeting-11/2027-07-28/"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T01:28:12Z"
+  },
+  {
+   "id": "bronx-6-executive-2027-08-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2027-08-04",
+   "start": "18:30",
+   "end": "20:00",
+   "location": "Bronx CB6 District Office",
+   "address": "1932 Arthur Avenue, Room 403A, Bronx, NY 10457",
+   "note": "Posted as “Executive Committee (TBD)”",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb6/event/executive-committee-tbd/2027-08-04/"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T01:28:12Z"
+  },
+  {
+   "id": "bronx-6-general-2027-08-1",
+   "body": "general",
+   "title": "General Board Meeting",
+   "date": "2027-08-25",
+   "start": "18:30",
+   "end": "20:00",
+   "status": "confirmed",
+   "sources": [
+    "https://cbbronx.cityofnewyork.us/cb6/event/general-board-meeting-11/2027-08-25/"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T01:28:12Z"
   }
  ]
 }

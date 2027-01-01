@@ -7,124 +7,6 @@
    "seen": [
     {
      "source": "events",
-     "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/full-board-69/",
-     "body": "board",
-     "month": "2026-12",
-     "date": "2026-12-02",
-     "start": "18:30",
-     "end": "21:30",
-     "location": "Hotel Trades Council",
-     "address": "305 West 44th Street, New York, NY 10036",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/housing-health-human-services-committee-hhhs-55/",
-     "body": "housing",
-     "month": "2026-12",
-     "date": "2026-12-03",
-     "start": "18:30",
-     "end": "21:30",
-     "location": "Manhattan CB4 Office",
-     "address": "630 9th Avenue, Suite 208, New York, NY 10036",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/business-license-permits-committee-blp-70/",
-     "body": "business",
-     "month": "2026-12",
-     "date": "2026-12-08",
-     "start": "18:30",
-     "end": "21:30",
-     "location": "Manhattan CB4 Office",
-     "address": "630 9th Avenue, Suite 208, New York, NY 10036",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/clinton-hells-kitchen-land-use-committee-chklu-61/",
-     "body": "clinton",
-     "month": "2026-12",
-     "date": "2026-12-09",
-     "start": "18:30",
-     "end": "21:30",
-     "status": "cancelled"
-    },
-    {
-     "source": "events",
-     "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/waterfront-parks-environment-committee-wpe-62/",
-     "body": "waterfront",
-     "month": "2026-12",
-     "date": "2026-12-10",
-     "start": "18:30",
-     "end": "21:30",
-     "location": "Manhattan CB4 Office",
-     "address": "630 9th Avenue, Suite 208, New York, NY 10036",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/arts-culture-education-schools-committee-aces-27/",
-     "body": "arts",
-     "month": "2026-12",
-     "date": "2026-12-14",
-     "start": "18:30",
-     "end": "21:30",
-     "location": "Manhattan CB4 Office",
-     "address": "630 9th Avenue, Suite 208, New York, NY 10036",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/chelsea-land-use-committee-clu-64/",
-     "body": "chelsea",
-     "month": "2026-12",
-     "date": "2026-12-15",
-     "start": "18:30",
-     "end": "21:30",
-     "location": "Manhattan CB4 Office",
-     "address": "630 9th Avenue, Suite 208, New York, NY 10036",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/transportation-planning-committee-tpc-28/",
-     "body": "transportation",
-     "month": "2026-12",
-     "date": "2026-12-16",
-     "start": "18:30",
-     "end": "21:30",
-     "location": "Manhattan CB4 Office",
-     "address": "630 9th Avenue, Suite 208, New York, NY 10036",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/economic-development-public-safety-committee-edps-6/",
-     "body": "economic",
-     "month": "2026-12",
-     "date": "2026-12-17",
-     "start": "18:30",
-     "end": "21:00",
-     "location": "Manhattan CB4 Office",
-     "address": "630 9th Avenue, Suite 208, New York, NY 10036",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/executive-committee-exec-62/",
-     "body": "executive",
-     "month": "2026-12",
-     "date": "2026-12-28",
-     "start": "18:30",
-     "end": "21:30",
-     "location": "Manhattan CB4 Office",
-     "address": "630 9th Avenue, Suite 208, New York, NY 10036",
-     "status": "cancelled"
-    },
-    {
-     "source": "events",
      "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/full-board-70/",
      "body": "board",
      "month": "2027-01",
@@ -473,6 +355,126 @@
      "body": "executive",
      "month": "2027-03",
      "date": "2027-03-22",
+     "start": "18:30",
+     "end": "21:00",
+     "location": "Manhattan CB4 Office",
+     "address": "630 9th Avenue, Suite 208, New York, NY 10036",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/housing-health-human-services-committee-hhhs-59/",
+     "body": "housing",
+     "month": "2027-04",
+     "date": "2027-04-01",
+     "start": "18:30",
+     "end": "21:00",
+     "location": "Manhattan CB4 Office",
+     "address": "630 9th Avenue, Suite 208, New York, NY 10036",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/full-board-73/",
+     "body": "board",
+     "month": "2027-04",
+     "date": "2027-04-07",
+     "start": "18:30",
+     "end": "21:00",
+     "location": "Mount Sinai West, 2nd Floor, Conference Room B",
+     "address": "1000 10th Avenue, New York, NY 10019",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/waterfront-parks-environment-committee-wpe-66/",
+     "body": "waterfront",
+     "month": "2027-04",
+     "date": "2027-04-08",
+     "start": "18:30",
+     "end": "21:00",
+     "location": "Manhattan CB4 Office",
+     "address": "630 9th Avenue, Suite 208, New York, NY 10036",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/arts-culture-education-schools-committee-aces-31/",
+     "body": "arts",
+     "month": "2027-04",
+     "date": "2027-04-12",
+     "start": "18:30",
+     "end": "21:00",
+     "location": "Manhattan CB4 Office",
+     "address": "630 9th Avenue, Suite 208, New York, NY 10036",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/business-license-permits-committee-blp-74/",
+     "body": "business",
+     "month": "2027-04",
+     "date": "2027-04-13",
+     "start": "18:30",
+     "end": "21:00",
+     "location": "Manhattan CB4 Office",
+     "address": "630 9th Avenue, Suite 208, New York, NY 10036",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/clinton-hells-kitchen-land-use-committee-chklu-65/",
+     "body": "clinton",
+     "month": "2027-04",
+     "date": "2027-04-14",
+     "start": "18:30",
+     "end": "21:00",
+     "location": "Manhattan CB4 Office",
+     "address": "630 9th Avenue, Suite 208, New York, NY 10036",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/economic-development-public-safety-committee-edps-11/",
+     "body": "economic",
+     "month": "2027-04",
+     "date": "2027-04-15",
+     "start": "18:30",
+     "end": "21:00",
+     "location": "Manhattan CB4 Office",
+     "address": "630 9th Avenue, Suite 208, New York, NY 10036",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/chelsea-land-use-committee-clu-68/",
+     "body": "chelsea",
+     "month": "2027-04",
+     "date": "2027-04-19",
+     "start": "18:30",
+     "end": "21:00",
+     "location": "Manhattan CB4 Office",
+     "address": "630 9th Avenue, Suite 208, New York, NY 10036",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/transportation-planning-committee-tpc-32/",
+     "body": "transportation",
+     "month": "2027-04",
+     "date": "2027-04-20",
+     "start": "18:30",
+     "end": "21:00",
+     "location": "Manhattan CB4 Office",
+     "address": "630 9th Avenue, Suite 208, New York, NY 10036",
+     "status": "confirmed"
+    },
+    {
+     "source": "events",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb4/meeting/executive-committee-exec-66/",
+     "body": "executive",
+     "month": "2027-04",
+     "date": "2027-04-26",
      "start": "18:30",
      "end": "21:00",
      "location": "Manhattan CB4 Office",
@@ -1122,6 +1124,166 @@
    ],
    "sequence": 0,
    "updated": "2026-12-27T03:24:03Z"
+  },
+  {
+   "id": "manhattan-4-housing-2027-04-1",
+   "body": "housing",
+   "title": "Housing, Health \u0026 Human Services Committee",
+   "date": "2027-04-01",
+   "start": "18:30",
+   "end": "21:00",
+   "location": "Manhattan CB4 Office",
+   "address": "630 9th Avenue, Suite 208, New York, NY 10036",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb4/meeting/housing-health-human-services-committee-hhhs-59/"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T01:28:12Z"
+  },
+  {
+   "id": "manhattan-4-board-2027-04-1",
+   "body": "board",
+   "title": "Full Board Meeting",
+   "date": "2027-04-07",
+   "start": "18:30",
+   "end": "21:00",
+   "location": "Mount Sinai West, 2nd Floor, Conference Room B",
+   "address": "1000 10th Avenue, New York, NY 10019",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb4/meeting/full-board-73/"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T01:28:12Z"
+  },
+  {
+   "id": "manhattan-4-waterfront-2027-04-1",
+   "body": "waterfront",
+   "title": "Waterfront, Parks \u0026 Environment Committee",
+   "date": "2027-04-08",
+   "start": "18:30",
+   "end": "21:00",
+   "location": "Manhattan CB4 Office",
+   "address": "630 9th Avenue, Suite 208, New York, NY 10036",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb4/meeting/waterfront-parks-environment-committee-wpe-66/"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T01:28:12Z"
+  },
+  {
+   "id": "manhattan-4-arts-2027-04-1",
+   "body": "arts",
+   "title": "Arts, Culture, Education \u0026 Schools Committee",
+   "date": "2027-04-12",
+   "start": "18:30",
+   "end": "21:00",
+   "location": "Manhattan CB4 Office",
+   "address": "630 9th Avenue, Suite 208, New York, NY 10036",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb4/meeting/arts-culture-education-schools-committee-aces-31/"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T01:28:12Z"
+  },
+  {
+   "id": "manhattan-4-business-2027-04-1",
+   "body": "business",
+   "title": "Business License \u0026 Permits Committee",
+   "date": "2027-04-13",
+   "start": "18:30",
+   "end": "21:00",
+   "location": "Manhattan CB4 Office",
+   "address": "630 9th Avenue, Suite 208, New York, NY 10036",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb4/meeting/business-license-permits-committee-blp-74/"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T01:28:12Z"
+  },
+  {
+   "id": "manhattan-4-clinton-2027-04-1",
+   "body": "clinton",
+   "title": "Clinton/Hell's Kitchen Land Use Committee",
+   "date": "2027-04-14",
+   "start": "18:30",
+   "end": "21:00",
+   "location": "Manhattan CB4 Office",
+   "address": "630 9th Avenue, Suite 208, New York, NY 10036",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb4/meeting/clinton-hells-kitchen-land-use-committee-chklu-65/"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T01:28:12Z"
+  },
+  {
+   "id": "manhattan-4-economic-2027-04-1",
+   "body": "economic",
+   "title": "Economic Development \u0026 Public Safety Committee",
+   "date": "2027-04-15",
+   "start": "18:30",
+   "end": "21:00",
+   "location": "Manhattan CB4 Office",
+   "address": "630 9th Avenue, Suite 208, New York, NY 10036",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb4/meeting/economic-development-public-safety-committee-edps-11/"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T01:28:12Z"
+  },
+  {
+   "id": "manhattan-4-chelsea-2027-04-1",
+   "body": "chelsea",
+   "title": "Chelsea Land Use Committee",
+   "date": "2027-04-19",
+   "start": "18:30",
+   "end": "21:00",
+   "location": "Manhattan CB4 Office",
+   "address": "630 9th Avenue, Suite 208, New York, NY 10036",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb4/meeting/chelsea-land-use-committee-clu-68/"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T01:28:12Z"
+  },
+  {
+   "id": "manhattan-4-transportation-2027-04-1",
+   "body": "transportation",
+   "title": "Transportation Planning Committee",
+   "date": "2027-04-20",
+   "start": "18:30",
+   "end": "21:00",
+   "location": "Manhattan CB4 Office",
+   "address": "630 9th Avenue, Suite 208, New York, NY 10036",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb4/meeting/transportation-planning-committee-tpc-32/"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T01:28:12Z"
+  },
+  {
+   "id": "manhattan-4-executive-2027-04-1",
+   "body": "executive",
+   "title": "Executive Committee",
+   "date": "2027-04-26",
+   "start": "18:30",
+   "end": "21:00",
+   "location": "Manhattan CB4 Office",
+   "address": "630 9th Avenue, Suite 208, New York, NY 10036",
+   "status": "confirmed",
+   "sources": [
+    "https://cbmanhattan.cityofnewyork.us/cb4/meeting/executive-committee-exec-66/"
+   ],
+   "sequence": 0,
+   "updated": "2027-01-01T01:28:12Z"
   }
  ]
 }

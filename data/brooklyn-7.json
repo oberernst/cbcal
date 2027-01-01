@@ -7,55 +7,6 @@
    "seen": [
     {
      "source": "events",
-     "url": "https://cbbrooklyn.cityofnewyork.us/cb7/event/cb7-education-and-youth-committee-meeting-december-10/",
-     "body": "youth",
-     "month": "2026-12",
-     "date": "2026-12-10",
-     "start": "18:30",
-     "end": "20:00",
-     "location": "Brooklyn CB7 Office, 43rd Street entrance",
-     "address": "4201 4th Avenue, Brooklyn, NY 11232",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://cbbrooklyn.cityofnewyork.us/cb7/event/cb7-public-safety-committee-meeting-december-14/",
-     "body": "safety",
-     "month": "2026-12",
-     "date": "2026-12-14",
-     "start": "18:30",
-     "end": "20:00",
-     "location": "Brooklyn CB7 Office, 43rd Street entrance",
-     "address": "4201 4th Avenue, Brooklyn, NY 11232",
-     "note": "Postponed by the board",
-     "status": "cancelled"
-    },
-    {
-     "source": "events",
-     "url": "https://cbbrooklyn.cityofnewyork.us/cb7/event/cb7-monthly-board-meeting-december-16/",
-     "body": "board",
-     "month": "2026-12",
-     "date": "2026-12-16",
-     "start": "18:30",
-     "end": "20:00",
-     "location": "Brooklyn CB7 Office, 43rd Street entrance",
-     "address": "4201 4th Avenue, Brooklyn, NY 11232",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://cbbrooklyn.cityofnewyork.us/cb7/event/cb7-economic-development-small-businesses-committee-meeting-december-22/",
-     "body": "economic",
-     "month": "2026-12",
-     "date": "2026-12-22",
-     "start": "18:30",
-     "end": "19:30",
-     "location": "Brooklyn CB7 Office, 43rd Street entrance",
-     "address": "4201 4th Avenue, Brooklyn, NY 11232",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
      "url": "https://cbbrooklyn.cityofnewyork.us/cb7/event/cb7-transportation-committee-meeting-january-11/",
      "body": "transportation",
      "month": "2027-01",

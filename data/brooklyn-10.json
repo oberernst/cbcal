@@ -7,54 +7,6 @@
    "seen": [
     {
      "source": "events",
-     "url": "https://cbbrooklyn.cityofnewyork.us/cb10/event/zoning-and-land-use-committee-20/",
-     "body": "zoning",
-     "month": "2026-12",
-     "date": "2026-12-03",
-     "start": "19:00",
-     "end": "21:30",
-     "location": "Brooklyn CB10 District Office, limited room, or by Zoom",
-     "address": "8119 5th Avenue, Brooklyn, NY 11209",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://cbbrooklyn.cityofnewyork.us/cb10/event/police-and-public-safety-committee-26/",
-     "body": "safety",
-     "month": "2026-12",
-     "date": "2026-12-08",
-     "start": "19:00",
-     "end": "21:00",
-     "location": "Brooklyn CB10 District Office",
-     "address": "8119 5th Avenue, Brooklyn, NY 11209",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://cbbrooklyn.cityofnewyork.us/cb10/event/older-adult-issues-housing-health-and-welfare-committee-9/",
-     "body": "older",
-     "month": "2026-12",
-     "date": "2026-12-10",
-     "start": "19:00",
-     "end": "21:00",
-     "location": "Brooklyn CB10 District Office",
-     "address": "8119 5th Avenue, Brooklyn, NY 11209",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
-     "url": "https://cbbrooklyn.cityofnewyork.us/cb10/event/monthly-board-meeting-14/",
-     "body": "board",
-     "month": "2026-12",
-     "date": "2026-12-21",
-     "start": "19:00",
-     "end": "21:30",
-     "location": "Norwegian Christian Home",
-     "address": "1250 67th Street, Brooklyn, NY 11219",
-     "status": "confirmed"
-    },
-    {
-     "source": "events",
      "url": "https://cbbrooklyn.cityofnewyork.us/cb10/event/monthly-board-meeting-15/",
      "body": "board",
      "month": "2027-01",
