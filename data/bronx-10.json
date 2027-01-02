@@ -1,9 +1,9 @@
 {
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "documents": {
   "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/January_2027.pdf": {
    "source": "pdf",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "hash": "cd98e0de5383d7c00dc46eb368530f49",
    "seen": [
     {
@@ -97,7 +97,7 @@
   },
   "https://www.nyc.gov/assets/bronxcb10/downloads/pdf/calendar/november_2026.pdf": {
    "source": "pdf",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "hash": "077d21bf6bcb84b0c304cb7e826cb0a8",
    "seen": [
     {
@@ -181,7 +181,7 @@
   },
   "https://www.nyc.gov/site/bronxcb10/calendar/calendar.page": {
    "source": "page",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "seen": null
   }
  },

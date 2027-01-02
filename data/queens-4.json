@@ -1,9 +1,9 @@
 {
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "documents": {
   "https://www.nyc.gov/assets/queenscb4/data/queenscb4-calendar.csv": {
    "source": "table",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "seen": null
   }
  },

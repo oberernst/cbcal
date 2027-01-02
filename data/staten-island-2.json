@@ -1,9 +1,9 @@
 {
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "documents": {
   "https://www.nyc.gov/assets/statenislandcb2/downloads/pdf/2026/Community-Board-2-Calendar-January-2027.pdf": {
    "source": "pdf",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "hash": "e6901febb2eed533e36e7cceb01a9ef3",
    "seen": [
     {
@@ -43,7 +43,7 @@
   },
   "https://www.nyc.gov/assets/statenislandcb2/downloads/pdf/2026/Staten-Island-Community-Board-2-Calendar-December-2026.pdf": {
    "source": "pdf",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "hash": "ddde20f3a6595c9850e06bfd4ab69b1e",
    "seen": [
     {
@@ -84,7 +84,7 @@
   },
   "https://www.nyc.gov/site/statenislandcb2/meetings/calendar.page": {
    "source": "page",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "seen": null
   }
  },

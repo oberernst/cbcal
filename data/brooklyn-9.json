@@ -1,9 +1,9 @@
 {
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "documents": {
   "https://www.nyc.gov/assets/brooklyncb9/data/calendar.csv": {
    "source": "events",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "seen": [
     {
      "source": "events",

@@ -1,9 +1,9 @@
 {
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "documents": {
   "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/2026-12-december-calendar-sunday-start-en.pdf": {
    "source": "pdf",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "hash": "c236b01674d7414114e91468faaf4cd8",
    "seen": [
     {
@@ -133,7 +133,7 @@
   },
   "https://www.nyc.gov/assets/bronxcb5/downloads/pdf/2026/October-2026December-2026.pdf": {
    "source": "pdf",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "hash": "43ac5600e0dc82654812ad40e7a3da1b",
    "seen": [
     {
@@ -259,7 +259,7 @@
   },
   "https://www.nyc.gov/site/bronxcb5/calendar/calendar.page": {
    "source": "page",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "seen": null
   }
  },

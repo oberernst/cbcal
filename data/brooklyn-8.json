@@ -1,9 +1,9 @@
 {
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "documents": {
   "https://www.googleapis.com/calendar/v3/calendars/u0jm9q72uejq6doel8n061pngs%40group.calendar.google.com/events": {
    "source": "calendar",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "seen": [
     {
      "source": "calendar",

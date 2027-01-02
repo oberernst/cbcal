@@ -1,9 +1,9 @@
 {
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "documents": {
   "https://cbmanhattan.cityofnewyork.us/cb10/wp-json/tribe/events/v1/events?per_page=50\u0026start_date=first+day+of+this+month": {
    "source": "events",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "seen": [
     {
      "source": "events",

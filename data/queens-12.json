@@ -1,9 +1,9 @@
 {
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "documents": {
   "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/CB12Q-Monthly-Calendar-November.pdf": {
    "source": "pdf",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "hash": "7b13de96563c58026e7639e4bb725356",
    "seen": [
     {
@@ -118,7 +118,7 @@
   },
   "https://www.nyc.gov/assets/queenscb12/downloads/pdf/2026/December-2026-Calendar.pdf": {
    "source": "pdf",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "hash": "71fa2798175c13d8a0206439bcff8097",
    "seen": [
     {
@@ -234,7 +234,7 @@
   },
   "https://www.nyc.gov/site/queenscb12/calendar/calendar.page": {
    "source": "page",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "seen": null
   }
  },

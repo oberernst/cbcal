@@ -1,9 +1,9 @@
 {
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "documents": {
   "https://cb8m.com/data/meetings.json": {
    "source": "meetings",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "seen": [
     {
      "source": "meetings",

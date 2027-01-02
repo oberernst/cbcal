@@ -1,9 +1,9 @@
 {
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "documents": {
   "https://www.nyc.gov/assets/bronxcb11/downloads/pdf/calendar/2026-12.pdf": {
    "source": "pdf",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "hash": "f12a1c07dd2c2bca873787666cb3614a",
    "seen": [
     {
@@ -115,7 +115,7 @@
   },
   "https://www.nyc.gov/assets/bronxcb11/downloads/pdf/calendar/2027-01.pdf": {
    "source": "pdf",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "hash": "045c62eb1da9fd6a7e41e50dbcbbd8c9",
    "seen": [
     {
@@ -239,7 +239,7 @@
   },
   "https://www.nyc.gov/assets/bronxcb11/downloads/pdf/calendar/2027-02.pdf": {
    "source": "pdf",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "hash": "53273c79228b81aa509cf7b7533cf862",
    "seen": [
     {
@@ -351,7 +351,7 @@
   },
   "https://www.nyc.gov/assets/bronxcb11/downloads/pdf/calendar/2027-03.pdf": {
    "source": "pdf",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "hash": "26ca1bcd30f287b801154388ab6827ea",
    "seen": [
     {
@@ -475,7 +475,7 @@
   },
   "https://www.nyc.gov/assets/bronxcb11/downloads/pdf/calendar/2027-04.pdf": {
    "source": "pdf",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "hash": "194af8b23a2c88e609c17b2b693877df",
    "seen": [
     {
@@ -610,7 +610,7 @@
   },
   "https://www.nyc.gov/assets/bronxcb11/downloads/pdf/calendar/2027-05.pdf": {
    "source": "pdf",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "hash": "572d68a8d45a5a4295e5b81c59d3e1ec",
    "seen": [
     {
@@ -734,7 +734,7 @@
   },
   "https://www.nyc.gov/assets/bronxcb11/downloads/pdf/calendar/2027-06.pdf": {
    "source": "pdf",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "hash": "5825fc11a79d9a76efdb873b6e174f81",
    "seen": [
     {
@@ -858,7 +858,7 @@
   },
   "https://www.nyc.gov/site/bronxcb11/meetings/calendar.page": {
    "source": "page",
-   "read": "2027-01-01",
+   "read": "2027-01-02",
    "seen": null
   }
  },
